@@ -1,136 +1,136 @@
 {
- "generated": "2026-12-03T18:18:00.135870+00:00",
+ "generated": "2026-12-04T19:13:39.676300+00:00",
  "streams": {
   "world": {
    "label": "世界",
    "items": [
     {
-     "title": "Nvidia CEO Jensen Huang testifies on affairs, China chip diversion: Live updates",
-     "summary": "Follow Nvidia CEO Jensen Huang's testimony today before the Senate on AI chip export controls, China questions and Nvidia stock reaction.",
-     "image": "",
-     "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
-     "source": "CNBC Top News",
-     "published": "2026-12-03T18:16:08+00:00"
+     "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+     "summary": "Trump's former national security adviser is sentenced to six months in prison.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c25/live/524418d0-f015-11f1-99b6-a35a62fa4264.jpg",
+     "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": "2026-12-04T19:07:37+00:00"
     },
     {
-     "title": "Bipartisan fury emerges as lawmakers grill Jensen Huang over affair with alleged Chinese spy and Nvidia chip smuggling – live",
-     "summary": "Both Republican and Democratic senators lambaste Nvidia CEO as he dodges questions about security risks, his affairs and his relationship with Donald Trump US lawmakers accuse Huang of lying about aff…",
-     "image": "https://i.guim.co.uk/img/media/cbc5149f8007796647af20f089c7fbe8a34aad9c/312_0_3345_2677/master/3345.jpg?width=140&quality=85&auto=format&fit=max&s=8f2043ab48fb4d14731ad086db6fc42a",
-     "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
+     "title": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
+     "summary": "Prosecutors sought a prison term of five years for John Bolton, the former Trump White House advisor who once served as U.S. ambassador to the United Nations.",
+     "image": "",
+     "url": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
+     "source": "CNBC Top News",
+     "published": "2026-12-04T19:00:46+00:00"
+    },
+    {
+     "title": "《TAIPEI TIMES》 Taiwan’s Lin Yu-ting claims gold",
+     "summary": "/ Staff writer, with CNA Olympic boxing champion Lin Yu-ting （林郁婷） won gold at the World Boxing C...…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/focus/breakingnews/5663519",
+     "source": "自由時報",
+     "published": "2026-12-04T19:00:00+00:00"
+    },
+    {
+     "title": "《TAIPEI TIMES》 Rules to curb spy-linked detectives",
+     "summary": "CROSS-BORDER REPRESSION: Premier Cho Jung-tsai said that there are more cases of firms targeting Tai...…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/focus/breakingnews/5663517",
+     "source": "自由時報",
+     "published": "2026-12-04T19:00:00+00:00"
+    },
+    {
+     "title": "《TAIPEI TIMES》 Taiwan can contribute to global green plans: official",
+     "summary": "‘AI FOR CLIMATE’:As about 90% of the world’s AI servers are designed or manufactured in Taiwan, its ...…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/focus/breakingnews/5663521",
+     "source": "自由時報",
+     "published": "2026-12-04T19:00:00+00:00"
+    },
+    {
+     "title": "《TAIPEI TIMES》 TSMC continues site search after Longtan expansion approved",
+     "summary": "/ Staff writer, with CNA Taiwan Semiconductor Manufacturing Co （TSMC, 台積電） said yesterday that it...…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/focus/breakingnews/5663522",
+     "source": "自由時報",
+     "published": "2026-12-04T19:00:00+00:00"
+    },
+    {
+     "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
+     "summary": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang.",
+     "image": "",
+     "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
+     "source": "CNBC Top News",
+     "published": "2026-12-04T18:58:12+00:00"
+    },
+    {
+     "title": "US judge says Kennedy Center can close in bump for Trump",
+     "summary": "Renovation of performing arts venue one of several efforts Trump has made to transform US capital in his likeness.",
+     "image": "",
+     "url": "https://www.aljazeera.com/news/2026/12/4/us-judge-says-kennedy-center-can-close-in-bump-for-trump?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-04T18:53:21+00:00"
+    },
+    {
+     "title": "What is Sarov, and why is it central to Russia’s nuclear weapons programme?",
+     "summary": "Sarov, a closed Russian city, remains shrouded in secrecy following a deadly blast at its nuclear research facility.",
+     "image": "",
+     "url": "https://www.aljazeera.com/news/2026/12/4/what-is-sarov-and-why-is-it-central-to-russias-nuclear-weapons-programme?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-04T18:47:22+00:00"
+    },
+    {
+     "title": "Democrats secure 260 seats in US House – the most in more than 30 years",
+     "summary": "The win in a rural district in Minnesota will help set up a contentious final two years of Trump’s presidency.",
+     "image": "",
+     "url": "https://www.aljazeera.com/news/2026/12/4/democrats-secure-260-seats-in-us-house-the-most-in-more-than-30-years?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-04T18:46:21+00:00"
+    },
+    {
+     "title": "Thousands flock to Cuban beach in search of shipwreck’s washed-up goods",
+     "summary": "Chocolate, beer, cigarettes and electrical goods were among items strewn along coast after cargo ship sank in storm Thousands of people flocked this week to a stretch of beach west of Havana strewn wi…",
+     "image": "https://i.guim.co.uk/img/media/ebebc565ec82a1c289e6608173daf90e18ebd4cf/884_0_6688_5350/master/6688.jpg?width=140&quality=85&auto=format&fit=max&s=61ca110d502a3d6f2681efeb35266c8e",
+     "url": "https://www.theguardian.com/world/2026/dec/04/cuba-cargo-ship-wreck-halima",
+     "source": "Guardian World",
+     "published": "2026-12-04T18:38:47+00:00"
+    },
+    {
+     "title": "S&P 500 falls 1%, Nasdaq slides 2% as investors move out of Nvidia and other AI stocks: Live updates",
+     "summary": "The S&P 500 fell on Friday as pressure grew on artificial intelligence stocks.",
+     "image": "",
+     "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+     "source": "CNBC Top News",
+     "published": "2026-12-04T18:34:42+00:00"
+    },
+    {
+     "title": "Trump’s ex-national security adviser Bolton sentenced to six months in prison",
+     "summary": "Top Trump critic, who served in president's first term, pleaded guilty to mishandling classified info in June.",
+     "image": "",
+     "url": "https://www.aljazeera.com/news/2026/12/4/trump-ex-national-security-adviser-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-04T18:31:20+00:00"
+    },
+    {
+     "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+     "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": "2026-12-04T18:24:10+00:00"
+    },
+    {
+     "title": "Five killed in explosion at Russian nuclear centre, officials say",
+     "summary": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7e8a/live/ca0dab10-eff7-11f1-99b6-a35a62fa4264.jpg",
+     "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": "2026-12-04T18:19:52+00:00"
+    },
+    {
+     "title": "MPs say Burnham’s BBC licence fee plan could turn into winter fuel-style crisis",
+     "summary": "Proposal to extend fee to streamers faces growing backlash, with MPs reporting ‘a lot of incoming’ from constituents MPs are facing a groundswell of opposition to a plan to make subscribers of Netflix…",
+     "image": "https://i.guim.co.uk/img/media/efe105bd9151e03b534e7e0ba910f561170075f5/218_0_3051_2440/master/3051.jpg?width=140&quality=85&auto=format&fit=max&s=7406fbb59a98be32157d10beea33b529",
+     "url": "https://www.theguardian.com/media/2026/dec/04/burnham-bbc-licence-fee-plan-faces-mounting-opposition-from-mps",
      "source": "Guardian Business",
-     "published": "2026-12-03T18:09:59+00:00"
-    },
-    {
-     "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
-     "summary": "Nvidia chips were used to train an Iranian-owned satellite's AI, according to documents reviewed by CNBC. The satellite targeted U.S. military bases.",
-     "image": "",
-     "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
-     "source": "CNBC Top News",
-     "published": "2026-12-03T18:01:31+00:00"
-    },
-    {
-     "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
-     "summary": "Tesla and SpaceX are in \"heated negotiations\" and aiming to agree to a merger by Christmas, sources told CNBC's David Faber.",
-     "image": "",
-     "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
-     "source": "CNBC Top News",
-     "published": "2026-12-03T17:56:21+00:00"
-    },
-    {
-     "title": "Stocks making the biggest moves Thursday: Okta, SentinelOne, Biogen, Hormel Foods, Moderna & more",
-     "summary": "Follow along as CNBC highlights the biggest stock moves of the day.",
-     "image": "",
-     "url": "https://www.cnbc.com/2026/12/03/stocks-moving-the-most-today-live-updates.html",
-     "source": "CNBC Top News",
-     "published": "2026-12-03T17:52:46+00:00"
-    },
-    {
-     "title": "Under scrutiny, Smithsonian announces new director of African American museum",
-     "summary": "The Smithsonian has announced that acting director Shanita Brackett is the National Museum of African American History and Culture's third director.",
-     "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/390x405+0+65/resize/390x405!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F9d%2Ffbd05e46430eb30962b14025bb0b%2Fshanita-brackett.png",
-     "url": "https://www.npr.org/2026/12/03/nx-s1-6063558/smithsonian-african-american-museum",
-     "source": "NPR News",
-     "published": "2026-12-03T17:48:17+00:00"
-    },
-    {
-     "title": "黃仁勳國會作證　坦言曾和黃樂及輝達高階主管發生關係",
-     "summary": "輝達執行長黃仁勳因婚外情風波引發國安疑慮，今天出席美國國會公開聽證會作證。面對議員連番提問，他坦言自己和疑似中國間諜的女子黃樂之間的性關係維持一年多左右，他也承認，曾和一名輝達高階主管發生關...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/world/breakingnews/5662453",
-     "source": "自由時報",
-     "published": "2026-12-03T17:45:06+00:00"
-    },
-    {
-     "title": "Greetings from Bahrain, whose ancient fort stands as empires come and go",
-     "summary": "Bahrain's fort, known as Qal'at al-Bahrain, represents what UNESCO calls an \"exceptional example\" of nearly 4,500 years of continuous occupation.",
-     "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1920x1080!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd0%2F07%2F69a9725345d6a4d4878bc6c43ae7%2Fayab.jpg",
-     "url": "https://www.npr.org/2026/12/03/nx-s1-6060476/bahrain-fort-qalat-al-bahrain",
-     "source": "NPR News",
-     "published": "2026-12-03T17:34:54+00:00"
-    },
-    {
-     "title": "Le Pen vows to revoke France’s recognition of Palestinian state if elected",
-     "summary": "Polls position far-right Marine Le Pen as the frontrunner in France’s 2027 presidential election.",
-     "image": "",
-     "url": "https://www.aljazeera.com/news/2026/12/3/le-pen-vows-to-revoke-frances-recognition-of-palestinian-state-if-elected?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-03T17:33:05+00:00"
-    },
-    {
-     "title": "Five hundred international troops to deploy to Gaza ‘within two months’",
-     "summary": "The UN-mandated 'stabilisation' force will include troops from several countries.",
-     "image": "",
-     "url": "https://www.aljazeera.com/news/2026/12/3/five-hundred-international-troops-to-deploy-to-gaza-within-two-months?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-03T17:25:16+00:00"
-    },
-    {
-     "title": "金正恩結束訪中 專家：考量經濟與內政需求 要錢要技術卻拒開放",
-     "summary": "北韓領導人金正恩本週赴中國進行為期3天的國是訪問，期間將對中關係形容為「首要戰略優先」，引發外界揣測平壤是否正遠離莫斯科，或採取避險策略。但分析指出，這趟金正恩15個月內第三...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/world/breakingnews/5662443",
-     "source": "自由時報",
-     "published": "2026-12-03T17:22:41+00:00"
-    },
-    {
-     "title": "黃仁勳認了！坦承輝達晶片恐遭走私中國 曝Megaspeed阻撓查箱",
-     "summary": "剛復職的輝達（Nvidia）執行長黃仁勳3日在聯邦參議院銀行委員會作證時坦承，輝達晶片極可能遭到不當走私，但他將問題歸咎於供應鏈過於複雜而難以追蹤，並堅稱這家人工智慧（AI）...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/world/breakingnews/5662449",
-     "source": "自由時報",
-     "published": "2026-12-03T17:16:41+00:00"
-    },
-    {
-     "title": "Nvidia CEO: ‘I don’t believe’ Alice Huang is Chinese spy",
-     "summary": "Nvidia CEO Jensen Huang faced public Senate questioning over his affair with alleged Chinese spy Alice Huang.",
-     "image": "",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/nvidia-ceo-i-dont-believe-alice-huang-is-chinese-spy?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-03T17:11:02+00:00"
-    },
-    {
-     "title": "Manila fire injures five people, displaces hundreds of families",
-     "summary": "A huge fire swept through Manila’s densely populated Parola community, engulfing rows of homes",
-     "image": "",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/manila-fire-injures-five-people-displaces-hundreds-of-families?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-03T17:08:35+00:00"
-    },
-    {
-     "title": "眾院情報委員會以國安為由　要求黃仁勳9日出席秘密聽證會",
-     "summary": "美國聯邦眾議院情報委員會共和黨籍主席克勞福今天致函，要求輝達執行長黃仁勳9日出席秘密聽證會，稱黃仁勳本週證詞引發中國滲透、取得美國尖端科技的國安疑慮。 美國有線電視新聞網（CNN）報導，聯...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/world/breakingnews/5662446",
-     "source": "自由時報",
-     "published": "2026-12-03T17:06:03+00:00"
-    },
-    {
-     "title": "Bitcoin dips to lowest level in two years after encryption warnings stoke fear",
-     "summary": "US intelligence agencies and tech giants urgently called for switch to advanced encryption, rattling investors ‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced e…",
-     "image": "https://i.guim.co.uk/img/media/c88d8154f76fef59b24c916cab7348652d9f113c/481_0_4070_3256/master/4070.jpg?width=140&quality=85&auto=format&fit=max&s=bfe6e3452b9f288d5d3b8b2949449826",
-     "url": "https://www.theguardian.com/technology/2026/dec/03/bitcoin-market-value-drops-lowest-level-two-years-encryption-warnings",
-     "source": "Guardian Business",
-     "published": "2026-12-03T16:52:27+00:00"
+     "published": "2026-12-04T18:16:11+00:00"
     }
    ]
   },
@@ -138,132 +138,132 @@
    "label": "AI",
    "items": [
     {
-     "title": "Laravel for COBOL",
-     "summary": "Article URL: https://github.com/pihedy/laravel-cobol Comments URL: https://news.ycombinator.com/item?id=50748433 Points: 170 # Comments: 55",
-     "image": "",
-     "url": "https://github.com/pihedy/laravel-cobol",
-     "source": "Hacker News Front Page",
-     "published": "2026-12-03T16:37:44+00:00"
-    },
-    {
-     "title": "Introducing MiniMax M4",
-     "summary": "Article URL: https://github.com/MiniMax-AI/MiniMax-M4 Comments URL: https://news.ycombinator.com/item?id=50747624 Points: 185 # Comments: 53",
-     "image": "",
-     "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-     "source": "Hacker News Front Page",
-     "published": "2026-12-03T15:52:34+00:00"
-    },
-    {
-     "title": "Ford issues massive recall after exhaust leaks kill two",
-     "summary": "Cracks in the catalyst’s intake cone can allow carbon monoxide into the cabin.",
-     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2203101891-500x500.jpg",
-     "url": "https://arstechnica.com/cars/2026/12/ford-recalls-704000-light-trucks-after-two-deaths-from-carbon-monoxide/",
+     "title": "The European Space Agency is seeking its own human spaceflight program",
+     "summary": "\"There's a huge uncertainty for Europe if we want to continue exploring space with humans.\"",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2304012313-500x500.jpg",
+     "url": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/",
      "source": "Ars Technica",
-     "published": "2026-12-03T15:00:02+00:00"
+     "published": "2026-12-04T18:27:06+00:00"
     },
     {
-     "title": "Flock's cameras are everywhere. Its customers are starting to disappear.",
-     "summary": "Flock is realizing that mass surveillance has a PR problem.",
-     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/flockprotest-500x500.jpg",
-     "url": "https://arstechnica.com/tech-policy/2026/12/flock-cuts-28-of-its-workforce-as-surveillance-backlash-grows/",
+     "title": "Robot dogs and drones win DARPA's disaster triage challenge",
+     "summary": "How a university team mixed people and tech to decide who needs treatment fast.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-roboscout-cairo-ugv-smoke-high-res-Large-500x500.jpeg",
+     "url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
      "source": "Ars Technica",
-     "published": "2026-12-03T14:50:20+00:00"
+     "published": "2026-12-04T17:37:42+00:00"
     },
     {
-     "title": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
-     "summary": "Article URL: https://www.grilled.media/feed-a-bee/ Comments URL: https://news.ycombinator.com/item?id=50746447 Points: 375 # Comments: 124",
+     "title": "Research roundup: 6 cool science stories we almost missed",
+     "summary": "Plus: a bull and a donkey find forbidden love, Iron Age king was really a queen, and more.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/xylophone-500x500.jpg",
+     "url": "https://arstechnica.com/science/2026/12/research-roundup-6-cool-science-stories-we-almost-missed-8/",
+     "source": "Ars Technica",
+     "published": "2026-12-04T17:10:18+00:00"
+    },
+    {
+     "title": "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity",
+     "summary": "Northrop Grumman continues relying on SpaceX to launch its Cygnus cargo ship to the ISS.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/aniil_f9-500x500.jpg",
+     "url": "https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/",
+     "source": "Ars Technica",
+     "published": "2026-12-04T16:16:49+00:00"
+    },
+    {
+     "title": "AI 看世界的方式和大腦不同，「反向測試」揭露關鍵落差",
+     "summary": "約克大學（York University）研究團隊指出，人工智慧在處理視覺資訊時，雖然能相當準確地預測腦神經活 […]",
      "image": "",
-     "url": "https://www.grilled.media/feed-a-bee/",
+     "url": "https://technews.tw/2026/12/05/ai-may-not-work-like-the-human-brain-after-all/",
+     "source": "科技新報 TechNews",
+     "published": "2026-12-04T16:00:52+00:00"
+    },
+    {
+     "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+     "summary": "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 391 # Comments: 259",
+     "image": "",
+     "url": "https://an.dywa.ng/ecc.html",
      "source": "Hacker News Front Page",
-     "published": "2026-12-03T14:43:06+00:00"
+     "published": "2026-12-04T16:00:11+00:00"
     },
     {
-     "title": "澳洲男子淘出了重「金」，鑑定後竟是更稀有的 46 億年隕石",
-     "summary": "在著名的淘金聖地撿到一塊沉甸甸、金屬探測器狂響的怪石，任誰都會以為自己發大財了。2015 年，澳洲男子大衛·霍 […]",
+     "title": "HN Jobs Trends",
+     "summary": "Article URL: https://hnjobs.mathieularose.com/ Comments URL: https://news.ycombinator.com/item?id=50762554 Points: 193 # Comments: 115",
      "image": "",
-     "url": "https://technews.tw/2026/12/03/australian-man-finds-heavy-gold-identified-as-rarer-4-6-billion-year-old-meteorite/",
-     "source": "科技新報 TechNews",
-     "published": "2026-12-03T14:06:03+00:00"
-    },
-    {
-     "title": "Cheaper, better, more efficient? Ford’s next hands-free assist.",
-     "summary": "It will show up first in the sub-$30,000 Fathom, then other gas and electric models.",
-     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Ford-ADAS-500x500.jpg",
-     "url": "https://arstechnica.com/cars/2026/12/cheaper-better-more-efficient-fords-next-hands-free-assist/",
-     "source": "Ars Technica",
-     "published": "2026-12-03T14:00:19+00:00"
-    },
-    {
-     "title": "Rethinking governance for AI at scale",
-     "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signa…",
-     "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Mastercard-e-Brief-cover.png",
-     "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
-     "source": "MIT Tech Review AI",
-     "published": "2026-12-03T14:00:00+00:00"
-    },
-    {
-     "title": "Building for two complementary modes of AI work",
-     "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer…",
-     "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/iStock-2242086687_c42369.jpg",
-     "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
-     "source": "MIT Tech Review AI",
-     "published": "2026-12-03T14:00:00+00:00"
-    },
-    {
-     "title": "I wish we’d stop talking about how we’re going to cure cancer",
-     "summary": "Article URL: https://www.science.org/content/blog-post/stop-it-just-stop-it Comments URL: https://news.ycombinator.com/item?id=50744748 Points: 1075 # Comments: 607",
-     "image": "",
-     "url": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
+     "url": "https://hnjobs.mathieularose.com/",
      "source": "Hacker News Front Page",
-     "published": "2026-12-03T12:40:15+00:00"
+     "published": "2026-12-04T15:57:57+00:00"
     },
     {
-     "title": "台積電先進製程布局再跨一步！龍潭科學園區三期核定，目標 2028 年底取得用地",
-     "summary": "備受半導體產業關注的擴廠用地問題迎來重大進展！行政院已正式核定「龍潭科學園區擴建計畫」（龍科三期），為台積電及 […]",
+     "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+     "summary": "Article URL: https://cleanyour.tv Comments URL: https://news.ycombinator.com/item?id=50762368 Points: 180 # Comments: 79",
      "image": "",
-     "url": "https://finance.technews.tw/2026/12/03/phase-3-of-longtan-science-park-approved/",
+     "url": "https://cleanyour.tv",
+     "source": "Hacker News Front Page",
+     "published": "2026-12-04T15:44:29+00:00"
+    },
+    {
+     "title": "Richest 0.01% of Americans now hold their largest share of wealth in US history",
+     "summary": "Article URL: https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j Comments URL: https://news.ycombinator.com/item?id=50761388 Points: 442 # Comments: 301",
+     "image": "",
+     "url": "https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j",
+     "source": "Hacker News Front Page",
+     "published": "2026-12-04T14:37:23+00:00"
+    },
+    {
+     "title": "華邦電 11 月營收突破 300 億元大關創新高，前 11 個月年增超過 200%",
+     "summary": "DRAM大廠華邦電公布11月（含新唐科技等子公司）合併營收，受惠於記憶體市況升溫及客製化記憶體、快閃記憶體出貨 […]",
+     "image": "",
+     "url": "https://finance.technews.tw/2026/12/04/winbonds-november-revenue-surpasses-nt30-billion-mark-hitting-a-new-high/",
      "source": "科技新報 TechNews",
-     "published": "2026-12-03T12:15:57+00:00"
+     "published": "2026-12-04T13:40:29+00:00"
     },
     {
-     "title": "AMD gives Ryzen 8000 lineup a second run with 7 new variants",
-     "summary": "New chip models match old variants, with 100 MHz trimmed off the clock speed.",
-     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/AMD_Ryzen_8000_G-Series-Processors-500x426.png",
-     "url": "https://arstechnica.com/gadgets/2026/12/amd-gives-ryzen-8000-lineup-a-second-run-with-seven-new-variants/",
-     "source": "Ars Technica",
-     "published": "2026-12-03T12:15:38+00:00"
-    },
-    {
-     "title": "立積11月營收3.30 億元",
-     "summary": "立積（4968）今（3）日公布 11 月營收，達 3.30 億元，較 10 月成長 0.0%，較去年同期成長 […]",
+     "title": "神盾以換股加現金收購創星電路設計 95% 股權，搶攻 AI 與智慧記憶體版圖",
+     "summary": "IC設計廠神盾與創星電路設計公司於12月4日分別召開董事會，決議通過以股份交換及現金收購方式，由神盾取得創星電 […]",
      "image": "",
-     "url": "https://finance.technews.tw/2026/12/03/richwave-4968-202611-financial-report/",
+     "url": "https://finance.technews.tw/2026/12/04/egis-acquires-95-stake-in-chuangxing-circuit-design-via-stock-and-cash-deal/",
      "source": "科技新報 TechNews",
-     "published": "2026-12-03T10:10:04+00:00"
+     "published": "2026-12-04T13:20:20+00:00"
     },
     {
-     "title": "記憶體頻寬持續卡關！特斯拉傳取消車用 AI4.5 晶片，可能以 AI5 / AI6 補位",
-     "summary": "《The Information》報導，特斯拉在開發 AI4.5 車用晶片時遭遇記憶體頻寬問題，馬斯克已決定放 […]",
+     "title": "馬斯克再挺哥們！嘲諷黃仁勳國會聽證會根本是作秀，若自己上場會格外精彩",
+     "summary": "輝達（NVIDIA）執行長黃仁勳週四出席美國聯邦參議院公開聽證會，遭到民主、共和兩黨議員輪番質詢，議題涵蓋個人 […]",
      "image": "",
-     "url": "https://technews.tw/2026/12/03/tesla-scraps-ai4-5-chip-over-memory-bandwidth-issues/",
+     "url": "https://finance.technews.tw/2026/12/04/mocking-jensen-huangs-congressional-hearing-as-nothing-more-than-a-stunt/",
      "source": "科技新報 TechNews",
-     "published": "2026-12-03T10:00:02+00:00"
+     "published": "2026-12-04T11:15:03+00:00"
     },
     {
-     "title": "Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs",
-     "summary": "arXiv:2612.02471v1 Announce Type: new Abstract: A proof assistant can check a proof correctly while an interface displays the wrong result. We study how language models respond to such reports using 1…",
+     "title": "Knowledge compression and reuse in AI and human contributions to mathematics",
+     "summary": "arXiv:2612.04372v1 Announce Type: new Abstract: Science is cumulative. The abundant results now generated by AI agents are therefore useful for the advancement of science only if they compress knowled…",
      "image": "",
-     "url": "https://arxiv.org/abs/2612.02471",
+     "url": "https://arxiv.org/abs/2612.04372",
      "source": "arXiv cs.AI",
-     "published": "2026-12-03T05:00:00+00:00"
+     "published": "2026-12-04T05:00:00+00:00"
     },
     {
-     "title": "A possible path towards intelligence",
-     "summary": "arXiv:2612.02533v1 Announce Type: new Abstract: How neural architecture supports simultaneously coherent computation and associations between distant concepts remains an open question. We propose that…",
+     "title": "The Impossibility of Universal Alignment: What Must be Sacrificed?",
+     "summary": "arXiv:2612.04420v1 Announce Type: new Abstract: AI alignment is commonly framed as a fixed target: an AI system learns what people want and then optimizes for it. This framing breaks down when AI agen…",
      "image": "",
-     "url": "https://arxiv.org/abs/2612.02533",
+     "url": "https://arxiv.org/abs/2612.04420",
      "source": "arXiv cs.AI",
-     "published": "2026-12-03T05:00:00+00:00"
+     "published": "2026-12-04T05:00:00+00:00"
+    },
+    {
+     "title": "SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills",
+     "summary": "arXiv:2612.04441v1 Announce Type: new Abstract: At Tencent, a large language model (LLM) agent automates training, evaluation, and deployment workflows on an enterprise machine learning (ML) platform.…",
+     "image": "",
+     "url": "https://arxiv.org/abs/2612.04441",
+     "source": "arXiv cs.AI",
+     "published": "2026-12-04T05:00:00+00:00"
+    },
+    {
+     "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+     "summary": "arXiv:2612.04464v1 Announce Type: new Abstract: Can an agent carry out a full day of organizational work correctly without supervision? Such work requires an agent to infer obligations, reprioritize o…",
+     "image": "",
+     "url": "https://arxiv.org/abs/2612.04464",
+     "source": "arXiv cs.AI",
+     "published": "2026-12-04T05:00:00+00:00"
     }
    ]
   },
@@ -271,132 +271,132 @@
    "label": "運動",
    "items": [
     {
-     "title": "Will Suns' swap of Jalen Green for Dejounte Murray change anything in the West?",
-     "summary": "Phoenix and New Orleans exchanged guards on Wednesday night in a trade that gives both players a fresh start.",
+     "title": "Betr Promo Code YAHOOBONUS: Up to $200 Back in Bonus + a Free $10 Pick for Spurs vs. Mavericks",
+     "summary": "Use the Betr promo code YAHOOBONUS to earn $210 for Spurs at Mavericks, featuring a rematch of two of the NBA’s brightest stars, Victor Wembanyama and Cooper Flagg. New players get four No Sweat Token…",
+     "image": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/betr-picks-banner-cta_6640.jpg",
+     "url": "https://sports.yahoo.com/betting/promos/article/betr-promo-code-yahoobonus-up-to-200-back-in-bonus--a-free-10-pick-for-spurs-vs-mavericks-190000166.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-04T19:00:00+00:00"
+    },
+    {
+     "title": "Jalen Brunson on Knicks 12-10 start: 'We haven't been the team we know we could be'",
+     "summary": "The Knicks are 16th in the league in offense and haven't been bad, but not what we saw last Spring.",
      "image": "",
-     "url": "https://sports.yahoo.com/nba/article/will-suns-swap-of-jalen-green-for-dejounte-murray-change-anything-in-the-west-181615456.html",
+     "url": "https://sports.yahoo.com/nba/articles/jalen-brunson-knicks-12-10-184210055.html",
      "source": "Yahoo Sports NBA",
-     "published": "2026-12-03T18:16:15+00:00"
+     "published": "2026-12-04T18:42:10+00:00"
     },
     {
-     "title": "Kings fire Doug Christie amid NBA-worst 2-19 start: Sacramento still searching for head coach stability",
-     "summary": "The Kings reportedly didn't want to change coaches during Darius Acuff Jr.'s rookie season, but Christie clearly forced their hand",
-     "image": "https://sportshub.cbsistatic.com/i/2026/12/03/4581302b-7207-4e06-8333-d895cb0175ec/untitled-design-82.png",
-     "url": "https://www.cbssports.com/nba/news/kings-fire-doug-christie-stability-darius-acuff/",
-     "source": "CBS Sports NBA",
-     "published": "2026-12-03T18:10:16+00:00"
+     "title": "NFL to investigate Eagles’ handling of Jalen Hurts’ blood clot diagnosis",
+     "summary": "NFL Players Association also involved in process Blood clot in Hurts’ left calf traveled to his lungs The NFL and NFL Players Association are officially launching an independent investigation into the…",
+     "image": "https://i.guim.co.uk/img/media/496e9d82fcbb2aaffee8f57c238ac72149131536/471_0_4307_3447/master/4307.jpg?width=140&quality=85&auto=format&fit=max&s=06edcf73418f50732e22019cb850e151",
+     "url": "https://www.theguardian.com/sport/2026/dec/04/nfl-investigate-philadelphia-agles-handling-jalen-hurts-blood-clot-diagnosis",
+     "source": "Guardian Sport",
+     "published": "2026-12-04T18:37:08+00:00"
     },
     {
-     "title": "2026-27 NBA Minutes Report: How Myles Turner's injury, Ja Morant's return, more impact rotations",
-     "summary": "Digging into shifting rotations, uncovering which players deserve more attention or are falling out of favor.",
+     "title": "Defense is ‘the only thing that matters’ after Cavs player-only meeting",
+     "summary": "The Cavs held a players-only meeting to figure out where things are going wrong.",
+     "image": "https://media.zenfs.com/en/sb_nation_articles_115/90689323a654a046e3b6b91f85111c08.jpg",
+     "url": "https://sports.yahoo.com/nba/articles/defense-only-thing-matters-cavs-175327246.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-04T17:53:27+00:00"
+    },
+    {
+     "title": "Yahoo Perfect 5: Victor Wembanyama and Jalen Johnson lead my NBA Cup quarterfinal lineup",
+     "summary": "Fantasy basketball analyst Dan Titus breaks down his Perfect 5 lineup for Friday's NBA action.",
      "image": "",
-     "url": "https://sports.yahoo.com/nba/articles/2026-27-nba-minutes-report-180957813.html",
+     "url": "https://sports.yahoo.com/fantasy/article/yahoo-perfect-5-victor-wembanyama-and-jalen-johnson-lead-my-nba-cup-quarterfinal-lineup-173528256.html",
      "source": "Yahoo Sports NBA",
-     "published": "2026-12-03T18:09:57+00:00"
+     "published": "2026-12-04T17:35:28+00:00"
     },
     {
-     "title": "JJ Redick turns to unlikely Lakers hero after two weeks on the bench",
-     "summary": "JJ Redick made made multiple changes to the playing rotation that had a positive impact.",
-     "image": "https://media.zenfs.com/en/ny_post_sports_articles_389/16b669b7d458dfe89834ec7df19e82a7.jpg",
-     "url": "https://sports.yahoo.com/nba/articles/jj-redick-turns-unlikely-lakers-180034486.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-03T18:00:34+00:00"
-    },
-    {
-     "title": "Sacramento Kings reportedly fire head coach Doug Christie after 2-19 start",
-     "summary": "Assistant coach Mike Woodson will step in as interim coach, but Tom Thibodeau is considered a long-term target.",
-     "image": "",
-     "url": "https://sports.yahoo.com/nba/articles/sacramento-kings-reportedly-fire-head-174223565.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-03T17:42:23+00:00"
-    },
-    {
-     "title": "Gukesh Dommaraju draws another blank as Javokhir Sindarov inches closer to world chess title",
-     "summary": "Sindarov neutralizes Gukesh’s English surprise Uzbek challenger maintains two-point advantage Gukesh has six games left to salvage title defense How Sindarov reached the brink of immortality The battl…",
-     "image": "https://i.guim.co.uk/img/media/f17809bb5e8f17154a745cc8b5d3ce4ee090fa02/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=26cb4de844d8e7a0b311663f9f55309c",
-     "url": "https://www.theguardian.com/sport/2026/dec/03/world-chess-championship-2026-game-8-gukesh-sindarov-draw",
+     "title": "Donald Trump says he’s prepared to ‘be involved’ in MLB lockout",
+     "summary": "US president ready to intervene ‘if it helps’ MLB owners locked out players on Wednesday Donald Trump has said he ⁠would intervene in Major League Baseball’s labor dispute “at the right point” ⁠but in…",
+     "image": "https://i.guim.co.uk/img/media/e50f0ec394f46f67e5751b0fef6414f552500e00/988_0_5208_4166/master/5208.jpg?width=140&quality=85&auto=format&fit=max&s=d1b2a0b1d8feda56b819319a3efa4844",
+     "url": "https://www.theguardian.com/sport/2026/dec/04/donald-trump-prepared-to-intervene-in-major-league-baseballs-labor-dispute",
      "source": "Guardian Sport",
-     "published": "2026-12-03T17:41:49+00:00"
+     "published": "2026-12-04T16:55:11+00:00"
     },
     {
-     "title": "Trump wins to set up O'Sullivan quarter-final",
-     "summary": "Former world number one Judd Trump defeats Joe O'Connor to set up an enticing UK Championship quarter-final against eight-time winner Ronnie O'Sullivan.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cf93/live/7e2deb40-ef40-11f1-a094-5fdc692f3e33.png",
-     "url": "https://www.bbc.co.uk/sport/snooker/articles/cx5y1264lg4do?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Sport",
-     "published": "2026-12-03T17:21:05+00:00"
-    },
-    {
-     "title": "‘Mauricio has a huge personality’: former players on excelling under Pochettino",
-     "summary": "Former charges at Espanyol and Spurs say Argentinian can succeed at Manchester United if the squad embrace his methods Mauricio Pochettino is doing what he can to mould Manchester United’s players in…",
-     "image": "https://i.guim.co.uk/img/media/3e939130c62daa9fc133e7a303a2ee86e5304952/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=4bc4ff5f1e7699e41223e43676899b13",
-     "url": "https://www.theguardian.com/football/2026/dec/03/mauricio-pochettino-personality-former-players-manchester-united",
-     "source": "Guardian Sport",
-     "published": "2026-12-03T17:00:20+00:00"
-    },
-    {
-     "title": "I can do better when racing Leclerc, says Hamilton",
-     "summary": "Lewis Hamilton says he \"can do better\" in terms of avoiding on-track conflict with Ferrari team-mate Charles Leclerc.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/29e3/live/abe23580-ef10-11f1-bd44-5519a705eaf5.jpg",
-     "url": "https://www.bbc.co.uk/sport/formula1/articles/cmj4rl8k8g8wo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Sport",
-     "published": "2026-12-03T15:48:27+00:00"
-    },
-    {
-     "title": "NBA quarter-mark grades for every East team: Celtics out the gate strong; reigning champ Knicks show weakness",
-     "summary": "Meanwhile, the 76ers are outrunning their flaws (for now) and the Cavaliers look like a disaster",
-     "image": "https://sportshub.cbsistatic.com/i/2026/12/03/e0015d75-5d67-4b60-9db7-46441a0b3627/brunson-getty.png",
-     "url": "https://www.cbssports.com/nba/news/nba-quarter-mark-grades-eastern-conference/",
+     "title": "NBA quarter-mark grades for every West team: Spurs, Lakers cruising along; Thunder decimated by injuries",
+     "summary": "Meanwhile, the Grizzlies and Trail Blazers have been two of the league's biggest surprises",
+     "image": "https://sportshub.cbsistatic.com/i/2026/12/04/7d5cc2db-2ef4-4835-a004-90df842117ac/wemby-dunk-getty.png",
+     "url": "https://www.cbssports.com/nba/news/nba-quarter-mark-grades-western-conference/",
      "source": "CBS Sports NBA",
-     "published": "2026-12-03T15:24:50+00:00"
+     "published": "2026-12-04T16:43:12+00:00"
     },
     {
-     "title": "Deadpool v Wolverine: Hugh Jackman nears Norwich stake before Wrexham clash",
-     "summary": "Ryan Reynolds’ Wrexham visit Carrow Road on Saturday Jackman on the verge of ownership stake with Canaries The last time Wolverine and Deadpool were seen together they were fighting the Time Ripper on…",
-     "image": "https://i.guim.co.uk/img/media/45abf8c1868930661facebb1c30b56220f5183ef/253_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=c8a8929819a212bd7477442babe34e75",
-     "url": "https://www.theguardian.com/football/2026/dec/03/deadpool-v-wolverine-derby-hugh-jackman-nears-stake-norwich-wrexham-championship",
+     "title": "Manchester United ‘not in best mental state’ before ‘must-win’ visit of Coventry",
+     "summary": "Mauricio Pochettino keen to fix team’s low confidence United have lost manager’s first three league matches Mauricio Pochettino believes ­that Manchester United’s “mental state” is affecting performan…",
+     "image": "https://i.guim.co.uk/img/media/d89efcbb9af56e539a5bc7073ae27c742bcb9643/1506_346_4189_3353/master/4189.jpg?width=140&quality=85&auto=format&fit=max&s=e197b5474fc52207b521c3bfbd3583a3",
+     "url": "https://www.theguardian.com/football/2026/dec/04/manchester-united-not-in-best-mental-state-before-must-win-visit-of-coventry",
      "source": "Guardian Sport",
-     "published": "2026-12-03T14:43:43+00:00"
+     "published": "2026-12-04T16:27:17+00:00"
     },
     {
-     "title": "Mahomes vs. Stafford in NFL Week 13; LeBron heats up from deep; Miami wins National Signing Day",
-     "summary": "Plus, the Pelicans agree to a late-night NBA trade with the Suns",
-     "image": "https://sportshub.cbsistatic.com/i/2026/12/01/bdc97882-1cde-4551-a24f-4786d80039f8/staffordmahomes.jpg",
-     "url": "https://www.cbssports.com/nfl/news/mahomes-stafford-nfl-lebron-nba-miami-national-signing-day/",
+     "title": "'No plans' to loan out teenager Dowman - Arteta",
+     "summary": "Arsenal manager Mikel Arteta says \"there are no plans to do that\" when asked if the Premier League champions were looking to loan out teenage midfielder Max Dowman in the January transfer window.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5b3d/live/43ee4ff0-effa-11f1-9413-21c989950c18.jpg",
+     "url": "https://www.bbc.co.uk/sport/football/articles/c6pw4ng7kg15o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Sport",
+     "published": "2026-12-04T16:00:12+00:00"
+    },
+    {
+     "title": "2026 NBA betting promos: Get almost $4,000 in bonuses from top online betting apps, sportsbooks on Friday 12/4",
+     "summary": "Top NBA betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
+     "image": "https://sportshub.cbsistatic.com/i/2026/10/28/898b002a-1dae-47bc-8bed-9266ee27a8b2/lebron-jams-sixers.jpg",
+     "url": "https://www.cbssports.com/betting/news/2026-nba-betting-promos-get-almost-4000-bonuses-top-online-betting-apps-sportsbooks-friday-124/",
      "source": "CBS Sports NBA",
-     "published": "2026-12-03T14:03:47+00:00"
+     "published": "2026-12-04T15:53:07+00:00"
     },
     {
-     "title": "The Chiefs have long been at ease with moral risk. Justin Tucker’s signing is a whole new level | Alex Kirshner",
-     "summary": "Kansas City are willing to give opportunities to players with dubious off-field histories. Their move for a new kicker almost seems like provocation though I have long liked the idea of Andy Reid bein…",
-     "image": "https://i.guim.co.uk/img/media/a67a640b56bfecac39aa88b8ddca100f14b01c56/0_0_4345_3478/master/4345.jpg?width=140&quality=85&auto=format&fit=max&s=0f36127822bc32bc4fe537e564300962",
-     "url": "https://www.theguardian.com/sport/2026/dec/03/justin-tucker-kansas-city-chiefs-kicker",
+     "title": "Norris heads Verstappen in Abu Dhabi practice",
+     "summary": "McLaren's Lando Norris is fastest from Red Bull's Max Verstappen in Friday practice at the Abu Dhabi Grand Prix.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1928/live/a85f0020-efea-11f1-94e8-f5fc2bd6120d.jpg",
+     "url": "https://www.bbc.co.uk/sport/formula1/articles/cm3vgey1evpxo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Sport",
+     "published": "2026-12-04T15:19:52+00:00"
+    },
+    {
+     "title": "Fernandes needs to show calmness and manners with officials - Pochettino",
+     "summary": "Manchester United manager Mauricio Pochettino calls on captain Bruno Fernandes to improve his manners and have some empathy with officials.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d607/live/d955d820-efef-11f1-99b6-a35a62fa4264.jpg",
+     "url": "https://www.bbc.co.uk/sport/football/articles/c6jd7jvv0k31o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Sport",
+     "published": "2026-12-04T15:14:51+00:00"
+    },
+    {
+     "title": "Klay Thompson passes Ray Allen on NBA 3-point list, strengthening case as second greatest shooter in history",
+     "summary": "Thompson jumped Allen for third on the all-time 3-point list on Thursday amid his bounce-back season with the Heat",
+     "image": "https://sportshub.cbsistatic.com/i/2026/12/04/cb563630-5dcf-405e-a903-315fd1eca25d/klay-getty.png",
+     "url": "https://www.cbssports.com/nba/news/klay-thompson-nba-3-point-list-second-greatest-shooter-ray-allen/",
+     "source": "CBS Sports NBA",
+     "published": "2026-12-04T14:59:27+00:00"
+    },
+    {
+     "title": "Hawks vs. 76ers odds, picks, NBA Cup predictions, time: Use Polymarket promo code CBSSPORTS for $25 bonus",
+     "summary": "See the latest odds, picks, and predictions for Atlanta Hawks vs. Philadelphia 76ers in Friday's NBA Cup quarterfinals.",
+     "image": "https://sportshub.cbsistatic.com/i/2026/12/04/c452d292-8dcd-4441-adb0-8574738b47f9/lebron-james-76ers.jpg",
+     "url": "https://www.cbssports.com/prediction/news/hawks-vs-76ers-odds-picks-nba-cup-predictions-time-use-polymarket-promo-code-cbssports-for-25-bonus/",
+     "source": "CBS Sports NBA",
+     "published": "2026-12-04T14:47:15+00:00"
+    },
+    {
+     "title": "England unthinkable without 150-cap Bronze",
+     "summary": "Lucy Bronze is in line to make her 150th appearance for her country as England look to confirm their place in the 2027 Women's World Cup on Saturday.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ea/live/c737db50-efe2-11f1-aa70-5520e578d71a.jpg",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cmwy0ngz2yv8o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Sport",
+     "published": "2026-12-04T13:37:14+00:00"
+    },
+    {
+     "title": "Why are so many people celebrating the struggles of the great Nikola Jokić?",
+     "summary": "The Nuggets star’s haters have been sharpening their knives ever since he rose to prominence. Now they’re ready to feast Had somebody watched Wednesday night’s Philadelphia 76ers-Denver Nuggets game w…",
+     "image": "https://i.guim.co.uk/img/media/db04c922e5c4c3a7f2e6d597d403a454a0a53b4b/271_0_6720_5379/master/6720.jpg?width=140&quality=85&auto=format&fit=max&s=e087ec2b1194fc1a6b841b9164a9b8e3",
+     "url": "https://www.theguardian.com/sport/2026/dec/04/nikola-jokic-nuggets-nba",
      "source": "Guardian Sport",
-     "published": "2026-12-03T13:48:29+00:00"
-    },
-    {
-     "title": "Dejounte Murray-Jalen Green trade grades: Pelicans, Suns swap problems as two guards get fresh starts",
-     "summary": "New Orleans continues to befuddle the mind (and logic), while Phoenix could finally get its true point guard",
-     "image": "https://sportshub.cbsistatic.com/i/2026/12/03/d620eeb1-1538-4f60-9dcc-0e1152461400/murray-getty.png",
-     "url": "https://www.cbssports.com/nba/news/dejounte-murray-jalen-green-trade-grades-pelicans-suns/",
-     "source": "CBS Sports NBA",
-     "published": "2026-12-03T13:30:29+00:00"
-    },
-    {
-     "title": "How Genk goalkeepers became envy of Europe",
-     "summary": "Europe's top clubs all want to know how Genk have become so prolific in producing impressive young goalkeepers.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9db7/live/e2119430-ee60-11f1-b48a-a788ca38e8ae.jpg",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cwr7gl1p8zvyo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Sport",
-     "published": "2026-12-03T13:16:31+00:00"
-    },
-    {
-     "title": "Pro Ref admits VAR error over Gyokeres handball",
-     "summary": "Referees' body Pro Ref tells Manchester City there should have been an on-field VAR penalty review for handball by Arsenal's Viktor Gyokeres on Sunday.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c317/live/35c6ade0-ed6c-11f1-ae3c-8f16736f1535.jpg",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cwq6ev29m383o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Sport",
-     "published": "2026-12-03T11:08:51+00:00"
+     "published": "2026-12-04T10:00:43+00:00"
     }
    ]
   }
