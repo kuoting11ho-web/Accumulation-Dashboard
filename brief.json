@@ -1,112 +1,24 @@
 {
- "generated": "2026-12-04T19:13:39.676300+00:00",
+ "generated": "2026-12-04T21:31:01.444974+00:00",
  "streams": {
   "world": {
    "label": "世界",
    "items": [
     {
-     "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-     "summary": "Trump's former national security adviser is sentenced to six months in prison.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c25/live/524418d0-f015-11f1-99b6-a35a62fa4264.jpg",
-     "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "published": "2026-12-04T19:07:37+00:00"
-    },
-    {
-     "title": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
-     "summary": "Prosecutors sought a prison term of five years for John Bolton, the former Trump White House advisor who once served as U.S. ambassador to the United Nations.",
+     "title": "Bitcoin faces a race against time to prepare for quantum threat",
+     "summary": "The challenge for Bitcoin is not just cracking the quantum problem, but getting its decentralized community to agree on a solution and put it into action.",
      "image": "",
-     "url": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
+     "url": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
      "source": "CNBC Top News",
-     "published": "2026-12-04T19:00:46+00:00"
+     "published": "2026-12-04T21:28:07+00:00"
     },
     {
-     "title": "《TAIPEI TIMES》 Taiwan’s Lin Yu-ting claims gold",
-     "summary": "/ Staff writer, with CNA Olympic boxing champion Lin Yu-ting （林郁婷） won gold at the World Boxing C...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/focus/breakingnews/5663519",
-     "source": "自由時報",
-     "published": "2026-12-04T19:00:00+00:00"
-    },
-    {
-     "title": "《TAIPEI TIMES》 Rules to curb spy-linked detectives",
-     "summary": "CROSS-BORDER REPRESSION: Premier Cho Jung-tsai said that there are more cases of firms targeting Tai...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/focus/breakingnews/5663517",
-     "source": "自由時報",
-     "published": "2026-12-04T19:00:00+00:00"
-    },
-    {
-     "title": "《TAIPEI TIMES》 Taiwan can contribute to global green plans: official",
-     "summary": "‘AI FOR CLIMATE’:As about 90% of the world’s AI servers are designed or manufactured in Taiwan, its ...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/focus/breakingnews/5663521",
-     "source": "自由時報",
-     "published": "2026-12-04T19:00:00+00:00"
-    },
-    {
-     "title": "《TAIPEI TIMES》 TSMC continues site search after Longtan expansion approved",
-     "summary": "/ Staff writer, with CNA Taiwan Semiconductor Manufacturing Co （TSMC, 台積電） said yesterday that it...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/focus/breakingnews/5663522",
-     "source": "自由時報",
-     "published": "2026-12-04T19:00:00+00:00"
-    },
-    {
-     "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
-     "summary": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang.",
-     "image": "",
-     "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
-     "source": "CNBC Top News",
-     "published": "2026-12-04T18:58:12+00:00"
-    },
-    {
-     "title": "US judge says Kennedy Center can close in bump for Trump",
-     "summary": "Renovation of performing arts venue one of several efforts Trump has made to transform US capital in his likeness.",
-     "image": "",
-     "url": "https://www.aljazeera.com/news/2026/12/4/us-judge-says-kennedy-center-can-close-in-bump-for-trump?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-04T18:53:21+00:00"
-    },
-    {
-     "title": "What is Sarov, and why is it central to Russia’s nuclear weapons programme?",
-     "summary": "Sarov, a closed Russian city, remains shrouded in secrecy following a deadly blast at its nuclear research facility.",
-     "image": "",
-     "url": "https://www.aljazeera.com/news/2026/12/4/what-is-sarov-and-why-is-it-central-to-russias-nuclear-weapons-programme?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-04T18:47:22+00:00"
-    },
-    {
-     "title": "Democrats secure 260 seats in US House – the most in more than 30 years",
-     "summary": "The win in a rural district in Minnesota will help set up a contentious final two years of Trump’s presidency.",
-     "image": "",
-     "url": "https://www.aljazeera.com/news/2026/12/4/democrats-secure-260-seats-in-us-house-the-most-in-more-than-30-years?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-04T18:46:21+00:00"
-    },
-    {
-     "title": "Thousands flock to Cuban beach in search of shipwreck’s washed-up goods",
-     "summary": "Chocolate, beer, cigarettes and electrical goods were among items strewn along coast after cargo ship sank in storm Thousands of people flocked this week to a stretch of beach west of Havana strewn wi…",
-     "image": "https://i.guim.co.uk/img/media/ebebc565ec82a1c289e6608173daf90e18ebd4cf/884_0_6688_5350/master/6688.jpg?width=140&quality=85&auto=format&fit=max&s=61ca110d502a3d6f2681efeb35266c8e",
-     "url": "https://www.theguardian.com/world/2026/dec/04/cuba-cargo-ship-wreck-halima",
-     "source": "Guardian World",
-     "published": "2026-12-04T18:38:47+00:00"
-    },
-    {
-     "title": "S&P 500 falls 1%, Nasdaq slides 2% as investors move out of Nvidia and other AI stocks: Live updates",
+     "title": "Dow drops nearly 400 points, Nasdaq loses 2% as Nvidia leads tech sell-off",
      "summary": "The S&P 500 fell on Friday as pressure grew on artificial intelligence stocks.",
      "image": "",
      "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
      "source": "CNBC Top News",
-     "published": "2026-12-04T18:34:42+00:00"
-    },
-    {
-     "title": "Trump’s ex-national security adviser Bolton sentenced to six months in prison",
-     "summary": "Top Trump critic, who served in president's first term, pleaded guilty to mishandling classified info in June.",
-     "image": "",
-     "url": "https://www.aljazeera.com/news/2026/12/4/trump-ex-national-security-adviser-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-04T18:31:20+00:00"
+     "published": "2026-12-04T21:25:21+00:00"
     },
     {
      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
@@ -114,23 +26,111 @@
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg",
      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
-     "published": "2026-12-04T18:24:10+00:00"
+     "published": "2026-12-04T21:13:36+00:00"
     },
     {
-     "title": "Five killed in explosion at Russian nuclear centre, officials say",
-     "summary": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7e8a/live/ca0dab10-eff7-11f1-99b6-a35a62fa4264.jpg",
-     "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+     "title": "10-year Treasury yield slides after unexpected November decline in jobs",
+     "summary": "Treasury yields were lower on Friday as the economy unexpectedly lost 6,000 jobs in November.",
+     "image": "",
+     "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
+     "source": "CNBC Top News",
+     "published": "2026-12-04T21:11:46+00:00"
+    },
+    {
+     "title": "川普前國安顧問波頓遭判6個月徒刑　川普稱罪有應得",
+     "summary": "曾在美國總統川普第一任期擔任國家安全顧問、後來成為川普批評者的波頓因不當處理機密資訊，今天遭判處6個月有期徒刑。川普對判決表示歡迎，還發文痛批波頓是「徹頭徹尾的卑鄙小人」，並稱他沒有好好為美...…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/world/breakingnews/5663552",
+     "source": "自由時報",
+     "published": "2026-12-04T21:00:03+00:00"
+    },
+    {
+     "title": "Federal court allows Kennedy Center's main building to close for renovations",
+     "summary": "The judge wrote that the center's main facilities and its finances are in such \"a deeply regrettable state\" that anything short of a full closure \"would be detrimental to the public interest.\"",
+     "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5000x3333+0+0/resize/5000x3333!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F73%2Fc5%2Ffa48d26d44379e4c8b68fbb19168%2Fgettyimages-2295439750.jpg",
+     "url": "https://www.npr.org/2026/12/04/nx-s1-6065248/kennedy-center-closure-renovations",
+     "source": "NPR News",
+     "published": "2026-12-04T20:55:52+00:00"
+    },
+    {
+     "title": "OpenAI tells employees it must ‘lean into the pressures’ of being public company",
+     "summary": "Brockman's memo comes as OpenAI is gearing up for a potentially massive IPO that is expected to take place next year.",
+     "image": "",
+     "url": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
+     "source": "CNBC Top News",
+     "published": "2026-12-04T20:51:32+00:00"
+    },
+    {
+     "title": "Mosquitoes swarm Khartoum as authorities step up control campaigns",
+     "summary": "War-damaged infrastructure and inadequate sanitation fuel the spread of mosquito-borne diseases in Khartoum.",
+     "image": "",
+     "url": "https://www.aljazeera.com/news/2026/12/4/mosquitoes-swarm-khartoum-as-authorities-step-up-control-campaigns?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-04T20:33:25+00:00"
+    },
+    {
+     "title": "軌道經濟帶動沿線房市 2027房市潛力區出列",
+     "summary": "北台灣軌道建設陸續進入通車或完工階段，2027年房市潛力區也逐漸浮現！三鶯線已於今年6月通車，桃園捷運綠線北段力拚年底通車，萬大線第一期工程也接近完工，隨著交通條件改善，加上老舊市區都更推進，過去受限於交通或發展條件的區域，有機會重新吸引購屋族目光。…",
+     "image": "",
+     "url": "https://estate.ltn.com.tw/article/29562",
+     "source": "自由時報",
+     "published": "2026-12-04T20:30:59+00:00"
+    },
+    {
+     "title": "【台北】房價直逼板橋！央北新案站上百萬單價 千億開發案蓄勢待發",
+     "summary": "在新建案拉抬下，新店央北重劃區近年房價水漲船高，指標建案價格已站穩百萬行情，緊追新板特區，穩居新北房價前段班，未來還有十四張百億開發案帶動，房價仍具支撐性。…",
+     "image": "",
+     "url": "https://estate.ltn.com.tw/article/29574",
+     "source": "自由時報",
+     "published": "2026-12-04T20:30:59+00:00"
+    },
+    {
+     "title": "Nidal Hasan execution to proceed after US Supreme Court denies appeal",
+     "summary": "Hasan is scheduled to be executed by firing squad after lawyers argued he still had the right to seek a review of case.",
+     "image": "",
+     "url": "https://www.aljazeera.com/news/2026/12/4/nidal-hasan-execution-to-proceed-after-us-supreme-court-denies-appeal?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-04T20:29:29+00:00"
+    },
+    {
+     "title": "Can Gadi Eisenkot replace Netanyahu as Israel’s leader?",
+     "summary": "Intense negotiations to form a coalition government continue.",
+     "image": "",
+     "url": "https://www.aljazeera.com/video/inside-story/2026/12/4/can-gadi-eisenkot-replace-netanyahu-as-israels-leader?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-04T20:21:51+00:00"
+    },
+    {
+     "title": "房貸繳完老屋卻難住 老宅延壽最高補65%還有金額上限",
+     "summary": "好不容易繳完房貸，老屋卻愈住愈不方便！樓梯爬不動、浴室怕滑倒，想換屋又得補一大筆錢。政府投入50億元推動老宅延壽，單項修繕最高補助65%，讓長輩留在老家多一個選擇，但同樣花40萬元修室內，一般戶和符合加碼條件的家庭，自付金額就可能差6萬元。…",
+     "image": "",
+     "url": "https://estate.ltn.com.tw/article/29566",
+     "source": "自由時報",
+     "published": "2026-12-04T20:20:00+00:00"
+    },
+    {
+     "title": "Outgoing ECB President Lagarde picked to head World Economic Forum",
+     "summary": "Christine Lagarde is set to accept the offer to chair the WEF and will likely assume her new role in March 2027.",
+     "image": "",
+     "url": "https://www.aljazeera.com/economy/2026/12/4/outgoing-ecb-president-lagarde-picked-to-head-world-economic-forum?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-04T20:19:52+00:00"
+    },
+    {
+     "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+     "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c25/live/524418d0-f015-11f1-99b6-a35a62fa4264.jpg",
+     "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
-     "published": "2026-12-04T18:19:52+00:00"
+     "published": "2026-12-04T20:13:49+00:00"
     },
     {
-     "title": "MPs say Burnham’s BBC licence fee plan could turn into winter fuel-style crisis",
-     "summary": "Proposal to extend fee to streamers faces growing backlash, with MPs reporting ‘a lot of incoming’ from constituents MPs are facing a groundswell of opposition to a plan to make subscribers of Netflix…",
-     "image": "https://i.guim.co.uk/img/media/efe105bd9151e03b534e7e0ba910f561170075f5/218_0_3051_2440/master/3051.jpg?width=140&quality=85&auto=format&fit=max&s=7406fbb59a98be32157d10beea33b529",
-     "url": "https://www.theguardian.com/media/2026/dec/04/burnham-bbc-licence-fee-plan-faces-mounting-opposition-from-mps",
-     "source": "Guardian Business",
-     "published": "2026-12-04T18:16:11+00:00"
+     "title": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter",
+     "summary": "Hasan and his legal team had filed an emergency request to halt the execution late Wednesday night.",
+     "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4200x2472+0+0/resize/4200x2472!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F51%2F28%2F1f6a8b4644538917845b9c4a475b%2Fgettyimages-2298257785.jpg",
+     "url": "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus",
+     "source": "NPR News",
+     "published": "2026-12-04T19:43:17+00:00"
     }
    ]
   },
@@ -138,36 +138,60 @@
    "label": "AI",
    "items": [
     {
-     "title": "The European Space Agency is seeking its own human spaceflight program",
-     "summary": "\"There's a huge uncertainty for Europe if we want to continue exploring space with humans.\"",
-     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2304012313-500x500.jpg",
-     "url": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/",
+     "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+     "summary": "Jensen Huang wants to believe Nvidia did nothing wrong.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308082820-500x500-1796413244.jpg",
+     "url": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
      "source": "Ars Technica",
-     "published": "2026-12-04T18:27:06+00:00"
+     "published": "2026-12-04T21:12:07+00:00"
     },
     {
-     "title": "Robot dogs and drones win DARPA's disaster triage challenge",
-     "summary": "How a university team mixed people and tech to decide who needs treatment fast.",
-     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-roboscout-cairo-ugv-smoke-high-res-Large-500x500.jpeg",
-     "url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
+     "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+     "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Foundation-Future-Industries-founder-and-robot-with-flags-500x500.jpg",
+     "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
      "source": "Ars Technica",
-     "published": "2026-12-04T17:37:42+00:00"
+     "published": "2026-12-04T20:37:49+00:00"
     },
     {
-     "title": "Research roundup: 6 cool science stories we almost missed",
-     "summary": "Plus: a bull and a donkey find forbidden love, Iron Age king was really a queen, and more.",
-     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/xylophone-500x500.jpg",
-     "url": "https://arstechnica.com/science/2026/12/research-roundup-6-cool-science-stories-we-almost-missed-8/",
+     "title": "Chrome will stop trusting popular HTTPS certificates in March",
+     "summary": "Google is suddenly hitting the gas on post-quantum HTTPS.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2021/03/Chrome-Getty-500x500.jpg",
+     "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
      "source": "Ars Technica",
-     "published": "2026-12-04T17:10:18+00:00"
+     "published": "2026-12-04T20:09:20+00:00"
     },
     {
-     "title": "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity",
-     "summary": "Northrop Grumman continues relying on SpaceX to launch its Cygnus cargo ship to the ISS.",
-     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/aniil_f9-500x500.jpg",
-     "url": "https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/",
+     "title": "Ars Live: How to make sure AI benefits society",
+     "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-500x500.jpg",
+     "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
      "source": "Ars Technica",
-     "published": "2026-12-04T16:16:49+00:00"
+     "published": "2026-12-04T19:48:39+00:00"
+    },
+    {
+     "title": "Claude still falls for old jailbreak exploits",
+     "summary": "Article URL: https://spectrum.ieee.org/anthropic-ipo-security Comments URL: https://news.ycombinator.com/item?id=50764475 Points: 189 # Comments: 93",
+     "image": "",
+     "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+     "source": "Hacker News Front Page",
+     "published": "2026-12-04T18:03:19+00:00"
+    },
+    {
+     "title": "Into which trinitarian heresy hath ye fallen?",
+     "summary": "Article URL: https://blesswrong.com Comments URL: https://news.ycombinator.com/item?id=50764235 Points: 209 # Comments: 127",
+     "image": "",
+     "url": "https://blesswrong.com",
+     "source": "Hacker News Front Page",
+     "published": "2026-12-04T17:48:54+00:00"
+    },
+    {
+     "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+     "summary": "Hi HN, I built Weavon, a drop-in Pandoc 3.13 replacement written in safe Rust. Pandoc ships as a 195 MB binary, and producing PDFs usually requires installing gigabytes of TeX Live. Weavon is a single…",
+     "image": "",
+     "url": "https://github.com/weavon/weavon",
+     "source": "Hacker News Front Page",
+     "published": "2026-12-04T16:03:19+00:00"
     },
     {
      "title": "AI 看世界的方式和大腦不同，「反向測試」揭露關鍵落差",
@@ -179,35 +203,11 @@
     },
     {
      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-     "summary": "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 391 # Comments: 259",
+     "summary": "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 587 # Comments: 397",
      "image": "",
      "url": "https://an.dywa.ng/ecc.html",
      "source": "Hacker News Front Page",
      "published": "2026-12-04T16:00:11+00:00"
-    },
-    {
-     "title": "HN Jobs Trends",
-     "summary": "Article URL: https://hnjobs.mathieularose.com/ Comments URL: https://news.ycombinator.com/item?id=50762554 Points: 193 # Comments: 115",
-     "image": "",
-     "url": "https://hnjobs.mathieularose.com/",
-     "source": "Hacker News Front Page",
-     "published": "2026-12-04T15:57:57+00:00"
-    },
-    {
-     "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-     "summary": "Article URL: https://cleanyour.tv Comments URL: https://news.ycombinator.com/item?id=50762368 Points: 180 # Comments: 79",
-     "image": "",
-     "url": "https://cleanyour.tv",
-     "source": "Hacker News Front Page",
-     "published": "2026-12-04T15:44:29+00:00"
-    },
-    {
-     "title": "Richest 0.01% of Americans now hold their largest share of wealth in US history",
-     "summary": "Article URL: https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j Comments URL: https://news.ycombinator.com/item?id=50761388 Points: 442 # Comments: 301",
-     "image": "",
-     "url": "https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j",
-     "source": "Hacker News Front Page",
-     "published": "2026-12-04T14:37:23+00:00"
     },
     {
      "title": "華邦電 11 月營收突破 300 億元大關創新高，前 11 個月年增超過 200%",
@@ -271,20 +271,60 @@
    "label": "運動",
    "items": [
     {
-     "title": "Betr Promo Code YAHOOBONUS: Up to $200 Back in Bonus + a Free $10 Pick for Spurs vs. Mavericks",
-     "summary": "Use the Betr promo code YAHOOBONUS to earn $210 for Spurs at Mavericks, featuring a rematch of two of the NBA’s brightest stars, Victor Wembanyama and Cooper Flagg. New players get four No Sweat Token…",
-     "image": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/betr-picks-banner-cta_6640.jpg",
-     "url": "https://sports.yahoo.com/betting/promos/article/betr-promo-code-yahoobonus-up-to-200-back-in-bonus--a-free-10-pick-for-spurs-vs-mavericks-190000166.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-04T19:00:00+00:00"
+     "title": "Woods still off the pace in comeback tournament",
+     "summary": "Tiger Woods cards five bogeys and two birdies in a marginally improved second round at the Hero World Challenge in the Bahamas.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/07dc/live/348814c0-f01c-11f1-b5c0-67be8ccceb6a.jpg",
+     "url": "https://www.bbc.co.uk/sport/golf/articles/c6m2lxdgjjx2o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Sport",
+     "published": "2026-12-04T20:50:21+00:00"
     },
     {
-     "title": "Jalen Brunson on Knicks 12-10 start: 'We haven't been the team we know we could be'",
-     "summary": "The Knicks are 16th in the league in offense and haven't been bad, but not what we saw last Spring.",
+     "title": "Joel Embiid: 'I just didn't want to be around basketball' due to health issues in past years",
+     "summary": "Embiid had played in just 57 games the previous two seasons but has been largely healthy this campaign.",
      "image": "",
-     "url": "https://sports.yahoo.com/nba/articles/jalen-brunson-knicks-12-10-184210055.html",
+     "url": "https://sports.yahoo.com/nba/articles/joel-embiid-just-didnt-want-204836304.html",
      "source": "Yahoo Sports NBA",
-     "published": "2026-12-04T18:42:10+00:00"
+     "published": "2026-12-04T20:48:36+00:00"
+    },
+    {
+     "title": "Today's top games to watch, best bets, odds: No. 2 Utah vs. No. 9 Texas Tech, NBA Cup quarterfinals and more",
+     "summary": "Find best bets and props for the biggest games in sports on Friday from the SportsLine Projection Model and top CBS Sports experts",
+     "image": "https://sportshub.cbsistatic.com/i/2026/10/24/c59aa3ed-49f5-43ad-b38e-4baf6f5e2760/devon-dampier.jpg",
+     "url": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-no-2-utah-vs-no-9-texas-tech-nba-cup-quarterfinals-and-more/",
+     "source": "CBS Sports NBA",
+     "published": "2026-12-04T20:30:36+00:00"
+    },
+    {
+     "title": "Fantasy Basketball Weekend Streamers: Isaiah Joe, Dominick Barlow worth streaming during NBA Cup",
+     "summary": "With the weird schedule that comes with the NBA Cup, Isaiah Joe and Dominick Barlow headline the players worth streaming this weekend.",
+     "image": "https://media.zenfs.com/en/nbcsports.com/b4e45b1732018a7ec61733e9402c7911.jpg",
+     "url": "https://sports.yahoo.com/fantasy/articles/fantasy-basketball-weekend-streamers-isaiah-201428755.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-04T20:14:28+00:00"
+    },
+    {
+     "title": "Wade suspension part of SEC deal to avert LSU’s expulsion after player eligibility dispute",
+     "summary": "LSU men’s basketball coach Will Wade will serve a multigame suspension. This is part of an agreement that settled a dispute between the Southeastern Conference and the school over eligibility standard…",
+     "image": "",
+     "url": "https://sports.yahoo.com/mens-college-basketball/articles/wade-suspension-part-sec-deal-200817643.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-04T20:08:17+00:00"
+    },
+    {
+     "title": "Examining a weird Mavericks season, Early MVP Check-in + Dallas Wings Offseason Outlook",
+     "summary": "Nekias Duncan and Steve Jones check in on the Dallas Mavericks, the NBA MVP Race and continue their WNBA Offseason Outlook series with the Dallas Wings.",
+     "image": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/tds-flagg-thumb_4626.png",
+     "url": "https://sports.yahoo.com/nba/article/examining-a-weird-mavericks-season-early-mvp-check-in--dallas-wings-offseason-outlook-200158622.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-04T20:01:58+00:00"
+    },
+    {
+     "title": "Manchester United should be relegated. It would be good for football and good for the world | Barney Ronay",
+     "summary": "The club is just an idea that used to feel irresistible. In reality it’s only there as long as anyone cares enough to make it work Are Manchester United in a relegation battle? Are they though? Becaus…",
+     "image": "https://i.guim.co.uk/img/media/63804aaa258310ae009c0568d0de2ce847fee2b6/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=35dd6b8f33fedb1a8468b58192bc62f3",
+     "url": "https://www.theguardian.com/football/2026/dec/04/manchester-united-premier-league-relegation-glazers-pochettino",
+     "source": "Guardian Sport",
+     "published": "2026-12-04T20:00:05+00:00"
     },
     {
      "title": "NFL to investigate Eagles’ handling of Jalen Hurts’ blood clot diagnosis",
@@ -293,22 +333,6 @@
      "url": "https://www.theguardian.com/sport/2026/dec/04/nfl-investigate-philadelphia-agles-handling-jalen-hurts-blood-clot-diagnosis",
      "source": "Guardian Sport",
      "published": "2026-12-04T18:37:08+00:00"
-    },
-    {
-     "title": "Defense is ‘the only thing that matters’ after Cavs player-only meeting",
-     "summary": "The Cavs held a players-only meeting to figure out where things are going wrong.",
-     "image": "https://media.zenfs.com/en/sb_nation_articles_115/90689323a654a046e3b6b91f85111c08.jpg",
-     "url": "https://sports.yahoo.com/nba/articles/defense-only-thing-matters-cavs-175327246.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-04T17:53:27+00:00"
-    },
-    {
-     "title": "Yahoo Perfect 5: Victor Wembanyama and Jalen Johnson lead my NBA Cup quarterfinal lineup",
-     "summary": "Fantasy basketball analyst Dan Titus breaks down his Perfect 5 lineup for Friday's NBA action.",
-     "image": "",
-     "url": "https://sports.yahoo.com/fantasy/article/yahoo-perfect-5-victor-wembanyama-and-jalen-johnson-lead-my-nba-cup-quarterfinal-lineup-173528256.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-04T17:35:28+00:00"
     },
     {
      "title": "Donald Trump says he’s prepared to ‘be involved’ in MLB lockout",
@@ -327,14 +351,6 @@
      "published": "2026-12-04T16:43:12+00:00"
     },
     {
-     "title": "Manchester United ‘not in best mental state’ before ‘must-win’ visit of Coventry",
-     "summary": "Mauricio Pochettino keen to fix team’s low confidence United have lost manager’s first three league matches Mauricio Pochettino believes ­that Manchester United’s “mental state” is affecting performan…",
-     "image": "https://i.guim.co.uk/img/media/d89efcbb9af56e539a5bc7073ae27c742bcb9643/1506_346_4189_3353/master/4189.jpg?width=140&quality=85&auto=format&fit=max&s=e197b5474fc52207b521c3bfbd3583a3",
-     "url": "https://www.theguardian.com/football/2026/dec/04/manchester-united-not-in-best-mental-state-before-must-win-visit-of-coventry",
-     "source": "Guardian Sport",
-     "published": "2026-12-04T16:27:17+00:00"
-    },
-    {
      "title": "'No plans' to loan out teenager Dowman - Arteta",
      "summary": "Arsenal manager Mikel Arteta says \"there are no plans to do that\" when asked if the Premier League champions were looking to loan out teenage midfielder Max Dowman in the January transfer window.",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5b3d/live/43ee4ff0-effa-11f1-9413-21c989950c18.jpg",
@@ -351,14 +367,6 @@
      "published": "2026-12-04T15:53:07+00:00"
     },
     {
-     "title": "Norris heads Verstappen in Abu Dhabi practice",
-     "summary": "McLaren's Lando Norris is fastest from Red Bull's Max Verstappen in Friday practice at the Abu Dhabi Grand Prix.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1928/live/a85f0020-efea-11f1-94e8-f5fc2bd6120d.jpg",
-     "url": "https://www.bbc.co.uk/sport/formula1/articles/cm3vgey1evpxo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Sport",
-     "published": "2026-12-04T15:19:52+00:00"
-    },
-    {
      "title": "Fernandes needs to show calmness and manners with officials - Pochettino",
      "summary": "Manchester United manager Mauricio Pochettino calls on captain Bruno Fernandes to improve his manners and have some empathy with officials.",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d607/live/d955d820-efef-11f1-99b6-a35a62fa4264.jpg",
@@ -373,14 +381,6 @@
      "url": "https://www.cbssports.com/nba/news/klay-thompson-nba-3-point-list-second-greatest-shooter-ray-allen/",
      "source": "CBS Sports NBA",
      "published": "2026-12-04T14:59:27+00:00"
-    },
-    {
-     "title": "Hawks vs. 76ers odds, picks, NBA Cup predictions, time: Use Polymarket promo code CBSSPORTS for $25 bonus",
-     "summary": "See the latest odds, picks, and predictions for Atlanta Hawks vs. Philadelphia 76ers in Friday's NBA Cup quarterfinals.",
-     "image": "https://sportshub.cbsistatic.com/i/2026/12/04/c452d292-8dcd-4441-adb0-8574738b47f9/lebron-james-76ers.jpg",
-     "url": "https://www.cbssports.com/prediction/news/hawks-vs-76ers-odds-picks-nba-cup-predictions-time-use-polymarket-promo-code-cbssports-for-25-bonus/",
-     "source": "CBS Sports NBA",
-     "published": "2026-12-04T14:47:15+00:00"
     },
     {
      "title": "England unthinkable without 150-cap Bronze",
