@@ -1,40 +1,88 @@
 {
- "generated": "2026-12-06T21:21:31.340331+00:00",
+ "generated": "2026-12-06T22:49:48.192253+00:00",
  "streams": {
   "world": {
    "label": "世界",
    "items": [
     {
-     "title": "Qatar’s PM praises Trump’s willingness to engage with adversaries",
-     "summary": "Qatar’s Prime Minister praised US President Donald Trump’s willingness to engage with adversaries.",
+     "title": "NSA is weighing restrictions on AI-powered cryptography work",
+     "summary": "The potential rules include security clearances for sensitive cryptography work and limiting the ability of commercial AI users to find weaknesses in cryptographic algorithms.",
      "image": "",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-praises-trumps-willingness-to-engage-with-adversaries?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-06T21:14:16+00:00"
+     "url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html",
+     "source": "CNBC Top News",
+     "published": "2026-12-06T22:44:37+00:00"
     },
     {
-     "title": "Brazil Supreme Court backs law that could slash Bolsonaro’s prison sentence",
-     "summary": "The Dosimetry Law could reduce add-on sentences for crimes against Brazil's democracy, despite Lula's opposition.",
+     "title": "為風水拆成功市場電梯惹民怨  命理師揭化煞法：根本不用拆",
+     "summary": "台北市大安區成功市場改建案即將完工，卻被爆料已經完成結構體的電梯，北市市場處竟以「風水因素」要拆除，引爆當地里民不滿，風水命理師楊登嵙指出，成功市場改建案的2座電梯面向成功國宅...…",
      "image": "",
-     "url": "https://www.aljazeera.com/news/2026/12/6/brazil-supreme-court-backs-law-that-could-slash-bolsonaros-prison-sentence?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-06T21:07:38+00:00"
-    },
-    {
-     "title": "Eisenkot announces new government in Israel",
-     "summary": "Israeli opposition leader and Yashar party chief Gadi Eisenkot has announced the formation of a new emergency government",
-     "image": "",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/eisenkot-announces-new-government-in-israel?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-06T21:05:56+00:00"
-    },
-    {
-     "title": "以色列政局重大轉折　艾森科特成功組閣尋求信任投票取代尼坦雅胡",
-     "summary": "尋求拉下以色列總理尼坦雅胡的前參謀總長艾森科特今天通知以色列總統，他已經成功組閣。預計數天內將舉行信任投票。 路透社報導，國會對新政府的信任投票將決定艾森科特（Gadi Eisenkot）...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/world/breakingnews/5665031",
+     "url": "https://news.ltn.com.tw/news/life/breakingnews/5665039",
      "source": "自由時報",
-     "published": "2026-12-06T20:54:03+00:00"
+     "published": "2026-12-06T22:37:20+00:00"
+    },
+    {
+     "title": "美司法部長：無證據顯示輝達或黃仁勳涉及犯罪",
+     "summary": "美國司法部長布蘭希（Todd Blanche）今天表示，司法部沒有任何證據顯示晶片大廠輝達（Nvidia）或其執行長黃仁勳涉及犯罪。 布蘭希告訴美國廣播公司新聞網（ABC News...…",
+     "image": "",
+     "url": "https://ec.ltn.com.tw/article/breakingnews/5665003",
+     "source": "自由時報",
+     "published": "2026-12-06T22:35:45+00:00"
+    },
+    {
+     "title": "曾遭誘拍裸照還被威脅外流  「王妃」吐心聲：他們的臉我忘不了！",
+     "summary": "首次上稿 12-06 23:59更新時間 12-07 06:34 在本屆地方選舉成為話題人物的桃園市桃園區議員當選人「王妃天崩開局穿越整頓霸凌者佀廣洋」（以下簡稱王妃），選前接...…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/politics/breakingnews/5664873",
+     "source": "自由時報",
+     "published": "2026-12-06T22:34:18+00:00"
+    },
+    {
+     "title": "索羅斯第3季增持AI概念股 英特爾、台積電、Alphabet入列",
+     "summary": "初次上稿12-06 22:22 更新時間12-07 06：33 避險基金大亨索羅斯（George Soros）在台灣日前舉行的九合一大選中，因被中國國民黨和中國共...…",
+     "image": "",
+     "url": "https://ec.ltn.com.tw/article/breakingnews/5664972",
+     "source": "自由時報",
+     "published": "2026-12-06T22:33:43+00:00"
+    },
+    {
+     "title": "Qatar PM says Middle East security must come from within the region",
+     "summary": "Sheikh Mohammed says restoring Palestinians' rights is key to regional stability and normalisation with Israel.",
+     "image": "",
+     "url": "https://www.aljazeera.com/news/2026/12/6/qatar-pm-says-middle-east-security-must-come-from-within-the-region?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-06T22:19:56+00:00"
+    },
+    {
+     "title": "Qatar’s PM says ending violence against Palestinians is a priority",
+     "summary": "Qatar’s Prime Minister said that Qatar ‘is going to support’ whoever Palestinians choose to govern them.",
+     "image": "",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-ending-violence-against-palestinians-is-a-priority?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-06T22:07:48+00:00"
+    },
+    {
+     "title": "NSW resident isolating as possible first Ebola case in Australia",
+     "summary": "Traveller did not have symptoms on flight home from DR Congo and would not have been infectious at time, authorities say Get our breaking news email , free app or daily news podcast New South Wales he…",
+     "image": "https://i.guim.co.uk/img/media/ce63ee55602fa5cfeb387bf22cb1d48350fff1e0/1067_0_6748_5401/master/6748.jpg?width=140&quality=85&auto=format&fit=max&s=4d8bec9ccb0f5dc6dfe17b97769eb11d",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/07/nsw-man-isolating-as-possible-first-ebola-case-in-australia",
+     "source": "Guardian World",
+     "published": "2026-12-06T22:03:52+00:00"
+    },
+    {
+     "title": "The Gambia’s incumbent Barrow re-elected for third presidential term",
+     "summary": "Results show Barrow wins 39 percent of the vote, defeating main opposition candidate Ousainou Darboe.",
+     "image": "",
+     "url": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-06T21:19:03+00:00"
+    },
+    {
+     "title": "Five children killed as landslide buries family home in Ecuador",
+     "summary": "Heavy rains linked to El Nino also caused flooding on Ecuador’s coast, where at least three people died.",
+     "image": "",
+     "url": "https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-06T21:17:08+00:00"
     },
     {
      "title": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
@@ -45,52 +93,12 @@
      "published": "2026-12-06T20:46:57+00:00"
     },
     {
-     "title": "Last year it was the site of Australia’s worst terror attack. This year Bondi beach saw tears, laughter – and defiance",
-     "summary": "Anthony Albanese tells crowd ‘you do not stand alone’ as thousands come to remember lives lost at Hanukah celebration on 14 December Get our breaking news email , free app or daily news podcast Twelve…",
-     "image": "https://i.guim.co.uk/img/media/348ac046ccbe014f00c14e6ad6b1183522d9478a/13_0_1350_1080/master/1350.jpg?width=140&quality=85&auto=format&fit=max&s=32895be9c3e091571027ec145faa798f",
-     "url": "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb",
-     "source": "Guardian World",
-     "published": "2026-12-06T20:33:49+00:00"
-    },
-    {
-     "title": "How Myanmar was finally held accountable for genocide",
-     "summary": "Arsalan Suleman, counsel for The Gambia in the ICJ case against Myanmar, explains how the historic verdict came to be.",
-     "image": "",
-     "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/6/how-myanmar-was-finally-held-accountable-for-genocide?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-06T20:25:29+00:00"
-    },
-    {
      "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
      "summary": "Prosecutors are investigating Nvidia, but to date the chipmaker has been a good corporate citizen, Blanche said.",
      "image": "",
      "url": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
      "source": "CNBC Top News",
      "published": "2026-12-06T20:23:06+00:00"
-    },
-    {
-     "title": "諾貝爾醫學獎得主談AI：能為科學開啟新起點、解鎖重大發現",
-     "summary": "兩位2026年諾貝爾醫學獎得主今天表示，人工智慧（AI）可以成為科學的新起點並且促成新發現，前提是研究人員將AI當作工具，而非完全依賴它。 法新社報導，因探索大腦奧祕而獲獎的美國科學家戴瑟...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/life/breakingnews/5665030",
-     "source": "自由時報",
-     "published": "2026-12-06T20:00:03+00:00"
-    },
-    {
-     "title": "甘比亞選委會：現任總統巴羅贏得第3任期",
-     "summary": "西非國家甘比亞選舉委員會宣布，總統巴羅今天以39%的得票率贏得第3個任期，獲得新的民意授權，在執政10年後繼續掌權。 法新社報導，獨立選舉委員會（Independent Electoral...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/world/breakingnews/5665027",
-     "source": "自由時報",
-     "published": "2026-12-06T19:12:04+00:00"
-    },
-    {
-     "title": "《TAIPEI TIMES》TSMC expansion would not ease the US’ reliance on Taiwan: academic",
-     "summary": "Staff writer, with CNA, WASHINGTON and TAIPEI / Taiwan Semiconductor Manufacturing Co’s （TSMC, 台積...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/focus/breakingnews/5664998",
-     "source": "自由時報",
-     "published": "2026-12-06T19:00:00+00:00"
     },
     {
      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
@@ -123,20 +131,28 @@
      "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
      "published": "2026-12-06T16:45:33+00:00"
-    },
-    {
-     "title": "Targeted ‘neighbourhood recovery teams’ in England would stop billions in waste, report says",
-     "summary": "Intensive support tackling challenges faced by 258 communities would pay for itself, a Labour-backed commission finds Labour risks wasting billions of pounds of additional spending on public services…",
-     "image": "https://i.guim.co.uk/img/media/47d80ffb0bb1fea615f978b159c20d39b0f37a88/535_0_5600_4480/master/5600.jpg?width=140&quality=85&auto=format&fit=max&s=5a08cf0747e18f3463b0655a63565840",
-     "url": "https://www.theguardian.com/society/2026/dec/06/targeted-neighbourhood-recovery-teams-in-england-would-stop-billions-of-pounds-being-wasted-says-report",
-     "source": "Guardian Business",
-     "published": "2026-12-06T16:30:01+00:00"
     }
    ]
   },
   "ai": {
    "label": "AI",
    "items": [
+    {
+     "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+     "summary": "Article URL: https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi Comments URL: https://news.ycombinator.com/item?id=50787332 Points: 248 # Comments: 139",
+     "image": "",
+     "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+     "source": "Hacker News Front Page",
+     "published": "2026-12-06T20:21:36+00:00"
+    },
+    {
+     "title": "How fast can you break an elliptic curve?",
+     "summary": "Article URL: https://ecdlp.live/ Comments URL: https://news.ycombinator.com/item?id=50785772 Points: 186 # Comments: 53",
+     "image": "",
+     "url": "https://ecdlp.live/",
+     "source": "Hacker News Front Page",
+     "published": "2026-12-06T17:44:04+00:00"
+    },
     {
      "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
      "summary": "\"We will transform you from tools of the military into symbols of prosperity.\"",
@@ -147,15 +163,15 @@
     },
     {
      "title": "Cracking the cryptogram in a Zürich law firm's window",
-     "summary": "Article URL: https://www.dogatekin.com/blog/zurich-cryptogram/ Comments URL: https://news.ycombinator.com/item?id=50785014 Points: 284 # Comments: 51",
+     "summary": "Article URL: https://www.dogatekin.com/blog/zurich-cryptogram/ Comments URL: https://news.ycombinator.com/item?id=50785014 Points: 347 # Comments: 62",
      "image": "",
      "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
      "source": "Hacker News Front Page",
      "published": "2026-12-06T16:20:37+00:00"
     },
     {
-     "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
-     "summary": "Article URL: https://hy.tencent.ai/research/hymath?langVersion=en Comments URL: https://news.ycombinator.com/item?id=50784883 Points: 623 # Comments: 237",
+     "title": "Making open-source models reliable research assistants for mathematicians",
+     "summary": "Article URL: https://hy.tencent.ai/research/hymath?langVersion=en Comments URL: https://news.ycombinator.com/item?id=50784883 Points: 684 # Comments: 267",
      "image": "",
      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
      "source": "Hacker News Front Page",
@@ -176,22 +192,6 @@
      "url": "https://technews.tw/2026/12/07/innovation-leadership-ai-era/",
      "source": "科技新報 TechNews",
      "published": "2026-12-06T16:00:00+00:00"
-    },
-    {
-     "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
-     "summary": "Article URL: https://twitter.com/ns123abc/status/2128911006709457268 Comments URL: https://news.ycombinator.com/item?id=50784182 Points: 313 # Comments: 170",
-     "image": "",
-     "url": "https://twitter.com/ns123abc/status/2128911006709457268",
-     "source": "Hacker News Front Page",
-     "published": "2026-12-06T14:46:23+00:00"
-    },
-    {
-     "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
-     "summary": "Article URL: https://blog.everstrike.io/mt-gox-repayment-timeline/ Comments URL: https://news.ycombinator.com/item?id=50784058 Points: 183 # Comments: 108",
-     "image": "",
-     "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
-     "source": "Hacker News Front Page",
-     "published": "2026-12-06T14:28:54+00:00"
     },
     {
      "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
@@ -239,12 +239,36 @@
    "label": "運動",
    "items": [
     {
-     "title": "NFL week 13: Jaguars v Bears, 49ers v Giants, Bengals v Browns and more – live",
-     "summary": "Updates from 6pm (GMT) kick-offs across the NFL NFL investigate handling of Hurts’ clots | Mail Graham It’s GOOD! 49ers 0-3 Giants 11:57, 1st quarter D Zvada 31 yard field goal D Samson 17 yard rush C…",
-     "image": "https://i.guim.co.uk/img/media/aa57f9c53f7fca4660d30ba61013f6b7814d0d4a/648_221_3920_3136/master/3920.jpg?width=140&quality=85&auto=format&fit=max&s=bba3a0f20e9ca6ce73e71049f90b5f84",
-     "url": "https://www.theguardian.com/sport/live/2026/dec/06/nfl-week-13-bengals-v-browns-49ers-v-giants-and-more-live",
+     "title": "Cignetti rails against ‘corrupted and rigged’ CFP after champions Indiana given trip to BYU",
+     "summary": "Bulldogs and Utes have been top teams for five weeks USC and Alabama could not force way into bracket Georgia will head into the College Football Playoff as the top seed, with Utah, Notre Dame and Wak…",
+     "image": "https://i.guim.co.uk/img/media/86bf01962af07475b0c43c517cd9a72a439e8501/31_0_3937_3149/master/3937.jpg?width=140&quality=85&auto=format&fit=max&s=d056df527fcc637476cfa7ea604e8356",
+     "url": "https://www.theguardian.com/sport/2026/dec/06/college-football-playoff-georgia-utah-notre-dame-and-wake-forest-earn-byes-as-alabama-and-usc-miss-out",
      "source": "Guardian Sport",
-     "published": "2026-12-06T21:13:54+00:00"
+     "published": "2026-12-06T21:56:47+00:00"
+    },
+    {
+     "title": "NFL roundup: Lions lose stars Gibbs and Sewell in win; 49ers and Bears rumble on",
+     "summary": "RB and All-Pro tackle forced off with injuries Brock Purdy throws four TD for 11-1 Niners Sanders wins in first start after Watson injury Jahmyr Gibbs ran for a third-quarter touchdown and Detroit’s d…",
+     "image": "https://i.guim.co.uk/img/media/ee6a245efd21d92176f167302f1c701b711479f5/253_0_4658_3729/master/4658.jpg?width=140&quality=85&auto=format&fit=max&s=04b407f9a7bf55b91879231e9bec7436",
+     "url": "https://www.theguardian.com/sport/2026/dec/06/nfl-roundup-football-scores-sunday",
+     "source": "Guardian Sport",
+     "published": "2026-12-06T21:44:13+00:00"
+    },
+    {
+     "title": "Extraordinary era is over - but Arsenal set pace in throwback season",
+     "summary": "An element of normality is returning to the Premier League after an extraordinary era of entertainment - but Arsenal's draw at Tottenham proves the Gunners remain the team to beat.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/10ab/live/0b0cea90-f1b0-11f1-9389-99c9e5c3e7dd.jpg",
+     "url": "https://www.bbc.co.uk/sport/football/articles/crx20epv4p14o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Sport",
+     "published": "2026-12-06T21:31:26+00:00"
+    },
+    {
+     "title": "Fighting Gukesh lets winning chance slip as Sindarov holds lead with Game 10 draw",
+     "summary": "Gukesh rook sacrifice goes unrewarded in thriller Sindarov: ‘He didn’t find that one winning move’ Uzbek leads 6-4 with four scheduled games left The battle for the world chess title – in pictures It…",
+     "image": "https://i.guim.co.uk/img/media/10f0164011f2f0da84bf9531f6f7259f62b97393/486_0_4490_3592/master/4490.jpg?width=140&quality=85&auto=format&fit=max&s=ea174d175de8b130847c14e3df43c4fb",
+     "url": "https://www.theguardian.com/sport/2026/dec/06/gukesh-sindarov-world-chess-championship-game-10-draw",
+     "source": "Guardian Sport",
+     "published": "2026-12-06T21:10:40+00:00"
     },
     {
      "title": "Paul George gets into heated exchange with courtside fan: ‘Watch your mouth’",
@@ -255,42 +279,26 @@
      "published": "2026-12-06T20:40:48+00:00"
     },
     {
-     "title": "Emotions overwhelm Verstappen as he makes major statement with one of his great drives",
-     "summary": "This was Kimi Antonelli's year in F1 but it ended with Max Verstappen reminding everyone of his status as the pre-eminent driver of his generation.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ec5e/live/11c718e0-f1a3-11f1-b840-d5fc1d3f36fd.jpg",
-     "url": "https://www.bbc.co.uk/sport/formula1/articles/cm0qj9d40377o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Sport",
-     "published": "2026-12-06T19:27:42+00:00"
+     "title": "Boston Celtics Daily Links 12/6/26",
+     "summary": "All the Celtics news you need in one convenient place.",
+     "image": "https://media.zenfs.com/en/sb_nation_articles_115/c883fc0ccf444ee3ff41fceba695db0c.jpg",
+     "url": "https://sports.yahoo.com/nba/articles/boston-celtics-daily-links-12-200236042.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-06T20:02:36+00:00"
     },
     {
-     "title": "'Brainless and unprofessional' - Dedic sorry for 154 seconds of chaos",
-     "summary": "Amar Dedic endured a nightmare first Tyne-Wear derby after the Newcastle full-back came on as a substitute and conceded a penalty before being sent off.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/71b3/live/b2517b80-f19d-11f1-83d1-754153def42c.png",
-     "url": "https://www.bbc.co.uk/sport/football/articles/c94gndrd8dmzo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Sport",
-     "published": "2026-12-06T19:26:15+00:00"
-    },
-    {
-     "title": "Max Verstappen hauls his way back to win thrilling Abu Dhabi GP in final race of F1 season",
-     "summary": "Dutchman dedicates victory to recently deceased uncle Norris penalty hands Red Bull third in constructors’ race Max Verstappen once more delivered a definitive demonstration of why the four-time champ…",
-     "image": "https://i.guim.co.uk/img/media/610e090ee377569e5a937b6b7433ae7767f4a141/262_0_4680_3744/master/4680.jpg?width=140&quality=85&auto=format&fit=max&s=739866893c43f33ec2fbe6765e31c181",
-     "url": "https://www.theguardian.com/sport/2026/dec/06/max-verstappen-wins-abu-dhabi-f1-grand-prix-oscar-piastri-kimi-antonelli",
-     "source": "Guardian Sport",
-     "published": "2026-12-06T19:11:45+00:00"
+     "title": "Game Thread: Suns @ Rockets",
+     "summary": "Can the Suns get revenge from last week?",
+     "image": "https://media.zenfs.com/en/sb_nation_articles_115/567743316d3060e6f164cdd1ba13028c.jpg",
+     "url": "https://sports.yahoo.com/nba/articles/game-thread-suns-rockets-193000220.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-06T19:30:00+00:00"
     },
     {
      "title": "Rockets and Suns going at it again",
      "summary": "These two teams can’t get enough of each other.",
      "image": "https://media.zenfs.com/en/sb_nation_articles_115/6975f0a93f39ba6ba26f22c1b795263e.jpg",
      "url": "https://sports.yahoo.com/nba/articles/rockets-suns-going-again-190000926.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-06T19:00:00+00:00"
-    },
-    {
-     "title": "Game Preview: Dejounte Murray’s debut looms as Suns face Rockets",
-     "summary": "Phoenix heads to Houston for the first of two games scheduled based on their NBA Cup standings.",
-     "image": "https://media.zenfs.com/en/sb_nation_articles_115/60b34ba1a0ca0fe695609652c35a5350.jpg",
-     "url": "https://sports.yahoo.com/nba/articles/game-preview-dejounte-murray-debut-190000723.html",
      "source": "Yahoo Sports NBA",
      "published": "2026-12-06T19:00:00+00:00"
     },
@@ -319,28 +327,20 @@
      "published": "2026-12-06T18:36:05+00:00"
     },
     {
-     "title": "2026 NBA Cup knockout rounds update: Celtics, Grizzlies, Hawks, Spurs advance to semi-finals",
-     "summary": "We're down to the last four teams standing in the NBA Cup, with the semi-finals taking place Tuesday.",
-     "image": "",
-     "url": "https://sports.yahoo.com/nba/articles/2026-nba-cup-knockout-rounds-182633380.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-06T18:26:33+00:00"
-    },
-    {
-     "title": "College Football Playoff: Georgia, Utah, Notre Dame and Wake Forest earn byes as Alabama and USC miss out",
-     "summary": "Bulldogs and Utes have been top teams for five weeks USC and Alabama could not force way into bracket Georgia will head into the College Football Playoff as the top seed, with Utah, Notre Dame and Wak…",
-     "image": "https://i.guim.co.uk/img/media/7c6dc4becd3b6c23efcb51f682736065653a0788/430_0_4279_3425/master/4279.jpg?width=140&quality=85&auto=format&fit=max&s=d493b76db610a74cd2917641b696f7ac",
-     "url": "https://www.theguardian.com/sport/2026/dec/06/college-football-playoff-georgia-utah-notre-dame-and-wake-forest-earn-byes-as-alabama-and-usc-miss-out",
-     "source": "Guardian Sport",
-     "published": "2026-12-06T18:09:13+00:00"
-    },
-    {
      "title": "Why Jontay Porter took a 'blowtorch' to NBA career amid gambling addiction: 'I was risking everything'",
      "summary": "Porter sits down with '60 Minutes' for his first televised interview since being banned from the NBA",
      "image": "https://sportshub.cbsistatic.com/i/2026/12/06/5ad13cfb-58da-413f-8bec-e9e5ca0ef656/jontay-getty.png",
      "url": "https://www.cbssports.com/nba/news/jontay-porter-gambling-60-minutes-addiction/",
      "source": "CBS Sports NBA",
      "published": "2026-12-06T17:38:46+00:00"
+    },
+    {
+     "title": "Trump defeats Wu to claim third UK title",
+     "summary": "Perhaps nobody had told Judd Trump the narrative heading into the weekend at the UK Championship had revolved around a changing of the guard and new era of Chinese domination. Or perhaps they did and…",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/25b7/live/1c837510-f1c3-11f1-9641-6d922e6264ec.jpg",
+     "url": "https://www.bbc.co.uk/sport/snooker/articles/cxlyld2g9d69o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Sport",
+     "published": "2026-12-06T16:27:23+00:00"
     },
     {
      "title": "NBA Cup winners and losers: Grizzlies keep surprising; Tatum breaks out; Wemby-Flagg duel doesn't disappoint",
