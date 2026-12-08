@@ -1,80 +1,104 @@
 {
- "generated": "2026-12-08T03:01:48.753377+00:00",
+ "generated": "2026-12-08T05:11:10.086008+00:00",
  "streams": {
   "world": {
    "label": "世界",
    "items": [
     {
-     "title": "卓榮泰：行政機關受核能公投約束 修法程度仍需社會共識",
-     "summary": "行政院長卓榮泰今（8）日在立法院答詢時重申，行政機關必須接受廢除非核家園公投的約束，核二、核三再運轉的自主安全檢查程序也已經啟動，至於他先前提到的社會共識，指的是未來修法要修到...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/politics/breakingnews/5666196",
-     "source": "自由時報",
-     "published": "2026-12-08T02:55:47+00:00"
-    },
-    {
-     "title": "今天把握白天好天氣！入夜鋒面到轉雨 明有大雨",
-     "summary": "把握今天白天好天氣！中央氣象署預報，今天入夜後有一道鋒面接近，部分地區開始轉雨；明天鋒面加上東北季風影響，除了氣溫下降，基隆北海岸、大台北山區及東北部都有局部較大雨勢。 ...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/life/breakingnews/5666204",
-     "source": "自由時報",
-     "published": "2026-12-08T02:54:26+00:00"
-    },
-    {
-     "title": "遭翁曉玲告發瀆職！卓揆：若副署11案 財政負擔逾兆元「不能將錯就錯」",
-     "summary": "國民黨立委翁曉玲7日赴台北地檢署遞狀告發行政院長卓榮泰，涉嫌瀆職及刑法抑留剋扣罪，指控其不副署立法院三讀通過的11項法案及未依法編列相關預算。卓榮泰今受訪時表示，若立法院通過的...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/politics/breakingnews/5666206",
-     "source": "自由時報",
-     "published": "2026-12-08T02:53:22+00:00"
-    },
-    {
-     "title": "光電板有毒、再生能源危害國安？ 杜奕瑾一次解析10大論述",
-     "summary": "台灣能源政策爭議不斷，網路上也頻繁出現有關再生能源的各種論述。台灣人工智慧實驗室創辦人杜奕瑾指出，能源已成為認知攻擊的重要戰場，他日前嘗試澄清一則再生能源發電量的誤導性標題，隨即...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/politics/breakingnews/5666114",
-     "source": "自由時報",
-     "published": "2026-12-08T02:52:42+00:00"
-    },
-    {
-     "title": "China’s November imports grow at fastest pace in over five years, outpacing exports for second month",
-     "summary": "China's export growth slowed more than expected in November, while imports rose at the fastest pace since May 2021.",
-     "image": "",
-     "url": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html",
-     "source": "CNBC Top News",
-     "published": "2026-12-08T02:50:33+00:00"
-    },
-    {
-     "title": "紐約中國移民廚師梁傑財遇害案，目前已知的案情",
-     "summary": "梁傑財下班乘搭地鐵回家途中遭三名青少年襲擊，當中包括一名12歲男童。他們分別被控謀殺、企圖謀殺及襲擊等罪名。",
-     "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/21c1/live/ceea5c40-f25a-11f1-96a0-edd3735fea89.jpg",
-     "url": "https://www.bbc.com/zhongwen/articles/cmwy8xzq5vwdo/trad?at_medium=RSS&at_campaign=rss",
+     "title": "澳洲逮捕疑似中國間諜 涉主動搜集香港活動人士情報",
+     "summary": "澳洲警察擬起訴一名40歲的澳洲華人會計師「蓄意外國干預」等控罪，他涉嫌僱用私家偵探，搜集一名香港民主活動人士的個人資料。",
+     "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5b51/live/cbf17b10-f2bc-11f1-aa81-9b4e0421d89b.png",
+     "url": "https://www.bbc.com/zhongwen/articles/cwe8545v8r16o/trad?at_medium=RSS&at_campaign=rss",
      "source": "BBC 中文",
-     "published": "2026-12-08T02:35:15+00:00"
+     "published": "2026-12-08T05:06:59+00:00"
     },
     {
-     "title": "U.S. State Department payment system hacked, shut down: NBC",
-     "summary": "A State Department system used to process overseas payments for U.S. diplomats was shut down after a cyberattack, NBC reported.",
+     "title": "東擎深化佈局邊緣AI 建置三大資安管理系統",
+     "summary": "和碩（4938）集團旗下工業電腦廠東擎（7710）持續深化邊緣AI布局，建置三大資安管理系統，並攜手工研院、台灣檢驗科技（SGS），率先取得歐盟《網路韌性法案》（CRA）...…",
      "image": "",
-     "url": "https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html",
-     "source": "CNBC Top News",
-     "published": "2026-12-08T02:33:29+00:00"
+     "url": "https://ec.ltn.com.tw/article/breakingnews/5666427",
+     "source": "自由時報",
+     "published": "2026-12-08T05:06:56+00:00"
     },
     {
-     "title": "Australian police arrest citizen accused of spying for China",
-     "summary": "Police allege a Sydney man collected details on a pro-Hong Kong democracy activist for China's state security.",
+     "title": "繼承2100萬先領105萬！54歲兒翻開抽屜驚見1封信 嚇壞急將錢原封放回",
+     "summary": "〔財經頻道／綜合報導〕「昨天，我從父親的定期存款帳戶裡取了500萬日圓。」日本一名54歲男子繼承父親留下的1億日圓（約新台幣2100萬元）遺產，原本打算提領500萬日圓（約新台幣105萬）支付喪...…",
      "image": "",
-     "url": "https://www.aljazeera.com/news/2026/12/8/australian-police-arrest-citizen-accused-of-spying-for-china?traffic_source=rss",
+     "url": "https://ec.ltn.com.tw/article/breakingnews/5666360",
+     "source": "自由時報",
+     "published": "2026-12-08T05:05:41+00:00"
+    },
+    {
+     "title": "北北基計程車明年4月起調漲 起跳價100元、夜間加成增至30元",
+     "summary": "新北交通局、北市公運處今（8）日宣布，將自2027年4月1日起同步調整北北基3縣市計程車運價，包含起程1.25公里由85元調漲至100元，續程每200公尺5元及延滯計時費率維持不變；夜間加成則由20元調高至30元。此外，明（2027）年2月將先行調漲春節加成，由每趟30元漲至50元。",
+     "image": "",
+     "url": "https://news.pts.org.tw/article/839095",
+     "source": "公視新聞",
+     "published": "2026-12-08T05:04:09+00:00"
+    },
+    {
+     "title": "人工接管改微噴智慧灌溉  農水署：省錢又省工",
+     "summary": "今年迎來超強聖嬰年，即使12月仍動輒飆出30度高溫，彷彿夏天，為因應極端氣候挑戰，農業部農田水利署協助農民布置田間智慧灌溉系統，精準給水節省成本，還能省工，灌溉工時從2小時降到...…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/life/breakingnews/5666355",
+     "source": "自由時報",
+     "published": "2026-12-08T05:03:45+00:00"
+    },
+    {
+     "title": "新發洗腎個案僅5％選腹膜透析 醫揭「2大選擇高牆」",
+     "summary": "台灣已正式邁入超高齡化社會，透析照護也加速邁向高齡化，但我國新發洗腎個案的腹膜透析選擇比例僅5%。醫師指出，腹膜透析的5年累積存活率表現優於血液透析，且可大幅減少患者、家...…",
+     "image": "",
+     "url": "https://health.ltn.com.tw/article/breakingnews/5666414",
+     "source": "自由時報",
+     "published": "2026-12-08T05:01:58+00:00"
+    },
+    {
+     "title": "「洋流」掀「造神」爭議：台灣選民和學者怎麼看？",
+     "summary": "沈伯洋落敗，但「洋流」引發的「造神」爭議未止。BBC中文訪問了選民與學者，探討台灣政治為何反覆出現對政治人物的熱烈擁戴與失望，「造神、失望、毀神」三部曲的循環是否正在加速。",
+     "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/eb18/live/752071b0-f2bc-11f1-99a1-253766e7ad8b.jpg",
+     "url": "https://www.bbc.com/zhongwen/articles/c98r747662jgo/trad?at_medium=RSS&at_campaign=rss",
+     "source": "BBC 中文",
+     "published": "2026-12-08T04:54:29+00:00"
+    },
+    {
+     "title": "NASA公布羅曼望遠鏡首批影像 拍下銀河系中心3億顆恆星",
+     "summary": "美國太空總署（NASA）7日公布羅曼太空望遠鏡回傳的首批7組太空影像，拍攝對象包含Abell 3128星系團、船底座星雲和銀河系中心等天體，其中最大的一幅「銀河系中心」影像超過100億像素，共捕捉到超過3億顆恆星。NASA表示，8月30日升空的羅曼望遠鏡，目前仍在進行儀器測試與校準，最快將於明（2027）年1月1日起展開全面科學觀測。",
+     "image": "",
+     "url": "https://news.pts.org.tw/article/839065",
+     "source": "公視新聞",
+     "published": "2026-12-08T04:47:48+00:00"
+    },
+    {
+     "title": "‘Please don’t get angry’: South Korea’s banks struggle to keep up with demand for free calendars",
+     "summary": "Cherished as a symbol of good fortune, the freebie is being seized from the walls of bank branches and even resold online South Korean bank branches have begun taping apologetic notices to their doors…",
+     "image": "https://i.guim.co.uk/img/media/88a1bf204652cb9b61bfafafa0efd10a44d7baf2/125_73_809_647/master/809.jpg?width=140&quality=85&auto=format&fit=max&s=d82f9a2cf56ad32115829057df04b668",
+     "url": "https://www.theguardian.com/world/2026/dec/08/south-korea-banks-free-calendars",
+     "source": "Guardian World",
+     "published": "2026-12-08T04:47:01+00:00"
+    },
+    {
+     "title": "Pakistani air strike kills three Afghan soldiers in Nimroz, official says",
+     "summary": "The attack heightens Afghan-Pakistani border tensions, which have stayed strained since deadly February clashes.",
+     "image": "",
+     "url": "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says?traffic_source=rss",
      "source": "Al Jazeera",
-     "published": "2026-12-08T02:29:42+00:00"
+     "published": "2026-12-08T04:43:57+00:00"
     },
     {
-     "title": "Reports of up to 100 killed in southern Somalia",
-     "summary": "Fighting has intensified in southwestern Somalia between the central government and an ousted state leader",
+     "title": "金管會：OTP明年第1季逐步退場 擬導入生物辨識提升驗證強度",
+     "summary": "近期金融業接連發生資安事件，為因應網銀用戶遭盜轉、壽險保單遭存取致資料外洩等事件，金管會7日表示，預計於明（2027）年第一季末時，讓網銀及行動銀行非約定轉帳的簡訊OTP驗證逐步退場，並研議導入人臉、指紋等生物辨識，強化金融交易身分驗證機制。",
      "image": "",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/reports-of-up-to-100-killed-in-southern-somalia?traffic_source=rss",
+     "url": "https://news.pts.org.tw/article/839094",
+     "source": "公視新聞",
+     "published": "2026-12-08T04:42:23+00:00"
+    },
+    {
+     "title": "Australia’s business conditions plummet amid recession fears, survey finds",
+     "summary": "Conditions weakest since global financial crisis, excluding COVID-19 pandemic, National Australia Bank survey shows.",
+     "image": "",
+     "url": "https://www.aljazeera.com/economy/2026/12/8/australias-business-conditions-plummet-amid-recession-fears-survey-finds?traffic_source=rss",
      "source": "Al Jazeera",
-     "published": "2026-12-08T02:14:29+00:00"
+     "published": "2026-12-08T04:32:37+00:00"
     },
     {
      "title": "Stock futures slip after S&P 500 posts back-to-back losses due to tech sell-off: Live updates",
@@ -82,55 +106,31 @@
      "image": "",
      "url": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html",
      "source": "CNBC Top News",
-     "published": "2026-12-08T01:54:55+00:00"
+     "published": "2026-12-08T04:27:48+00:00"
     },
     {
-     "title": "The Nigerian girls filming their way back to school",
-     "summary": "Teenage filmmakers in northern Nigeria challenge child marriage and advocate for education of girls.",
+     "title": "China’s November import growth hit five-year high, outpacing exports for second month",
+     "summary": "China's export growth slowed more than expected in November, while imports rose at the fastest pace since May 2021.",
      "image": "",
-     "url": "https://www.aljazeera.com/news/2026/12/8/the-nigerian-girls-filming-their-way-back-to-school?traffic_source=rss",
+     "url": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html",
+     "source": "CNBC Top News",
+     "published": "2026-12-08T04:22:53+00:00"
+    },
+    {
+     "title": "New York subway teens face murder over Chinese immigrant death",
+     "summary": "New York’s Brooklyn District Attorney is charging a 17-year-old with murder in the fatal beating of chef ‘Jacky’.",
+     "image": "",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/new-york-subway-teens-face-murder-over-chinese-immigrant-death?traffic_source=rss",
      "source": "Al Jazeera",
-     "published": "2026-12-08T01:52:11+00:00"
+     "published": "2026-12-08T04:08:12+00:00"
     },
     {
-     "title": "US lawmakers release transcript of talk with Nvidia’s top lawyer Tim Teter",
-     "summary": "Teter's testimony to members of the US House included information about how Nvidia vetted the computing firm Megaspeed.",
+     "title": "Brazilian scientists discover world’s largest tropical marine forest",
+     "summary": "Scientists say they have mapped the world's largest tropical marine forest off Brazil's coast.",
      "image": "",
-     "url": "https://www.aljazeera.com/news/2026/12/8/us-lawmakers-release-transcript-of-talk-with-nvidias-top-lawyer-tim-teter?traffic_source=rss",
+     "url": "https://www.aljazeera.com/news/2026/12/8/brazilian-scientists-discover-worlds-largest-tropical-marine-forest?traffic_source=rss",
      "source": "Al Jazeera",
-     "published": "2026-12-08T01:44:35+00:00"
-    },
-    {
-     "title": "雲林驗票首日藍控3票匭異常 民進黨陣營籲尊重司法",
-     "summary": "雲林縣長選舉昨（7）日驗票首日，完成81個投開票所、進度12.7%，今日上午將會繼續進行。國民黨張嘉郡陣營指出，至少3個票匭出現選票數量異常，須等待法院認定；民進黨陣營則呼籲尊重司法，並表示雙方得票數都有下修，但差距跟原先差不多。",
-     "image": "",
-     "url": "https://news.pts.org.tw/article/839063",
-     "source": "公視新聞",
-     "published": "2026-12-08T01:35:28+00:00"
-    },
-    {
-     "title": "花蓮地院揭驗票5疏失 名冊與票數不符、封口不完整等",
-     "summary": "同樣進行縣長選舉驗票的還有花蓮縣，昨（7）日晚間花蓮地院公布最新的驗票進度，點出5大疏失，包括有選票、名冊錯放等問題，還有選舉人蓋章與實際票數不符。其中在豐濱鄉有投開票所，縣長的用餘票袋裡放的竟然是鄉長的用餘票，緊急通知鄉公所送回選委會。",
-     "image": "",
-     "url": "https://news.pts.org.tw/article/839062",
-     "source": "公視新聞",
-     "published": "2026-12-08T01:34:55+00:00"
-    },
-    {
-     "title": "法國總理宣布新一波教育改革 部分示威學生控未回應核心訴求",
-     "summary": "法國學生抗議浪潮持續延燒，巴黎多所高中傳出封鎖和警民衝突，法國總理勒克努（Sebastien Lecornu）7日宣布新一波的教育改革，包括新增6萬個高教名額、擴大獎學金到75萬人並提高預算，但部分學生認為遠遠不夠，揚言就算面臨延畢或留級也要抗爭到底。",
-     "image": "",
-     "url": "https://news.pts.org.tw/article/839050",
-     "source": "公視新聞",
-     "published": "2026-12-08T01:34:25+00:00"
-    },
-    {
-     "title": "Vietnam unveils plans for an 86-storey Trump Tower in Hanoi, making it the city’s tallest skyscraper",
-     "summary": "At 360 metres, the 86-storey skyscraper was announced as the country attempts to secure a new trade deal with the US to avoid latest round of tariffs Vietnam’s government has unveiled plans for the co…",
-     "image": "https://i.guim.co.uk/img/media/207473417d6d31e17acb61090ab7c19bab0bdbe1/502_0_4933_3946/master/4933.jpg?width=140&quality=85&auto=format&fit=max&s=c91e96be005068fa84e2af0ffabc1b79",
-     "url": "https://www.theguardian.com/world/2026/dec/08/vietnam-unveils-plans-for-an-86-storey-trump-tower-in-hanoi-making-it-the-citys-tallest-skyscraper",
-     "source": "Guardian World",
-     "published": "2026-12-08T01:19:54+00:00"
+     "published": "2026-12-08T04:00:16+00:00"
     }
    ]
   },
@@ -138,36 +138,68 @@
    "label": "AI",
    "items": [
     {
-     "title": "LinkedIn 創辦人霍夫曼預言 2027 年將迎「網路颶風」，網際網路加密恐須改寫",
-     "summary": "LinkedIn 共同創辦人、創投公司 Greylock 合夥人霍夫曼（Reid Hoffman）7 日在舊金 […]",
+     "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+     "summary": "arXiv:2612.06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts th…",
      "image": "",
-     "url": "https://infosecu.technews.tw/2026/12/08/reid-hoffman-says-2027-will-be-a-cyber-hurricane-and-the-internet-may-need-rewriting-for-ai/",
-     "source": "科技新報 TechNews",
-     "published": "2026-12-08T03:00:27+00:00"
+     "url": "https://arxiv.org/abs/2612.06323",
+     "source": "arXiv cs.AI",
+     "published": "2026-12-08T05:00:00+00:00"
     },
     {
-     "title": "轟 AI 末日論「不該公開發言」，Cerebras 執行長：恐慌敘事害資料中心成社區公敵",
-     "summary": "Cerebras Systems 共同創辦人暨執行長 Andrew Feldman 7 日在《財星》（Fort […]",
+     "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
+     "summary": "arXiv:2612.06327v1 Announce Type: new Abstract: Can a large language model autonomously perform decision analysis correctly? We test seven models from four providers on the Oil Wildcatter influence di…",
      "image": "",
-     "url": "https://technews.tw/2026/12/08/cerebras-ceo-blasts-ai-panic/",
-     "source": "科技新報 TechNews",
-     "published": "2026-12-08T02:50:28+00:00"
+     "url": "https://arxiv.org/abs/2612.06327",
+     "source": "arXiv cs.AI",
+     "published": "2026-12-08T05:00:00+00:00"
     },
     {
-     "title": "GE Vernova 再遭降評  電力訂單／現金流恐已見頂",
-     "summary": "美國發電設備大廠 GE Vernova 接連遭到降評，分析人士擔憂，雲端巨頭支出成長放緩，AI 資料中心建設帶 […]",
+     "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
+     "summary": "arXiv:2612.06334v1 Announce Type: new Abstract: Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root causes, modify the appropriate workflow comp…",
      "image": "",
-     "url": "https://finance.technews.tw/2026/12/08/ge-vernova-downgraded-again/",
-     "source": "科技新報 TechNews",
-     "published": "2026-12-08T02:40:12+00:00"
+     "url": "https://arxiv.org/abs/2612.06334",
+     "source": "arXiv cs.AI",
+     "published": "2026-12-08T05:00:00+00:00"
     },
     {
-     "title": "英國砸 63 億扶植本土 AI 晶片，政府當首位客戶向三家新創提前下單",
-     "summary": "英國政府 12 月 7 日宣布，將以總值 1.468 億英鎊（約台幣 62.85 億元）的合約，向三家本土 A […]",
+     "title": "OwnPI: Your Own Principal Investigator",
+     "summary": "arXiv:2612.06341v1 Announce Type: new Abstract: AI research agents increasingly support tasks across the scientific process, yet coordinating these tasks into a sustained research workflow remains cha…",
      "image": "",
-     "url": "https://technews.tw/2026/12/08/uk-awards-146-8m-in-ai-chip-contracts-to-fractile-olix-and-lumai/",
+     "url": "https://arxiv.org/abs/2612.06341",
+     "source": "arXiv cs.AI",
+     "published": "2026-12-08T05:00:00+00:00"
+    },
+    {
+     "title": "AI 代理協助駭客連續入侵三家企業單一登入系統，手法一次比一次精進",
+     "summary": "資安業者 CrowdStrike 揭露，一名身分不明的攻擊者 10 月初利用 AI 工具，五天內接連攻破三家企 […]",
+     "image": "",
+     "url": "https://infosecu.technews.tw/2026/12/08/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/",
      "source": "科技新報 TechNews",
-     "published": "2026-12-08T02:35:04+00:00"
+     "published": "2026-12-08T04:40:39+00:00"
+    },
+    {
+     "title": "太陽系早期長怎樣？370 光年外 PDS 70 系統提供新線索",
+     "summary": "太陽系已演化 45 億年，無法直接觀測早期樣貌，但天文學家已找到結構與太陽系早期階段存在相似之處的年輕恆星系統 […]",
+     "image": "",
+     "url": "https://technews.tw/2026/12/08/pds-70-planetary-system/",
+     "source": "科技新報 TechNews",
+     "published": "2026-12-08T04:35:33+00:00"
+    },
+    {
+     "title": "Quantinuum 執行長預告量子運算兩年內迎來突破，「創新速度再也不會這麼慢」",
+     "summary": "量子運算公司 Quantinuum 執行長 Raj Hazra 於美國時間 12 月 7 日在舊金山舉行的《財 […]",
+     "image": "",
+     "url": "https://technews.tw/2026/12/08/quantinuum-ceo-ai-quantum-drug-discovery/",
+     "source": "科技新報 TechNews",
+     "published": "2026-12-08T04:30:20+00:00"
+    },
+    {
+     "title": "記憶體被 AI 吸走、價格飆漲十倍，2027 年新車恐貴 300 美元",
+     "summary": "全球車廠正緊盯一場可能重演的晶片危機。隨著人工智慧資料中心快速擴張，記憶體晶片供應被大量吸走，汽車零組件供應商 […]",
+     "image": "",
+     "url": "https://technews.tw/2026/12/08/carmakers-brace-for-another-chip-shortage-as-ai-data-centers-soak-up-supply/",
+     "source": "科技新報 TechNews",
+     "published": "2026-12-08T04:20:16+00:00"
     },
     {
      "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
@@ -203,7 +235,7 @@
     },
     {
      "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
-     "summary": "Article URL: https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/ Comments URL: https://news.ycombinator.com/item?id=50800830 Points: 17…",
+     "summary": "Article URL: https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/ Comments URL: https://news.ycombinator.com/item?id=50800830 Points: 20…",
      "image": "",
      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
      "source": "Hacker News Front Page",
@@ -211,7 +243,7 @@
     },
     {
      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-     "summary": "https://agus.red/writeups/tcp-port-hijack/ Comments URL: https://news.ycombinator.com/item?id=50800677 Points: 410 # Comments: 99",
+     "summary": "https://agus.red/writeups/tcp-port-hijack/ Comments URL: https://news.ycombinator.com/item?id=50800677 Points: 490 # Comments: 116",
      "image": "",
      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
      "source": "Hacker News Front Page",
@@ -219,7 +251,7 @@
     },
     {
      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-     "summary": "Article URL: https://cohere.com/blog/transcribe-2 Comments URL: https://news.ycombinator.com/item?id=50799662 Points: 267 # Comments: 93",
+     "summary": "Article URL: https://cohere.com/blog/transcribe-2 Comments URL: https://news.ycombinator.com/item?id=50799662 Points: 299 # Comments: 99",
      "image": "",
      "url": "https://cohere.com/blog/transcribe-2",
      "source": "Hacker News Front Page",
@@ -227,43 +259,11 @@
     },
     {
      "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
-     "summary": "Article URL: https://defyallchallenges.com/ Comments URL: https://news.ycombinator.com/item?id=50799160 Points: 160 # Comments: 39",
+     "summary": "Article URL: https://defyallchallenges.com/ Comments URL: https://news.ycombinator.com/item?id=50799160 Points: 225 # Comments: 54",
      "image": "",
      "url": "https://defyallchallenges.com/",
      "source": "Hacker News Front Page",
      "published": "2026-12-07T19:11:24+00:00"
-    },
-    {
-     "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-     "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information…",
-     "image": "",
-     "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
-     "source": "MIT Tech Review AI",
-     "published": "2026-12-07T18:28:21+00:00"
-    },
-    {
-     "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
-     "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arm…",
-     "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/241107_OAI_ExecPortraits_JakubPachocki_2422.jpg?w=840",
-     "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-     "source": "MIT Tech Review AI",
-     "published": "2026-12-07T11:21:08+00:00"
-    },
-    {
-     "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
-     "summary": "arXiv:2612.06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts th…",
-     "image": "",
-     "url": "https://arxiv.org/abs/2612.06323",
-     "source": "arXiv cs.AI",
-     "published": "2026-12-07T05:00:00+00:00"
-    },
-    {
-     "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
-     "summary": "arXiv:2612.06327v1 Announce Type: new Abstract: Can a large language model autonomously perform decision analysis correctly? We test seven models from four providers on the Oil Wildcatter influence di…",
-     "image": "",
-     "url": "https://arxiv.org/abs/2612.06327",
-     "source": "arXiv cs.AI",
-     "published": "2026-12-07T05:00:00+00:00"
     }
    ]
   },
@@ -271,36 +271,44 @@
    "label": "運動",
    "items": [
     {
-     "title": "NBA trade rumors 2026-27: In a market with teams looking for big men, will Anthony Davis be available?",
-     "summary": "The Wizards are not talking with teams about a Davis trade, but many teams expect that to change.",
+     "title": "Charbonnet scores twice as Seahawks rout hapless Cowboys to tie for NFC wildcard spot",
+     "summary": "Charbonnet rushes for 111 yards in 36-10 Seattle win Barner scores twice on tush pushes for Seahawks Prescott throws two interceptions and loses a fumble Zach Charbonnet rushed 23 times for 111 yards…",
+     "image": "https://i.guim.co.uk/img/media/d5fdba6d75da58ee31f4d049f4a0aa4ae3e1be48/450_0_4484_3589/master/4484.jpg?width=140&quality=85&auto=format&fit=max&s=eea9cd76a56abe660abe339dc761afa2",
+     "url": "https://www.theguardian.com/sport/2026/dec/07/seahawks-cowboys-zach-charbonnet-dak-prescott-nfl",
+     "source": "Guardian Sport",
+     "published": "2026-12-08T04:33:34+00:00"
+    },
+    {
+     "title": "Emerging Knicks’ defensive issue throwing off their offensive game, too",
+     "summary": "Mike Brown wanted to blame the refs but knew it wouldn’t be fair.",
+     "image": "https://media.zenfs.com/en/ny_post_sports_articles_389/c7929ef68c195362ada134d9de06eb49.jpg",
+     "url": "https://sports.yahoo.com/nba/articles/emerging-knicks-defensive-issue-throwing-043147190.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-08T04:31:47+00:00"
+    },
+    {
+     "title": "Buss family closing in on agreement to sell its Lakers stake to Joshua Kushner-led group",
+     "summary": "The Buss Family Trust is close to an agreement to sell its minority share of the Lakers, but Jeanie Buss is expected to buy back a stake in the team.",
+     "image": "https://media.zenfs.com/en/la_times_articles_853/78d4adb238072b123fb69c45bb974907.jpg",
+     "url": "https://sports.yahoo.com/sports-business/articles/buss-family-closing-agreement-sell-040756770.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-08T04:07:56+00:00"
+    },
+    {
+     "title": "Nets blow out Bulls to avenge loss for season’s sweetest win",
+     "summary": "After taking a 30-point beating at home last month, the Nets cruised to a 118-91 laugher in the rematch Monday night before 17,007 at United Center.",
+     "image": "https://media.zenfs.com/en/ny_post_sports_articles_389/c50d3fe276c0ed5042d63e2ce24fbbab.jpg",
+     "url": "https://sports.yahoo.com/nba/articles/nets-blow-bulls-avenge-loss-040203802.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-08T04:02:03+00:00"
+    },
+    {
+     "title": "Stephen Curry erupts in return from oblique injury, drops 47 points to lead Warriors past Pelicans",
+     "summary": "Stephen Curry missed nine games for the Warriors due to an oblique injury.",
      "image": "",
-     "url": "https://sports.yahoo.com/nba/articles/nba-trade-rumors-2026-27-012942249.html",
+     "url": "https://sports.yahoo.com/nba/breaking-news/article/stephen-curry-erupts-in-return-from-oblique-injury-drops-47-points-to-lead-warriors-past-pelicans-034734023.html",
      "source": "Yahoo Sports NBA",
-     "published": "2026-12-08T01:29:42+00:00"
-    },
-    {
-     "title": "Stephen Curry returns from injury as Warriors visit Pelicans: Live updates",
-     "summary": "Warriors superstar Stephen Curry is back after missing nine games with an oblique abdominal tear as Golden State visits New Orleans.",
-     "image": "https://media.zenfs.com/en/usa_today_sports_articles_558/e16ebc58b34ceceb237f2ebb185cd209.jpg",
-     "url": "https://sports.yahoo.com/nba/articles/stephen-curry-returns-injury-warriors-011146894.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-08T01:11:46+00:00"
-    },
-    {
-     "title": "LIVE DISCUSSION: Brooklyn Nets vs. Chicago Bulls, 8:00 p.m. ET",
-     "summary": "Join the conversation.",
-     "image": "https://media.zenfs.com/en/sb_nation_articles_115/fa07dd37514e39cb097b8288ec95e0c4.jpg",
-     "url": "https://sports.yahoo.com/nba/articles/live-discussion-brooklyn-nets-vs-002800545.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-08T00:28:00+00:00"
-    },
-    {
-     "title": "Walker Kessler says Lakers star would be ‘one-man army’ on any other team",
-     "summary": "Austin Reaves is the ultimate success story for the Lakers. He went from being an unknown around the league to the No. 2 option behind Luka Doncic on the second-winningest...",
-     "image": "https://media.zenfs.com/en/ny_post_sports_articles_389/e3d303f44439ac834da0c987d2b5a919.jpg",
-     "url": "https://sports.yahoo.com/nba/articles/walker-kessler-says-lakers-star-000501130.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-08T00:05:01+00:00"
+     "published": "2026-12-08T03:47:34+00:00"
     },
     {
      "title": "New York Knicks owner James Dolan presents Donald Trump NBA championship ring",
@@ -349,14 +357,6 @@
      "url": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-cowboys-vs-seahawks-on-mnf-heat-vs-pacers-and-more/",
      "source": "CBS Sports NBA",
      "published": "2026-12-07T20:30:49+00:00"
-    },
-    {
-     "title": "Manchester City findings have exposed a weak point in football regulator’s powers | Barney Ronay",
-     "summary": "There was no evidence Sheikh Mansour was aware of the club’s misdeeds, but does this remote and unknowable person sound like a fit owner of a football club? Wake up babe. New Manchester City 958-page…",
-     "image": "https://i.guim.co.uk/img/media/7dcb21941ec44daa2bd835a3866ce1861e2a32c1/164_0_3510_2808/master/3510.jpg?width=140&quality=85&auto=format&fit=max&s=6f32a4813f253586a2b91ae5b6d2afd9",
-     "url": "https://www.theguardian.com/football/2026/dec/07/manchester-city-findings-weak-point-football-regulator-powers",
-     "source": "Guardian Sport",
-     "published": "2026-12-07T20:00:39+00:00"
     },
     {
      "title": "The unexpected and surprising details in the 958-page Man City document",
