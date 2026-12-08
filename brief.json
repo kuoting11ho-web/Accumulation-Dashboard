@@ -1,136 +1,136 @@
 {
- "generated": "2026-12-07T23:52:35.723056+00:00",
+ "generated": "2026-12-08T03:01:48.753377+00:00",
  "streams": {
   "world": {
    "label": "世界",
    "items": [
+    {
+     "title": "卓榮泰：行政機關受核能公投約束 修法程度仍需社會共識",
+     "summary": "行政院長卓榮泰今（8）日在立法院答詢時重申，行政機關必須接受廢除非核家園公投的約束，核二、核三再運轉的自主安全檢查程序也已經啟動，至於他先前提到的社會共識，指的是未來修法要修到...…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/politics/breakingnews/5666196",
+     "source": "自由時報",
+     "published": "2026-12-08T02:55:47+00:00"
+    },
+    {
+     "title": "今天把握白天好天氣！入夜鋒面到轉雨 明有大雨",
+     "summary": "把握今天白天好天氣！中央氣象署預報，今天入夜後有一道鋒面接近，部分地區開始轉雨；明天鋒面加上東北季風影響，除了氣溫下降，基隆北海岸、大台北山區及東北部都有局部較大雨勢。 ...…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/life/breakingnews/5666204",
+     "source": "自由時報",
+     "published": "2026-12-08T02:54:26+00:00"
+    },
+    {
+     "title": "遭翁曉玲告發瀆職！卓揆：若副署11案 財政負擔逾兆元「不能將錯就錯」",
+     "summary": "國民黨立委翁曉玲7日赴台北地檢署遞狀告發行政院長卓榮泰，涉嫌瀆職及刑法抑留剋扣罪，指控其不副署立法院三讀通過的11項法案及未依法編列相關預算。卓榮泰今受訪時表示，若立法院通過的...…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/politics/breakingnews/5666206",
+     "source": "自由時報",
+     "published": "2026-12-08T02:53:22+00:00"
+    },
+    {
+     "title": "光電板有毒、再生能源危害國安？ 杜奕瑾一次解析10大論述",
+     "summary": "台灣能源政策爭議不斷，網路上也頻繁出現有關再生能源的各種論述。台灣人工智慧實驗室創辦人杜奕瑾指出，能源已成為認知攻擊的重要戰場，他日前嘗試澄清一則再生能源發電量的誤導性標題，隨即...…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/politics/breakingnews/5666114",
+     "source": "自由時報",
+     "published": "2026-12-08T02:52:42+00:00"
+    },
+    {
+     "title": "China’s November imports grow at fastest pace in over five years, outpacing exports for second month",
+     "summary": "China's export growth slowed more than expected in November, while imports rose at the fastest pace since May 2021.",
+     "image": "",
+     "url": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html",
+     "source": "CNBC Top News",
+     "published": "2026-12-08T02:50:33+00:00"
+    },
+    {
+     "title": "紐約中國移民廚師梁傑財遇害案，目前已知的案情",
+     "summary": "梁傑財下班乘搭地鐵回家途中遭三名青少年襲擊，當中包括一名12歲男童。他們分別被控謀殺、企圖謀殺及襲擊等罪名。",
+     "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/21c1/live/ceea5c40-f25a-11f1-96a0-edd3735fea89.jpg",
+     "url": "https://www.bbc.com/zhongwen/articles/cmwy8xzq5vwdo/trad?at_medium=RSS&at_campaign=rss",
+     "source": "BBC 中文",
+     "published": "2026-12-08T02:35:15+00:00"
+    },
+    {
+     "title": "U.S. State Department payment system hacked, shut down: NBC",
+     "summary": "A State Department system used to process overseas payments for U.S. diplomats was shut down after a cyberattack, NBC reported.",
+     "image": "",
+     "url": "https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html",
+     "source": "CNBC Top News",
+     "published": "2026-12-08T02:33:29+00:00"
+    },
+    {
+     "title": "Australian police arrest citizen accused of spying for China",
+     "summary": "Police allege a Sydney man collected details on a pro-Hong Kong democracy activist for China's state security.",
+     "image": "",
+     "url": "https://www.aljazeera.com/news/2026/12/8/australian-police-arrest-citizen-accused-of-spying-for-china?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-08T02:29:42+00:00"
+    },
+    {
+     "title": "Reports of up to 100 killed in southern Somalia",
+     "summary": "Fighting has intensified in southwestern Somalia between the central government and an ousted state leader",
+     "image": "",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/reports-of-up-to-100-killed-in-southern-somalia?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-08T02:14:29+00:00"
+    },
     {
      "title": "Stock futures slip after S&P 500 posts back-to-back losses due to tech sell-off: Live updates",
      "summary": "The major averages fell on Monday as Nvidia and Tesla sold off sharply.",
      "image": "",
      "url": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html",
      "source": "CNBC Top News",
-     "published": "2026-12-07T23:49:47+00:00"
+     "published": "2026-12-08T01:54:55+00:00"
     },
     {
-     "title": "第二作戰區「正義操演」打到日出  火砲操演極震撼",
-     "summary": "第二作戰區今（8）日於臺東太麻里溪出海口實施115年「正義操演」建制武器射擊，部隊結合戰術演練，依序對海上及灘岸目標展開實彈射擊，藉由貼近戰場實況的演練，驗證火力運用、射擊程序...…",
+     "title": "The Nigerian girls filming their way back to school",
+     "summary": "Teenage filmmakers in northern Nigeria challenge child marriage and advocate for education of girls.",
      "image": "",
-     "url": "https://news.ltn.com.tw/news/def/breakingnews/5666014",
-     "source": "自由時報",
-     "published": "2026-12-07T23:44:28+00:00"
-    },
-    {
-     "title": "范斯挺黃仁勳卻喊話國會！聽證會揭出口管制漏洞：應嚴防輝達AI晶片流入中國",
-     "summary": "〔財經頻道／綜合報導〕美國副總統范斯（JD Vance）週一表示，輝達（Nvidia）執行長黃仁勳上週在國會的證詞，凸顯美國有必要進一步強化出口管制，確保最先進的美國技術不會落入不當對象手中。隨...…",
-     "image": "",
-     "url": "https://ec.ltn.com.tw/article/breakingnews/5666016",
-     "source": "自由時報",
-     "published": "2026-12-07T23:41:31+00:00"
-    },
-    {
-     "title": "成功國宅為風水拆電梯   正妹網紅出國度假看好戲",
-     "summary": "〔娛樂頻道／綜合報導〕耗資20億元改建的成功市場，近日傳出因風水問題要再追加600萬元拆除即將完工的一側電梯，引發附近居民和攤商反彈，7日一早拆除作業展開，蔣市府副市長張溫德到場視察並受訪時，遭...…",
-     "image": "",
-     "url": "https://ent.ltn.com.tw/news/breakingnews/5666004",
-     "source": "自由時報",
-     "published": "2026-12-07T23:41:18+00:00"
-    },
-    {
-     "title": "蜘蛛人大軍還要擴編！《蜘蛛人：超越新宇宙》藏驚喜 還有「非官方」角色加入",
-     "summary": "《蜘蛛人：超越新宇宙》首支完整預告： 獲奧斯卡肯定的《蜘蛛人：新宇宙》動畫三部曲最終章《蜘蛛人：超越新宇宙》昨（7）日終於曝光首支預告，片中還藏了多少驚喜？編劇兼製片...…",
-     "image": "",
-     "url": "https://ent.ltn.com.tw/news/breakingnews/5665974",
-     "source": "自由時報",
-     "published": "2026-12-07T23:37:15+00:00"
-    },
-    {
-     "title": "More than 100 states pledge to uphold rules of war at Jordan conference",
-     "summary": "Myanmar and Israel are not among the 133 signatories of a declaration on upholding the rules of war.",
-     "image": "",
-     "url": "https://www.aljazeera.com/news/2026/12/7/more-than-100-states-pledge-to-uphold-rules-of-war-at-jordan-conference?traffic_source=rss",
+     "url": "https://www.aljazeera.com/news/2026/12/8/the-nigerian-girls-filming-their-way-back-to-school?traffic_source=rss",
      "source": "Al Jazeera",
-     "published": "2026-12-07T23:28:56+00:00"
+     "published": "2026-12-08T01:52:11+00:00"
     },
     {
-     "title": "Federal court blocks Trump administration's posting of unredacted 'USAID files'",
-     "summary": "That's how the Trump administration refers to unredacted emails and other USAID communications posted, including the names of agency employees and partners. The court ruling came on Monday.",
-     "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4000x2667+0+0/resize/4000x2667!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3e%2F3f%2F6e5ed88b414fb3ad886cf4db555b%2Fusaid-signage.jpg",
-     "url": "https://www.npr.org/2026/12/07/g-s1-157890/trump-administration-usaid",
-     "source": "NPR News",
-     "published": "2026-12-07T22:59:54+00:00"
-    },
-    {
-     "title": "Trump threatens Ukraine aid, military shift over budget row with Democrats",
-     "summary": "Democrats have suggested they will seek to withhold funding for the Iran war in upcoming budget negotiations.",
+     "title": "US lawmakers release transcript of talk with Nvidia’s top lawyer Tim Teter",
+     "summary": "Teter's testimony to members of the US House included information about how Nvidia vetted the computing firm Megaspeed.",
      "image": "",
-     "url": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss",
+     "url": "https://www.aljazeera.com/news/2026/12/8/us-lawmakers-release-transcript-of-talk-with-nvidias-top-lawyer-tim-teter?traffic_source=rss",
      "source": "Al Jazeera",
-     "published": "2026-12-07T22:59:50+00:00"
+     "published": "2026-12-08T01:44:35+00:00"
     },
     {
-     "title": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
-     "summary": "Two House committees released the transcript of their interview with Nvidia general counsel Tim Teter, who spoke with them Tuesday about CEO Jensen Huang.",
+     "title": "雲林驗票首日藍控3票匭異常 民進黨陣營籲尊重司法",
+     "summary": "雲林縣長選舉昨（7）日驗票首日，完成81個投開票所、進度12.7%，今日上午將會繼續進行。國民黨張嘉郡陣營指出，至少3個票匭出現選票數量異常，須等待法院認定；民進黨陣營則呼籲尊重司法，並表示雙方得票數都有下修，但差距跟原先差不多。",
      "image": "",
-     "url": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html",
-     "source": "CNBC Top News",
-     "published": "2026-12-07T22:55:00+00:00"
+     "url": "https://news.pts.org.tw/article/839063",
+     "source": "公視新聞",
+     "published": "2026-12-08T01:35:28+00:00"
     },
     {
-     "title": "What does Chuck Schumer’s retirement in 2028 mean for Democrats?",
-     "summary": "The 76-year-old's announcement comes weeks after he helped lead a historic victory in congressional elections.",
+     "title": "花蓮地院揭驗票5疏失 名冊與票數不符、封口不完整等",
+     "summary": "同樣進行縣長選舉驗票的還有花蓮縣，昨（7）日晚間花蓮地院公布最新的驗票進度，點出5大疏失，包括有選票、名冊錯放等問題，還有選舉人蓋章與實際票數不符。其中在豐濱鄉有投開票所，縣長的用餘票袋裡放的竟然是鄉長的用餘票，緊急通知鄉公所送回選委會。",
      "image": "",
-     "url": "https://www.aljazeera.com/news/2026/12/7/what-does-chuck-schumers-retirement-in-2028-mean-for-democrats?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-07T22:33:06+00:00"
+     "url": "https://news.pts.org.tw/article/839062",
+     "source": "公視新聞",
+     "published": "2026-12-08T01:34:55+00:00"
     },
     {
-     "title": "Lebanese army fires tear gas at Hezbollah supporters",
-     "summary": "The Lebanese army fired tear gas at protesters in Martyrs’ Square after they blocked a road.",
+     "title": "法國總理宣布新一波教育改革 部分示威學生控未回應核心訴求",
+     "summary": "法國學生抗議浪潮持續延燒，巴黎多所高中傳出封鎖和警民衝突，法國總理勒克努（Sebastien Lecornu）7日宣布新一波的教育改革，包括新增6萬個高教名額、擴大獎學金到75萬人並提高預算，但部分學生認為遠遠不夠，揚言就算面臨延畢或留級也要抗爭到底。",
      "image": "",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/lebanese-army-fires-tear-gas-at-hezbollah-supporters?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-07T22:06:12+00:00"
+     "url": "https://news.pts.org.tw/article/839050",
+     "source": "公視新聞",
+     "published": "2026-12-08T01:34:25+00:00"
     },
     {
-     "title": "First images from NASA's Roman Space Telescope capture the universe like never before",
-     "summary": "NASA has released the first images from its Nancy Grace Roman Space Telescope during the American Geophysical Union annual meeting on Monday.",
-     "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1920x1080!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F41%2Ff6%2F234d1b2943d2bf37bf35f7295d8d%2Fcarina-nebula.jpg",
-     "url": "https://www.npr.org/2026/12/07/nx-s1-6062505/nasa-roman-space-telescope-first-seven-images-cosmos",
-     "source": "NPR News",
-     "published": "2026-12-07T21:57:52+00:00"
-    },
-    {
-     "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-     "summary": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc9e/live/fcdb04b0-f255-11f1-a7b6-7f8dac36caa4.jpg",
-     "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "published": "2026-12-07T21:16:30+00:00"
-    },
-    {
-     "title": "How 23/5 stock trading could change the markets",
-     "summary": "NPR's Sacha Pfeiffer speaks with Bidisha Chakrabarty, chair of the department of finance at Iowa State University, about the new extended trading hours in U.S. stock exchanges.",
-     "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6068031",
-     "url": "https://www.npr.org/2026/12/07/nx-s1-6068031/how-23-5-stock-trading-could-change-the-markets",
-     "source": "NPR News",
-     "published": "2026-12-07T21:13:50+00:00"
-    },
-    {
-     "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
-     "summary": "Raising rates might be the easiest decision the Fed will have to make for a while.",
-     "image": "",
-     "url": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
-     "source": "CNBC Top News",
-     "published": "2026-12-07T20:42:19+00:00"
-    },
-    {
-     "title": "Bitcoin volatility surpasses FTX collapse turmoil",
-     "summary": "Bitcoin volatility surpasses FTX collapse; here's where the biggest traders see it going next",
-     "image": "",
-     "url": "https://www.cnbc.com/2026/12/07/bitcoin-volatility-surpasses-ftx-collapse-turmoil.html",
-     "source": "CNBC Top News",
-     "published": "2026-12-07T19:53:26+00:00"
+     "title": "Vietnam unveils plans for an 86-storey Trump Tower in Hanoi, making it the city’s tallest skyscraper",
+     "summary": "At 360 metres, the 86-storey skyscraper was announced as the country attempts to secure a new trade deal with the US to avoid latest round of tariffs Vietnam’s government has unveiled plans for the co…",
+     "image": "https://i.guim.co.uk/img/media/207473417d6d31e17acb61090ab7c19bab0bdbe1/502_0_4933_3946/master/4933.jpg?width=140&quality=85&auto=format&fit=max&s=c91e96be005068fa84e2af0ffabc1b79",
+     "url": "https://www.theguardian.com/world/2026/dec/08/vietnam-unveils-plans-for-an-86-storey-trump-tower-in-hanoi-making-it-the-citys-tallest-skyscraper",
+     "source": "Guardian World",
+     "published": "2026-12-08T01:19:54+00:00"
     }
    ]
   },
@@ -138,36 +138,44 @@
    "label": "AI",
    "items": [
     {
-     "title": "韓國瘋猛健樂，逼得日本郵政不送對馬島包裹",
-     "summary": "韓國瘋猛健樂，對馬島遭殃，由於韓國對猛健樂價格達日本的三倍，日韓之間距離又近，2026 年 11 月起，韓國放 […]",
+     "title": "LinkedIn 創辦人霍夫曼預言 2027 年將迎「網路颶風」，網際網路加密恐須改寫",
+     "summary": "LinkedIn 共同創辦人、創投公司 Greylock 合夥人霍夫曼（Reid Hoffman）7 日在舊金 […]",
      "image": "",
-     "url": "https://technews.tw/2026/12/08/tsushima-suspends-frozen-parcel-services-amid-surge-in-mounjaro-shipments-from-south-korea/",
+     "url": "https://infosecu.technews.tw/2026/12/08/reid-hoffman-says-2027-will-be-a-cyber-hurricane-and-the-internet-may-need-rewriting-for-ai/",
      "source": "科技新報 TechNews",
-     "published": "2026-12-07T23:50:50+00:00"
+     "published": "2026-12-08T03:00:27+00:00"
     },
     {
-     "title": "EMBL 發表 HMFF 方法，把靜態電子顯微鏡影像變成會動的細胞膜模擬",
-     "summary": "歐洲分子生物學實驗室（EMBL）與合作團隊在《Nature Methods》發表 HMFF 方法，把靜態電子顯 […]",
+     "title": "轟 AI 末日論「不該公開發言」，Cerebras 執行長：恐慌敘事害資料中心成社區公敵",
+     "summary": "Cerebras Systems 共同創辦人暨執行長 Andrew Feldman 7 日在《財星》（Fort […]",
      "image": "",
-     "url": "https://technews.tw/2026/12/08/computer-simulations-of-cellular-membranes-offer-a-step-toward-the-virtual-cell/",
+     "url": "https://technews.tw/2026/12/08/cerebras-ceo-blasts-ai-panic/",
      "source": "科技新報 TechNews",
-     "published": "2026-12-07T23:40:37+00:00"
+     "published": "2026-12-08T02:50:28+00:00"
     },
     {
-     "title": "買學區房未必能讀理想學校！房仲揭購屋盲點，「這時間」比距離更重要",
-     "summary": "不少育兒家庭將學區列為購屋的重要條件，希望透過買房讓孩子就讀理想學校，但即使住在學校隔壁，也不代表一定能順利入 […]",
+     "title": "GE Vernova 再遭降評  電力訂單／現金流恐已見頂",
+     "summary": "美國發電設備大廠 GE Vernova 接連遭到降評，分析人士擔憂，雲端巨頭支出成長放緩，AI 資料中心建設帶 […]",
      "image": "",
-     "url": "https://finance.technews.tw/2026/12/08/school-district-housing-buying-blind-spots-timing-matters/",
+     "url": "https://finance.technews.tw/2026/12/08/ge-vernova-downgraded-again/",
      "source": "科技新報 TechNews",
-     "published": "2026-12-07T23:30:08+00:00"
+     "published": "2026-12-08T02:40:12+00:00"
     },
     {
-     "title": "東京大學直接在皮膚上電紡奈米網感測器，可量汗腺活動、辨識手勢與觸壓",
-     "summary": "東京大學與理化學研究所在《Nature Communications》發表研究，以電紡技術將奈米碳管導電奈米網 […]",
+     "title": "英國砸 63 億扶植本土 AI 晶片，政府當首位客戶向三家新創提前下單",
+     "summary": "英國政府 12 月 7 日宣布，將以總值 1.468 億英鎊（約台幣 62.85 億元）的合約，向三家本土 A […]",
      "image": "",
-     "url": "https://technews.tw/2026/12/08/a-sensor-thats-printed-on-your-skin-measures-stress-from-sweat-and-even-controls-your-computer-is-here/",
+     "url": "https://technews.tw/2026/12/08/uk-awards-146-8m-in-ai-chip-contracts-to-fractile-olix-and-lumai/",
      "source": "科技新報 TechNews",
-     "published": "2026-12-07T23:20:31+00:00"
+     "published": "2026-12-08T02:35:04+00:00"
+    },
+    {
+     "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
+     "summary": "\"I think you'll just be left in a state of wonder at what is out there.\"",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/2000x1244-500x500.jpg",
+     "url": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/",
+     "source": "Ars Technica",
+     "published": "2026-12-08T02:25:21+00:00"
     },
     {
      "title": "Recovered files expose years of bar exam tampering in Arkansas",
@@ -194,8 +202,16 @@
      "published": "2026-12-07T21:41:12+00:00"
     },
     {
+     "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+     "summary": "Article URL: https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/ Comments URL: https://news.ycombinator.com/item?id=50800830 Points: 17…",
+     "image": "",
+     "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+     "source": "Hacker News Front Page",
+     "published": "2026-12-07T21:20:41+00:00"
+    },
+    {
      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-     "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/07/3 Comments URL: https://news.ycombinator.com/item?id=50800677 Points: 303 # Comments: 55",
+     "summary": "https://agus.red/writeups/tcp-port-hijack/ Comments URL: https://news.ycombinator.com/item?id=50800677 Points: 410 # Comments: 99",
      "image": "",
      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
      "source": "Hacker News Front Page",
@@ -203,27 +219,19 @@
     },
     {
      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-     "summary": "Article URL: https://cohere.com/blog/transcribe-2 Comments URL: https://news.ycombinator.com/item?id=50799662 Points: 196 # Comments: 71",
+     "summary": "Article URL: https://cohere.com/blog/transcribe-2 Comments URL: https://news.ycombinator.com/item?id=50799662 Points: 267 # Comments: 93",
      "image": "",
      "url": "https://cohere.com/blog/transcribe-2",
      "source": "Hacker News Front Page",
      "published": "2026-12-07T19:49:54+00:00"
     },
     {
-     "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
-     "summary": "Iran posted photos and video of a beached US Saronic Corsair drone boat.",
-     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Saronic_Corsair-500x500.jpg",
-     "url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
-     "source": "Ars Technica",
-     "published": "2026-12-07T19:02:43+00:00"
-    },
-    {
-     "title": "Thank You HN: Six Years of Mathematics",
-     "summary": "Six years ago, the HN comment https://news.ycombinator.com/item?id=22407624 inspired me to sign up for a mathematics module at the Open University, Milton Keynes, United Kingdom. I had a full-time job…",
+     "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+     "summary": "Article URL: https://defyallchallenges.com/ Comments URL: https://news.ycombinator.com/item?id=50799160 Points: 160 # Comments: 39",
      "image": "",
-     "url": "https://news.ycombinator.com/item?id=50798828",
+     "url": "https://defyallchallenges.com/",
      "source": "Hacker News Front Page",
-     "published": "2026-12-07T18:46:09+00:00"
+     "published": "2026-12-07T19:11:24+00:00"
     },
     {
      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
@@ -232,14 +240,6 @@
      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
      "source": "MIT Tech Review AI",
      "published": "2026-12-07T18:28:21+00:00"
-    },
-    {
-     "title": "Ask HN: Is Learning a Waste of Time?",
-     "summary": "I spent the last 3 years or so and ~3.1k hours building a time tracker that I always wished existed. I was proud of a small design for the timer I had put into the app, so I shared it on Reddit. Soon…",
-     "image": "",
-     "url": "https://news.ycombinator.com/item?id=50797973",
-     "source": "Hacker News Front Page",
-     "published": "2026-12-07T17:37:36+00:00"
     },
     {
      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
@@ -271,20 +271,44 @@
    "label": "運動",
    "items": [
     {
+     "title": "NBA trade rumors 2026-27: In a market with teams looking for big men, will Anthony Davis be available?",
+     "summary": "The Wizards are not talking with teams about a Davis trade, but many teams expect that to change.",
+     "image": "",
+     "url": "https://sports.yahoo.com/nba/articles/nba-trade-rumors-2026-27-012942249.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-08T01:29:42+00:00"
+    },
+    {
+     "title": "Stephen Curry returns from injury as Warriors visit Pelicans: Live updates",
+     "summary": "Warriors superstar Stephen Curry is back after missing nine games with an oblique abdominal tear as Golden State visits New Orleans.",
+     "image": "https://media.zenfs.com/en/usa_today_sports_articles_558/e16ebc58b34ceceb237f2ebb185cd209.jpg",
+     "url": "https://sports.yahoo.com/nba/articles/stephen-curry-returns-injury-warriors-011146894.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-08T01:11:46+00:00"
+    },
+    {
+     "title": "LIVE DISCUSSION: Brooklyn Nets vs. Chicago Bulls, 8:00 p.m. ET",
+     "summary": "Join the conversation.",
+     "image": "https://media.zenfs.com/en/sb_nation_articles_115/fa07dd37514e39cb097b8288ec95e0c4.jpg",
+     "url": "https://sports.yahoo.com/nba/articles/live-discussion-brooklyn-nets-vs-002800545.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-08T00:28:00+00:00"
+    },
+    {
+     "title": "Walker Kessler says Lakers star would be ‘one-man army’ on any other team",
+     "summary": "Austin Reaves is the ultimate success story for the Lakers. He went from being an unknown around the league to the No. 2 option behind Luka Doncic on the second-winningest...",
+     "image": "https://media.zenfs.com/en/ny_post_sports_articles_389/e3d303f44439ac834da0c987d2b5a919.jpg",
+     "url": "https://sports.yahoo.com/nba/articles/walker-kessler-says-lakers-star-000501130.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-08T00:05:01+00:00"
+    },
+    {
      "title": "New York Knicks owner James Dolan presents Donald Trump NBA championship ring",
      "summary": "Dolan presents Trump with Knicks title ring and jersey Trump sat with Dolan at Game 3 of the NBA finals Knicks have no White House visit scheduled next week Donald Trump is now the owner of a champion…",
      "image": "https://i.guim.co.uk/img/media/260ab873e5e2c8d2ccafcb05642df43d9c3955cb/759_0_4127_3303/master/4127.jpg?width=140&quality=85&auto=format&fit=max&s=488d086ba28c5c1579ddced8d4220803",
      "url": "https://www.theguardian.com/sport/2026/dec/07/donald-trump-new-york-knicks-championship-ring-james-dolan",
      "source": "Guardian Sport",
      "published": "2026-12-07T23:44:46+00:00"
-    },
-    {
-     "title": "Jontay Porter estimates he bet $500 million on sports before being banned by NBA",
-     "summary": "Porter was very open about his gambling addiction and taking a \"blowtorch\" to his career because of it during a \"60 Minutes\" interview.",
-     "image": "",
-     "url": "https://sports.yahoo.com/betting/articles/jontay-porter-estimates-bet-500-233857813.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-07T23:38:57+00:00"
     },
     {
      "title": "VAR dominates narrative in cup final dress rehearsal",
@@ -295,36 +319,12 @@
      "published": "2026-12-07T23:37:34+00:00"
     },
     {
-     "title": "Stephen Curry to make return for Warriors Monday after 9-game absence with oblique injury",
-     "summary": "Curry has missed Golden State's last nine games due to a torn oblique injury.",
-     "image": "",
-     "url": "https://sports.yahoo.com/nba/breaking-news/article/stephen-curry-to-make-return-for-warriors-monday-after-9-game-absence-with-oblique-injury-233637890.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-07T23:36:37+00:00"
-    },
-    {
      "title": "Eagles’ Jalen Hurts making ‘positive progress’ in recovery from blood clots",
      "summary": "Tests show fewer blood clots, agent Nicole Lynn says No timeline for Eagles quarterback’s return to play NFL, NFLPA reviewing Eagles’ handling of diagnosis Jalen Hurts has made “positive progress in h…",
      "image": "https://i.guim.co.uk/img/media/0d6c9c28d97cae6b01281fe77fc415463008dfe7/844_0_6581_5265/master/6581.jpg?width=140&quality=85&auto=format&fit=max&s=2768be696dfd98e74c72249e84d5f61b",
      "url": "https://www.theguardian.com/sport/2026/dec/07/jalen-hurts-blood-clots-recovery-philadelphia-eagles",
      "source": "Guardian Sport",
      "published": "2026-12-07T23:32:36+00:00"
-    },
-    {
-     "title": "Lakers’ Luka Doncic, Austin Reaves stunningly snubbed for young backcourt duo",
-     "summary": "The Lakers are one of the top teams in the Western Conference. But their record hasn’t persuaded everyone that Los Angeles is a serious title contender. In fact, former NBA...",
-     "image": "https://media.zenfs.com/en/ny_post_sports_articles_389/6873bb11e0cf2b19daf27cd0da041e04.jpg",
-     "url": "https://sports.yahoo.com/nba/articles/lakers-luka-doncic-austin-reaves-230747691.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-07T23:07:47+00:00"
-    },
-    {
-     "title": "Where the Knicks’ clutch-time problems really lie",
-     "summary": "In a league where so many games are defined by small margins, playing better down the stretch is something that could mask other Knicks issues.",
-     "image": "https://media.zenfs.com/en/ny_post_sports_articles_389/9586aac3d17962f20eebc07d8b5e5582.jpg",
-     "url": "https://sports.yahoo.com/nba/articles/where-knicks-clutch-time-problems-230108041.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-07T23:01:08+00:00"
     },
     {
      "title": "Former England captain Knight retires from cricket",
