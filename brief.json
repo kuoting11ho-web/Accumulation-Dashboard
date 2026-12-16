@@ -1,24 +1,120 @@
 {
- "generated": "2026-12-16T19:57:13.470637+00:00",
+ "generated": "2026-12-16T21:49:41.372162+00:00",
  "streams": {
   "world": {
    "label": "世界",
    "items": [
     {
-     "title": "S&P 500 bounces with the help of tech stocks as benchmark tries to avoid going negative for 2026: Live updates",
-     "summary": "The Dow Jones Industrial Average and Nasdaq Composite lost their 2026 gains in Tuesday's trading session.",
+     "title": "賓利首款純電休旅Torcal點燃戰火 雙馬達四驅擁888匹動能 600公里長續航馭風前行",
+     "summary": "英國豪華車廠賓利（Bentley）昨（16）日在台發表品牌首款純電休旅Torcal，作為品牌旗下當前第4款主力車型，Torcal透過流暢的SUV輪廓與大膽設計語彙，引爆純電車款豪奢級距的話題，新車提供Torcal與Torcal S兩種車型選擇，基本售價1,068萬元起。…",
      "image": "",
-     "url": "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html",
-     "source": "CNBC Top News",
-     "published": "2026-12-16T19:57:02+00:00"
+     "url": "https://auto.ltn.com.tw/news/33734",
+     "source": "自由時報",
+     "published": "2026-12-16T21:40:00+00:00"
     },
     {
-     "title": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
-     "summary": "Principal Financial Group CEO Deanna Strable, in an exclusive interview with CNBC, said an AI cyberattack led to 401(k) provider's roughly 12-day outage.",
+     "title": "Berluti重現《小王子》經典童話 聖修伯里素描手稿躍上小牛皮 細膩勾勒山巒景象與狐狸毛皮",
+     "summary": "法國精品Berluti向來以精湛皮革工藝聞名，適逢風靡全球的經典文學著作《小王子（Le Petit Prince）》於法國出版80週年，Berluti特別以此為靈感，從法國作家安東尼聖修伯里（Antoine de Saint-Exupéry）的素描手稿出發，將標誌性的Venezia小牛皮化為畫布，結合雷射雕刻、皮革刺青、Patina古法染色、水彩繪製及皮革鑲嵌等工藝，將原著中的文字、插畫及經典意象…",
      "image": "",
-     "url": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
+     "url": "https://istyle.ltn.com.tw/article/41913",
+     "source": "自由時報",
+     "published": "2026-12-16T21:38:00+00:00"
+    },
+    {
+     "title": "路透：SpaceX與博通合作開發AI晶片　減少依賴輝達",
+     "summary": "路透社獨家報導，兩名知情人士透露，美國太空探索科技公司（SpaceX）正與博通合作開發自研人工智慧（AI）晶片，此舉可能降低SpaceX對輝達（Nvidia）的依賴。 其中一名知情人士表示...…",
+     "image": "",
+     "url": "https://ec.ltn.com.tw/article/breakingnews/5675162",
+     "source": "自由時報",
+     "published": "2026-12-16T21:36:03+00:00"
+    },
+    {
+     "title": "宏碁18.5吋可攜螢幕大畫面帶著走 拓展雙屏工作娛樂不設限 護眼技術減輕長時間負擔",
+     "summary": "看準混合辦公和行動工作需求，宏碁（Acer）在台推出旗下首款18.5吋可攜式螢幕PM191Q E，新品兼顧大尺寸與使用彈性，不僅為筆電族增添更舒適的第二螢幕，工作之餘也能連接手機或平板，輕鬆放大畫面追劇娛樂。…",
+     "image": "",
+     "url": "https://3c.ltn.com.tw/news/68682",
+     "source": "自由時報",
+     "published": "2026-12-16T21:36:00+00:00"
+    },
+    {
+     "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
+     "summary": "Oz has been a leading figure in the Trump administration's crackdown on fraud, waste and abuse in federal healthcare programs.",
+     "image": "",
+     "url": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
      "source": "CNBC Top News",
-     "published": "2026-12-16T19:55:39+00:00"
+     "published": "2026-12-16T21:29:28+00:00"
+    },
+    {
+     "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+     "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg",
+     "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": "2026-12-16T21:25:11+00:00"
+    },
+    {
+     "title": "Pentagon approves first conscientious objector discharge of the Iran war",
+     "summary": "The Center on Conscience and War says it has advised more than 200 service members since Iran war began.",
+     "image": "",
+     "url": "https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-16T21:04:10+00:00"
+    },
+    {
+     "title": "Disney’s ABC renews ‘Jimmy Kimmel Live!’ for one year",
+     "summary": "\"Jimmy Kimmel Live!\" has been at the center of heightened political scrutiny.",
+     "image": "",
+     "url": "https://www.cnbc.com/2026/12/16/abc-jimmy-kimmel-contract-renewal.html",
+     "source": "CNBC Top News",
+     "published": "2026-12-16T21:00:15+00:00"
+    },
+    {
+     "title": "US Supreme Court to review DOJ push to shield Trump from defamation verdict",
+     "summary": "High court has agreed to hear DOJ bid to scrap $83.3m E Jean Carroll defamation ruling over sexual assault allegations.",
+     "image": "",
+     "url": "https://www.aljazeera.com/news/2026/12/16/us-supreme-court-to-review-doj-push-to-shield-trump-from-defamation-verdict?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-16T20:59:38+00:00"
+    },
+    {
+     "title": "'Morning Edition' hosts revisit their favorite interviews of 2026",
+     "summary": "Curious what we talked about this year beyond the headlines? Here are eight Morning Edition interviews worth a second listen.",
+     "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2000+0+0/resize/3000x2000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F63%2Fb3%2F0e37deff4fc59a0dd1093bba7a26%2Fnaza-raye-diptych.jpg",
+     "url": "https://www.npr.org/2026/12/16/g-s1-159699/morning-edition-favorite-interviews-2026",
+     "source": "NPR News",
+     "published": "2026-12-16T20:51:51+00:00"
+    },
+    {
+     "title": "Israel world’s second-worst jailer of journalists in 2026, CPJ says",
+     "summary": "Committee to Protect Journalist says 37 journalists, all of them Palestinians, were in Israeli custody in 2026.",
+     "image": "",
+     "url": "https://www.aljazeera.com/news/2026/12/16/israel-worlds-second-worst-jailer-of-journalists-in-2026-cpj-says?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-16T20:50:26+00:00"
+    },
+    {
+     "title": "Canada spy chief says Iran probably behind attacks on synagogues and US consulate",
+     "summary": "Dan Rogers detailed biggest threats facing Canada, including foreign interference by China and Russia US politics live – latest updates The head of Canada ’s spy agency says a gun-for-hire network tha…",
+     "image": "https://i.guim.co.uk/img/media/de93b78dcfb8e15a2ad2cbee5df1b816711bba86/1194_0_6201_4961/master/6201.jpg?width=140&quality=85&auto=format&fit=max&s=50152c74bfe52d3aae9746e2544c3988",
+     "url": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china",
+     "source": "Guardian World",
+     "published": "2026-12-16T20:48:09+00:00"
+    },
+    {
+     "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+     "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d609/live/c5bcdb40-f97e-11f1-857b-116d6e26972c.jpg",
+     "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": "2026-12-16T20:46:34+00:00"
+    },
+    {
+     "title": "Alaska says no criminality in same-name US Senate race investigation",
+     "summary": "Critics accuse Democrats of recruiting candidate with same name as Republican; officials say no evidence laws broken.",
+     "image": "",
+     "url": "https://www.aljazeera.com/news/2026/12/16/alaska-says-no-criminality-in-same-name-us-senate-race-investigation?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-16T20:35:55+00:00"
     },
     {
      "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
@@ -29,114 +125,26 @@
      "published": "2026-12-16T19:37:50+00:00"
     },
     {
-     "title": "川普批「受政治控制」後 挪威國會無異議拔除諾貝爾和平獎委員會主席",
-     "summary": "在備受美國總統川普覬覦的諾貝爾和平獎經歷數週風波後，挪威國會16日正式表決撤換諾貝爾和平獎委員會主席弗里德內斯（Joergen Watne Frydnes），並投票選出2名新...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/world/breakingnews/5675138",
-     "source": "自由時報",
-     "published": "2026-12-16T19:33:54+00:00"
-    },
-    {
-     "title": "AI自主駭客入侵引爆隱憂！美4州控告美中AI巨頭強化高風險模型安全",
-     "summary": "美國羅德島州、肯塔基州、新罕布夏州與新墨西哥州16日聯手提起訴訟，指控美國和中國等多個人工智慧（AI）業者明知故犯地研發危險AI系統，並請求法院下令，要求業者在發布各州認定的...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/world/breakingnews/5675144",
-     "source": "自由時報",
-     "published": "2026-12-16T19:27:08+00:00"
-    },
-    {
-     "title": "New York AG probes Nvidia board on CEO’s affair",
-     "summary": "AG Letitia James is investigating what Nvidia's board and leaders knew about Jensen Huang's extramarital affairs.",
-     "image": "",
-     "url": "https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-16T19:24:52+00:00"
-    },
-    {
-     "title": "Three UN peacekeepers killed by Israeli artillery in southern Syria, Nepal says",
-     "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d609/live/c5bcdb40-f97e-11f1-857b-116d6e26972c.jpg",
-     "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "published": "2026-12-16T19:24:43+00:00"
-    },
-    {
-     "title": "川普將G20辦成個人排場秀 盟友另覓出路 英法領袖晚宴早退",
-     "summary": "20國集團（G20）峰會15日的議程原定開場近1小時後，美國總統川普仍在佛州多羅（Doral）高爾夫度假村，展示複刻版白宮橢圓形辦公室與外國勳章，現身後還嫌前一天的演說過長、...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/world/breakingnews/5675133",
-     "source": "自由時報",
-     "published": "2026-12-16T19:24:41+00:00"
-    },
-    {
-     "title": "美警方追捕遭竊曳引車　尋獲價值66億輝達晶片",
-     "summary": "美國調查人員昨天表示，加州洛杉磯附近警方追捕一輛遭竊曳引車，尋獲估計價值2億美元（新台幣約66億元）的遭竊輝達（Nvidia）運算晶片。 美聯社報導，根據加州豐塔納（Fontana）警方，...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/world/breakingnews/5675153",
-     "source": "自由時報",
-     "published": "2026-12-16T19:00:08+00:00"
-    },
-    {
-     "title": "Conjoined babies die as Israeli restrictions delay Gaza evacuation",
-     "summary": "Palestinian conjoined twins died in Gaza after Israeli restrictions delayed their transfer abroad for separation surgery",
-     "image": "",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/aje-onl-nf_conjoined-twins-die-israel-blocks-gaza-evacuation-161226?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-16T18:53:17+00:00"
-    },
-    {
-     "title": "Veto, sign or stay silent? Trump faces deadline on new Epstein legislation",
-     "summary": "A bill that could compel the release of more Epstein documents will automatically become law if Trump does not act.",
-     "image": "",
-     "url": "https://www.aljazeera.com/news/2026/12/16/veto-sign-or-stay-silent-trump-faces-deadline-on-new-epstein-legislation?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-16T18:46:44+00:00"
-    },
-    {
      "title": "A blue 5-gallon bucket went viral over the weekend. Yep, a bucket",
      "summary": "When 26-year-old Carter Nelson's dad saw a problem with the classic 5-gallon bucket, Nelson, an entrepreneur in Minneapolis, got to work. He designed a new one — and now, social media can't get enough…",
      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5101x6608+0+0/resize/5101x6608!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F5b%2Fe5%2F5c8383e74123966b326a5543470b%2Fphoto-apr-29-2026-8-47-01-am.jpg",
      "url": "https://www.npr.org/2026/12/16/nx-s1-6079958/bucket-viral-bluesky-multipail",
      "source": "NPR News",
      "published": "2026-12-16T18:37:36+00:00"
-    },
-    {
-     "title": "FCA chair backs chief executive after shock cancellation of £9.1bn compensation scheme",
-     "summary": "MPs question financial watchdog bosses after data error delays redress for drivers caught up in the car loan scandal The chair of Britain’s financial watchdog has given his backing to chief executive…",
-     "image": "https://i.guim.co.uk/img/media/111d219ae721e36861fc78c7a8697a0fd0c601c4/452_0_4540_3633/master/4540.jpg?width=140&quality=85&auto=format&fit=max&s=15b044142287ec2f7533978bb8157a9e",
-     "url": "https://www.theguardian.com/business/2026/dec/16/fca-chair-backs-chief-executive-data-error-leads-to-shock-cancellation-of-91bn-compensation-scheme",
-     "source": "Guardian Business",
-     "published": "2026-12-16T18:34:15+00:00"
-    },
-    {
-     "title": "As costs rise, Britons worry Burnham’s 10-year-plan to focus heavily on AI",
-     "summary": "The PM will reveal his ‘Plan for Britain’ on Thursday.",
-     "image": "",
-     "url": "https://www.aljazeera.com/news/2026/12/16/as-costs-rise-britons-worry-burnhams-10-year-plan-will-focus-on-ai?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-16T18:31:27+00:00"
-    },
-    {
-     "title": "Two Evri staff arrested as courier firm investigated for allegedly defrauding delivery drivers",
-     "summary": "Staff members are alleged to have categorised parcels incorrectly so drivers would be paid less for their delivery Senior staff at the courier firm Evri have been accused of ripping off hundreds of de…",
-     "image": "https://i.guim.co.uk/img/media/859857527ed9c8616215d314831c4d3ac9b7e1a4/401_0_4269_3415/master/4269.jpg?width=140&quality=85&auto=format&fit=max&s=a3b07b5e22b83c452de94870173695de",
-     "url": "https://www.theguardian.com/business/2026/dec/16/two-arrests-leeds-serious-fraud-office-investigates-courier-firm-evri",
-     "source": "Guardian Business",
-     "published": "2026-12-16T17:57:08+00:00"
-    },
-    {
-     "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-     "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg",
-     "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "published": "2026-12-16T16:54:50+00:00"
     }
    ]
   },
   "ai": {
    "label": "AI",
    "items": [
+    {
+     "title": "Own Your Phone Initiative",
+     "summary": "Article URL: https://www.ownyourphone.org/ Comments URL: https://news.ycombinator.com/item?id=50925154 Points: 267 # Comments: 63",
+     "image": "",
+     "url": "https://www.ownyourphone.org/",
+     "source": "Hacker News Front Page",
+     "published": "2026-12-16T19:58:25+00:00"
+    },
     {
      "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
      "summary": "LG explains why its TV firmware mentions reviews-site \"RTINGS.\"",
@@ -146,8 +154,16 @@
      "published": "2026-12-16T19:46:55+00:00"
     },
     {
-     "title": "The End of Anna's Archive",
-     "summary": "Article URL: https://annas-archive.gl/ Comments URL: https://news.ycombinator.com/item?id=50924202 Points: 293 # Comments: 58",
+     "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+     "summary": "Article URL: https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/ Comments URL: https://news.ycombinator.com/item?id=50924548 Points: 170 # Comments: 51",
+     "image": "",
+     "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+     "source": "Hacker News Front Page",
+     "published": "2026-12-16T19:19:40+00:00"
+    },
+    {
+     "title": "The end of Anna's Archive",
+     "summary": "Article URL: https://annas-archive.gl/ Comments URL: https://news.ycombinator.com/item?id=50924202 Points: 1377 # Comments: 309",
      "image": "",
      "url": "https://annas-archive.gl/",
      "source": "Hacker News Front Page",
@@ -171,27 +187,11 @@
     },
     {
      "title": "AI undermines decades of research on effective problem solving",
-     "summary": "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/ Comments URL: https://news.ycombinator.com/item?id=50921804 Points: 163 # Comments: 67",
+     "summary": "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/ Comments URL: https://news.ycombinator.com/item?id=50921804 Points: 259 # Comments: 112",
      "image": "",
      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
      "source": "Hacker News Front Page",
      "published": "2026-12-16T16:23:17+00:00"
-    },
-    {
-     "title": "Allstate has been attacked almost continuously by AI tools",
-     "summary": "Article URL: https://www.allstate.com/serviceupdate Comments URL: https://news.ycombinator.com/item?id=50921788 Points: 290 # Comments: 209",
-     "image": "",
-     "url": "https://www.allstate.com/serviceupdate",
-     "source": "Hacker News Front Page",
-     "published": "2026-12-16T16:22:03+00:00"
-    },
-    {
-     "title": "Gemini Titanium",
-     "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/ Comments URL: https://news.ycombinator.com/item?id=50921547 Points: 487 # C…",
-     "image": "",
-     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-     "source": "Hacker News Front Page",
-     "published": "2026-12-16T16:03:28+00:00"
     },
     {
      "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
@@ -271,12 +271,44 @@
    "label": "運動",
    "items": [
     {
+     "title": "NBA expected to approve Las Vegas expansion team for $10.5 billion; Seattle process will go into 2027",
+     "summary": "Walmart heiress Nancy Walton Laurie and her husband, Bill Laurie, are expected to be formally approved by the board of governors next week",
+     "image": "https://sportshub.cbsistatic.com/i/2026/12/16/2a6fa9f7-c3be-48d0-bf10-51cd0354ab86/sign-getty.png",
+     "url": "https://www.cbssports.com/nba/news/nba-expansion-las-vegas-walmart-nancy-walton-laurie-seattle/",
+     "source": "CBS Sports NBA",
+     "published": "2026-12-16T21:02:00+00:00"
+    },
+    {
+     "title": "NBA trade rumors 2026-27: Dallas not talking Kyrie Irving trade, Warriors eyeing Anthony Davis",
+     "summary": "For the Warriors to get Anthony Davis would mean sending Draymond Green out the door, which is a big step culturally.",
+     "image": "",
+     "url": "https://sports.yahoo.com/nba/articles/nba-trade-rumors-2026-27-203608778.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-16T20:36:08+00:00"
+    },
+    {
+     "title": "Today's top games to watch, best bets, odds: Mavericks vs. Nets, San Juan Bowl and more",
+     "summary": "Find best bets and props for the biggest games in sports on Wednesday from the SportsLine Projection Model and top CBS Sports experts",
+     "image": "https://sportshub.cbsistatic.com/i/2026/10/28/3380f23a-5bc5-4b08-8ecb-6d09d2d4231f/cooper-flagg-mavericks.jpg",
+     "url": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-mavericks-vs-nets-san-juan-bowl-and-more/",
+     "source": "CBS Sports NBA",
+     "published": "2026-12-16T20:30:20+00:00"
+    },
+    {
      "title": "NBA Week 9 Injury Report: Damian Lillard's status up in the air due to calf injury",
      "summary": "Damian Lillard has already missed eight games with a right calf injury.",
      "image": "https://media.zenfs.com/en/nbcsports.com/f1c6c2c52ab948d020775cc60892fd3a.jpg",
      "url": "https://sports.yahoo.com/nba/articles/nba-week-9-injury-report-192728837.html",
      "source": "Yahoo Sports NBA",
      "published": "2026-12-16T19:27:28+00:00"
+    },
+    {
+     "title": "The Nets’ ‘other’ Brown … Dion … playing well in Long Island",
+     "summary": "As part of an occasional series, our Scott Mitchell looks at the supporting players out on Long Island.",
+     "image": "https://media.zenfs.com/en/sb_nation_articles_115/98b2ecd6cee568b444cb490b3bda17d2.jpg",
+     "url": "https://sports.yahoo.com/wnba/articles/nets-other-brown-dion-playing-191230763.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-16T19:12:30+00:00"
     },
     {
      "title": "Best Clutch Players of the 2026-27 NBA Season: Austin Reaves, Jalen Brunson, and more",
@@ -287,28 +319,12 @@
      "published": "2026-12-16T18:52:48+00:00"
     },
     {
-     "title": "Ryan Rollins, P.J. Washington fined $25,000 by NBA after on-court altercation spilled into stands",
-     "summary": "Ryan Rollins and P.J. Washington got into it in the fourth quarter of Monday's game.",
-     "image": "",
-     "url": "https://sports.yahoo.com/nba/breaking-news/article/ryan-rollins-pj-washington-fined-25000-by-nba-after-on-court-altercation-spilled-into-stands-184501667.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-16T18:44:46+00:00"
-    },
-    {
      "title": "Welsh teams 'not a serious option' to join Prem",
      "summary": "Welsh teams joining the English Prem is \"not a serious option\", says the top flight's chief executive Simon Massie-Taylor.",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f1d/live/795e8210-f976-11f1-be5f-ddde268a644a.jpg",
      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c3zxvjvp80yxo?at_medium=RSS&at_campaign=rss",
      "source": "BBC Sport",
      "published": "2026-12-16T18:28:51+00:00"
-    },
-    {
-     "title": "Steph Curry suddenly lands on Warriors’ injury report with new issue",
-     "summary": "It was just last Monday that Steph Curry returned from almost a monthlong absence.",
-     "image": "https://media.zenfs.com/en/ny_post_sports_articles_389/7fd7726baade9e122087f79875e16d2a.jpg",
-     "url": "https://sports.yahoo.com/nba/articles/steph-curry-suddenly-lands-warriors-182128261.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-16T18:21:28+00:00"
     },
     {
      "title": "NBA blow-it-up rankings: How badly all 30 teams need to tear down their rosters and start over",
@@ -325,6 +341,14 @@
      "url": "https://www.bbc.co.uk/sport/cricket/articles/c9m2j6j0mnzgo?at_medium=RSS&at_campaign=rss",
      "source": "BBC Sport",
      "published": "2026-12-16T17:30:54+00:00"
+    },
+    {
+     "title": "Shock exit for Rock but Doets survives double trouble",
+     "summary": "Josh Rock suffers shock exit in the first round of the World Darts Championship as Kevin Doets survives some big trouble on his doubles to go through.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b3d2/live/893980a0-f96b-11f1-bfa6-13e94cc62d08.jpg",
+     "url": "https://www.bbc.co.uk/sport/darts/articles/cw23jdx5r7npo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Sport",
+     "published": "2026-12-16T17:06:55+00:00"
     },
     {
      "title": "Cavs in crisis: Cavaliers desperately need to shake it up, but there's no easy (or good) solution",
@@ -349,30 +373,6 @@
      "url": "https://www.bbc.co.uk/sport/football/articles/cm0ev00gwz47o?at_medium=RSS&at_campaign=rss",
      "source": "BBC Sport",
      "published": "2026-12-16T16:06:39+00:00"
-    },
-    {
-     "title": "NBA rumors: Warriors would trade Draymond Green before Jimmy Butler; Knicks 'aggressive' in big-man pursuit",
-     "summary": "Golden State is believed to have eyes on Anthony Davis, which would likely cost them Green",
-     "image": "https://sportshub.cbsistatic.com/i/2026/12/16/efd99bba-42d9-4d7d-91ea-2175ab50603e/draymond-getty.png",
-     "url": "https://www.cbssports.com/nba/news/nba-trade-rumors-warriors-draymond-green-jimmy-butler-knicks/",
-     "source": "CBS Sports NBA",
-     "published": "2026-12-16T14:40:39+00:00"
-    },
-    {
-     "title": "Texas Tech loses QB days before CFP kicks off; Buccaneers' Bucky Irving might be retiring",
-     "summary": "Plus the top 50 NBA trade candidates",
-     "image": "https://sportshub.cbsistatic.com/i/2026/12/16/12a786f7-5b00-4bb7-acc2-b53bd54f003d/gettyimages-2304658414-1.jpg",
-     "url": "https://www.cbssports.com/college-football/news/texas-tech-loses-qb-days-before-cfp-kicks-off-buccaneers-bucky-irving-might-be-retiring/",
-     "source": "CBS Sports NBA",
-     "published": "2026-12-16T14:04:17+00:00"
-    },
-    {
-     "title": "Newcastle United announce plan to build new stadium",
-     "summary": "Newcastle United announce that building a new stadium is the club's \"preferred direction\" for the future.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/49ac/live/975b3870-f94a-11f1-91f0-89536d3253f4.jpg",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cjqlqnxe06xlo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Sport",
-     "published": "2026-12-16T13:03:29+00:00"
     },
     {
      "title": "Demise of Oakland Roots speaks to US soccer’s lack of concern for community",
