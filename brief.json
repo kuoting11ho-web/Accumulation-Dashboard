@@ -1,136 +1,136 @@
 {
- "generated": "2026-12-16T07:43:24.758277+00:00",
+ "generated": "2026-12-16T19:57:13.470637+00:00",
  "streams": {
   "world": {
    "label": "世界",
    "items": [
     {
-     "title": "湧德明年營收挑戰增2成 光通訊業務拚成長8成以上",
-     "summary": "連接器廠湧德（3689）財務長李永德今天在線上法說會法人說明會表示，受惠人工智慧（AI）及伺服器帶動網通產品需求持續升溫，對於明年營運抱持正向看法，全年營收將挑戰年增15...…",
-     "image": "",
-     "url": "https://ec.ltn.com.tw/article/breakingnews/5674602",
-     "source": "自由時報",
-     "published": "2026-12-16T07:39:07+00:00"
-    },
-    {
-     "title": "Toyota 新一代 Hiace 將提供多種車身形式！新式樣外型搭配多元動力",
-     "summary": "兼顧家用、商務客群的 Toyota 熱銷 MPV 車款 Hiace，將時隔 23 年迎來大改款，預計明年全球首發，除了標準版車型，還會有寬體、加長與挑高版本，滿足不同使用需求，動力推測有多元化選擇，包括 2.0 升汽油、2.8 升柴油渦輪、2.0 升 Hybrid 與 PHEV 配置。…",
-     "image": "",
-     "url": "https://auto.ltn.com.tw/news/33732",
-     "source": "自由時報",
-     "published": "2026-12-16T07:39:00+00:00"
-    },
-    {
-     "title": "廢土處理費年漲71%！業者喊價破3千、國土署稱均價1019元 價差原因曝光",
-     "summary": "根據主計總處公布的營造工程物價指數，漲幅最多的項目是廢土處理，1年上漲71.1%。對此內政部國土署表示，營建土石方僅限未夾雜廢棄物及受污染物質的原土及粒料，可直接送往合法場所進行再利用，營建工程所指的廢土處理涵蓋營建廢棄物與土石方，兩者處理機制不同，處理費用…",
-     "image": "",
-     "url": "https://estate.ltn.com.tw/article/29679",
-     "source": "自由時報",
-     "published": "2026-12-16T07:39:00+00:00"
-    },
-    {
-     "title": "菲律賓副總統彈劾案明表決  牽動菲2028大選與地緣政治",
-     "summary": "菲律賓參議院預定17日對副總統薩拉．杜特蒂彈劾案進行表決，結果不僅攸關杜特蒂家族的政治前途，也可能牽動菲律賓2028年總統大選局勢，以及未來地緣政治走向。 薩拉．杜特蒂（Sara Du...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/world/breakingnews/5674593",
-     "source": "自由時報",
-     "published": "2026-12-16T07:36:15+00:00"
-    },
-    {
-     "title": "AI is opening a new frontier of exploitation in the Global South",
-     "summary": "Tech companies are extracting not just cheap labour but also skills and knowledge accumulated over generations.",
-     "image": "",
-     "url": "https://www.aljazeera.com/opinions/2026/12/16/ai-is-opening-a-new-frontier-of-exploitation-in-the-global-south?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-16T07:32:30+00:00"
-    },
-    {
-     "title": "UK inflation holds at 3.6% as interest rate decision looms – business live",
-     "summary": "Rolling coverage of the latest economic and financial news Emma Reynolds , chief secretary to the Treasury , says: We know families are feeling the pressure in their bills and weekly shop as conflict…",
-     "image": "https://i.guim.co.uk/img/media/1e3f4233aa64a45df9bbdb890680ca0eb41a2d5b/746_0_6569_5258/master/6569.jpg?width=140&quality=85&auto=format&fit=max&s=32836406671cc1891d5fced3cf546123",
-     "url": "https://www.theguardian.com/business/live/2026/dec/16/uk-inflation-interest-rate-economy-energy-prices-business-live-news-latest-updates",
-     "source": "Guardian Business",
-     "published": "2026-12-16T07:30:25+00:00"
-    },
-    {
-     "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
-     "summary": "Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said.",
-     "image": "",
-     "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
-     "source": "CNBC Top News",
-     "published": "2026-12-16T07:25:17+00:00"
-    },
-    {
-     "title": "Trump’s G20 photo lineup sparks debate as UK’s Burnham put at the back",
-     "summary": "US president takes centre stage in G20 photo, flanked by China's Xi and Turkiye's Erdogan.",
-     "image": "",
-     "url": "https://www.aljazeera.com/news-analysis/2026/12/16/trumps-g20-photo-lineup-sparks-debate-as-uks-burnham-put-at-the-back?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-16T07:24:57+00:00"
-    },
-    {
-     "title": "巴西拒簽G20《多羅宣言》 反對理由與宣言內容一次看",
-     "summary": "全球高峰會G20今（16）日於美國邁阿密落幕，本次峰會主要聚焦經濟成長、能源安全和貿易等議題，並通過《多羅宣言》，與會各國中僅有巴西表態拒絕簽署。《多羅宣言》內容是什麼？巴西為什麼拒絕簽署？",
-     "image": "",
-     "url": "https://news.pts.org.tw/article/840263",
-     "source": "公視新聞",
-     "published": "2026-12-16T07:20:12+00:00"
-    },
-    {
-     "title": "Stock futures climb as S&P 500 teeters on brink of losing gains for 2026: Live updates",
+     "title": "S&P 500 bounces with the help of tech stocks as benchmark tries to avoid going negative for 2026: Live updates",
      "summary": "The Dow Jones Industrial Average and Nasdaq Composite lost their 2026 gains in Tuesday's trading session.",
      "image": "",
      "url": "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html",
      "source": "CNBC Top News",
-     "published": "2026-12-16T07:17:11+00:00"
+     "published": "2026-12-16T19:57:02+00:00"
     },
     {
-     "title": "Should AI be shaped by faith?",
-     "summary": "",
+     "title": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
+     "summary": "Principal Financial Group CEO Deanna Strable, in an exclusive interview with CNBC, said an AI cyberattack led to 401(k) provider's roughly 12-day outage.",
      "image": "",
-     "url": "https://www.aljazeera.com/video/doha-debates/2026/12/16/should-ai-be-shaped-by-faith?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-16T07:12:22+00:00"
-    },
-    {
-     "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
-     "summary": "Trump and Xi agreed to cooperate on chips, without specifying which products or whether U.S. export rules would change, according to Xinhua.",
-     "image": "",
-     "url": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
+     "url": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
      "source": "CNBC Top News",
-     "published": "2026-12-16T07:10:07+00:00"
+     "published": "2026-12-16T19:55:39+00:00"
     },
     {
-     "title": "India coal mine blast death toll rises to 18",
-     "summary": "Rescue efforts have been slowed by toxic gases, heat and debris, as hope fades for survivors.",
+     "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
+     "summary": "Two bank ETFs fell for 12 straight sessions through Tuesday’s close as investors weighed a flattening Treasury yield curve and cybersecurity risks.",
      "image": "",
-     "url": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18?traffic_source=rss",
+     "url": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
+     "source": "CNBC Top News",
+     "published": "2026-12-16T19:37:50+00:00"
+    },
+    {
+     "title": "川普批「受政治控制」後 挪威國會無異議拔除諾貝爾和平獎委員會主席",
+     "summary": "在備受美國總統川普覬覦的諾貝爾和平獎經歷數週風波後，挪威國會16日正式表決撤換諾貝爾和平獎委員會主席弗里德內斯（Joergen Watne Frydnes），並投票選出2名新...…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/world/breakingnews/5675138",
+     "source": "自由時報",
+     "published": "2026-12-16T19:33:54+00:00"
+    },
+    {
+     "title": "AI自主駭客入侵引爆隱憂！美4州控告美中AI巨頭強化高風險模型安全",
+     "summary": "美國羅德島州、肯塔基州、新罕布夏州與新墨西哥州16日聯手提起訴訟，指控美國和中國等多個人工智慧（AI）業者明知故犯地研發危險AI系統，並請求法院下令，要求業者在發布各州認定的...…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/world/breakingnews/5675144",
+     "source": "自由時報",
+     "published": "2026-12-16T19:27:08+00:00"
+    },
+    {
+     "title": "New York AG probes Nvidia board on CEO’s affair",
+     "summary": "AG Letitia James is investigating what Nvidia's board and leaders knew about Jensen Huang's extramarital affairs.",
+     "image": "",
+     "url": "https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair?traffic_source=rss",
      "source": "Al Jazeera",
-     "published": "2026-12-16T06:55:11+00:00"
+     "published": "2026-12-16T19:24:52+00:00"
     },
     {
-     "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
-     "summary": "Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday, in the first stage of what is expected to be the largest such swap of captives in the nearly 5-year-old war.",
-     "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2000x1333+0+0/resize/2000x1333!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F1c%2F4b%2F750927b5432a8b1f5ed6e55c0f35%2Fap26349578843642.jpg",
-     "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
+     "title": "Three UN peacekeepers killed by Israeli artillery in southern Syria, Nepal says",
+     "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d609/live/c5bcdb40-f97e-11f1-857b-116d6e26972c.jpg",
+     "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": "2026-12-16T19:24:43+00:00"
+    },
+    {
+     "title": "川普將G20辦成個人排場秀 盟友另覓出路 英法領袖晚宴早退",
+     "summary": "20國集團（G20）峰會15日的議程原定開場近1小時後，美國總統川普仍在佛州多羅（Doral）高爾夫度假村，展示複刻版白宮橢圓形辦公室與外國勳章，現身後還嫌前一天的演說過長、...…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/world/breakingnews/5675133",
+     "source": "自由時報",
+     "published": "2026-12-16T19:24:41+00:00"
+    },
+    {
+     "title": "美警方追捕遭竊曳引車　尋獲價值66億輝達晶片",
+     "summary": "美國調查人員昨天表示，加州洛杉磯附近警方追捕一輛遭竊曳引車，尋獲估計價值2億美元（新台幣約66億元）的遭竊輝達（Nvidia）運算晶片。 美聯社報導，根據加州豐塔納（Fontana）警方，...…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/world/breakingnews/5675153",
+     "source": "自由時報",
+     "published": "2026-12-16T19:00:08+00:00"
+    },
+    {
+     "title": "Conjoined babies die as Israeli restrictions delay Gaza evacuation",
+     "summary": "Palestinian conjoined twins died in Gaza after Israeli restrictions delayed their transfer abroad for separation surgery",
+     "image": "",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/aje-onl-nf_conjoined-twins-die-israel-blocks-gaza-evacuation-161226?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-16T18:53:17+00:00"
+    },
+    {
+     "title": "Veto, sign or stay silent? Trump faces deadline on new Epstein legislation",
+     "summary": "A bill that could compel the release of more Epstein documents will automatically become law if Trump does not act.",
+     "image": "",
+     "url": "https://www.aljazeera.com/news/2026/12/16/veto-sign-or-stay-silent-trump-faces-deadline-on-new-epstein-legislation?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-16T18:46:44+00:00"
+    },
+    {
+     "title": "A blue 5-gallon bucket went viral over the weekend. Yep, a bucket",
+     "summary": "When 26-year-old Carter Nelson's dad saw a problem with the classic 5-gallon bucket, Nelson, an entrepreneur in Minneapolis, got to work. He designed a new one — and now, social media can't get enough…",
+     "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5101x6608+0+0/resize/5101x6608!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F5b%2Fe5%2F5c8383e74123966b326a5543470b%2Fphoto-apr-29-2026-8-47-01-am.jpg",
+     "url": "https://www.npr.org/2026/12/16/nx-s1-6079958/bucket-viral-bluesky-multipail",
      "source": "NPR News",
-     "published": "2026-12-16T06:48:18+00:00"
+     "published": "2026-12-16T18:37:36+00:00"
     },
     {
-     "title": "蔣萬安：兩岸軍機艦對峙減少 雙城和平對話共好會越多",
-     "summary": "台北上海雙城論壇今（16）日登場，主論壇由藝人陶晶瑩主持。而在兩岸城市交流的同時，共機艦擾台也不間斷，台北市長蔣萬安喊話，兩岸飛機船艦的呼嘯與對峙越少，雙城和平對話的共好就會越多。",
-     "image": "",
-     "url": "https://news.pts.org.tw/article/840262",
-     "source": "公視新聞",
-     "published": "2026-12-16T06:24:48+00:00"
+     "title": "FCA chair backs chief executive after shock cancellation of £9.1bn compensation scheme",
+     "summary": "MPs question financial watchdog bosses after data error delays redress for drivers caught up in the car loan scandal The chair of Britain’s financial watchdog has given his backing to chief executive…",
+     "image": "https://i.guim.co.uk/img/media/111d219ae721e36861fc78c7a8697a0fd0c601c4/452_0_4540_3633/master/4540.jpg?width=140&quality=85&auto=format&fit=max&s=15b044142287ec2f7533978bb8157a9e",
+     "url": "https://www.theguardian.com/business/2026/dec/16/fca-chair-backs-chief-executive-data-error-leads-to-shock-cancellation-of-91bn-compensation-scheme",
+     "source": "Guardian Business",
+     "published": "2026-12-16T18:34:15+00:00"
     },
     {
-     "title": "G20峰會落幕發布「多羅宣言」 聚焦能源發展、AI及監管鬆綁",
-     "summary": "美國佛羅里達州G20峰會15日落幕，峰會發布《多羅宣言》，聚焦能源發展、人工智慧及反對過度監管。美國總統川普隨後與中國國家主席習近平共進晚餐，舉行今（2026）年第4度川習會。至於總額140億美元的美國對台軍售案，是否成為美中談判籌碼，更是台灣關注的焦點。",
+     "title": "As costs rise, Britons worry Burnham’s 10-year-plan to focus heavily on AI",
+     "summary": "The PM will reveal his ‘Plan for Britain’ on Thursday.",
      "image": "",
-     "url": "https://news.pts.org.tw/article/840261",
-     "source": "公視新聞",
-     "published": "2026-12-16T06:24:18+00:00"
+     "url": "https://www.aljazeera.com/news/2026/12/16/as-costs-rise-britons-worry-burnhams-10-year-plan-will-focus-on-ai?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-16T18:31:27+00:00"
+    },
+    {
+     "title": "Two Evri staff arrested as courier firm investigated for allegedly defrauding delivery drivers",
+     "summary": "Staff members are alleged to have categorised parcels incorrectly so drivers would be paid less for their delivery Senior staff at the courier firm Evri have been accused of ripping off hundreds of de…",
+     "image": "https://i.guim.co.uk/img/media/859857527ed9c8616215d314831c4d3ac9b7e1a4/401_0_4269_3415/master/4269.jpg?width=140&quality=85&auto=format&fit=max&s=a3b07b5e22b83c452de94870173695de",
+     "url": "https://www.theguardian.com/business/2026/dec/16/two-arrests-leeds-serious-fraud-office-investigates-courier-firm-evri",
+     "source": "Guardian Business",
+     "published": "2026-12-16T17:57:08+00:00"
+    },
+    {
+     "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+     "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg",
+     "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": "2026-12-16T16:54:50+00:00"
     }
    ]
   },
@@ -138,36 +138,124 @@
    "label": "AI",
    "items": [
     {
-     "title": "台灣地熱如何走向規模化？業者點出四大瓶頸",
-     "summary": "地熱發電具備全天候穩定供電的優勢，近年受到國內外科技大廠關注。不過，業者指出，台灣地熱開發除了面臨前期探勘風險 […]",
-     "image": "",
-     "url": "https://technews.tw/2026/12/16/taiwan-geothermal-development-bottlenecks-regulations/",
-     "source": "科技新報 TechNews",
-     "published": "2026-12-16T07:42:47+00:00"
+     "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
+     "summary": "LG explains why its TV firmware mentions reviews-site \"RTINGS.\"",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/01/OLED-EVO_01-500x500.jpg",
+     "url": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
+     "source": "Ars Technica",
+     "published": "2026-12-16T19:46:55+00:00"
     },
     {
-     "title": "香港推動發展黃金市場，擬建 500 噸黃金倉庫",
-     "summary": "香港正逐步推進發展黃金市場，最新行動是黃金交易所計畫設立容量達 500 噸的黃金倉庫。 主席張德熙15日向香港 […]",
+     "title": "The End of Anna's Archive",
+     "summary": "Article URL: https://annas-archive.gl/ Comments URL: https://news.ycombinator.com/item?id=50924202 Points: 293 # Comments: 58",
      "image": "",
-     "url": "https://finance.technews.tw/2026/12/16/hong-kong-gold-market-500-ton-vault/",
-     "source": "科技新報 TechNews",
-     "published": "2026-12-16T07:40:13+00:00"
+     "url": "https://annas-archive.gl/",
+     "source": "Hacker News Front Page",
+     "published": "2026-12-16T18:58:40+00:00"
     },
     {
-     "title": "境外業者導航基準站可涵蓋 70 座軍營，國安局掌握位置全面查緝",
-     "summary": "境外業者引誘民眾架設導航基準站，恐助中共精準打擊，引起朝野立委關注。國安局長蔡明彥今天表示，全台 47 個 R […]",
-     "image": "",
-     "url": "https://technews.tw/2026/12/16/foreign-navigation-stations-cover-military-camps-nsb-crackdown/",
-     "source": "科技新報 TechNews",
-     "published": "2026-12-16T07:30:55+00:00"
+     "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+     "summary": "US tech firms found Russian recruiters using their AI and social media tools.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Russian-military-recruitment-ad-500x500.jpg",
+     "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+     "source": "Ars Technica",
+     "published": "2026-12-16T18:47:34+00:00"
     },
     {
-     "title": "Rapidus 靠輝達加速 2 奈米開發，外媒看 SRAM、製程穩定性挑戰未解",
-     "summary": "日本晶圓代工新創 Rapidus 持續推進 2 奈米製程布局，面對先進製程開發進度及量產時程挑戰，決定進一步導 […]",
+     "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+     "summary": "FTC gets Google to cave to parents’ demands on AI search in schools.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win-500x500-1794505063.jpeg",
+     "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+     "source": "Ars Technica",
+     "published": "2026-12-16T17:49:10+00:00"
+    },
+    {
+     "title": "AI undermines decades of research on effective problem solving",
+     "summary": "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/ Comments URL: https://news.ycombinator.com/item?id=50921804 Points: 163 # Comments: 67",
      "image": "",
-     "url": "https://technews.tw/2026/12/16/rapidus-nvidia-digital-twins/",
+     "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+     "source": "Hacker News Front Page",
+     "published": "2026-12-16T16:23:17+00:00"
+    },
+    {
+     "title": "Allstate has been attacked almost continuously by AI tools",
+     "summary": "Article URL: https://www.allstate.com/serviceupdate Comments URL: https://news.ycombinator.com/item?id=50921788 Points: 290 # Comments: 209",
+     "image": "",
+     "url": "https://www.allstate.com/serviceupdate",
+     "source": "Hacker News Front Page",
+     "published": "2026-12-16T16:22:03+00:00"
+    },
+    {
+     "title": "Gemini Titanium",
+     "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/ Comments URL: https://news.ycombinator.com/item?id=50921547 Points: 487 # C…",
+     "image": "",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+     "source": "Hacker News Front Page",
+     "published": "2026-12-16T16:03:28+00:00"
+    },
+    {
+     "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+     "summary": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309936432-500x500.jpg",
+     "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
+     "source": "Ars Technica",
+     "published": "2026-12-16T15:14:56+00:00"
+    },
+    {
+     "title": "Bots have taken over the internet. The data confirms it",
+     "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the lat…",
+     "image": "",
+     "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+     "source": "MIT Tech Review AI",
+     "published": "2026-12-16T14:00:00+00:00"
+    },
+    {
+     "title": "Modernizing enterprise infrastructure for AI",
+     "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders ar…",
+     "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTR_Hitachi-_coverv3-1.jpg?w=840",
+     "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+     "source": "MIT Tech Review AI",
+     "published": "2026-12-16T13:30:00+00:00"
+    },
+    {
+     "title": "Making data security an advantage in the AI era",
+     "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI…",
+     "image": "",
+     "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+     "source": "MIT Tech Review AI",
+     "published": "2026-12-16T13:00:00+00:00"
+    },
+    {
+     "title": "十家企業合資成立控股公司，台灣數位產業瞄準日本、東南亞市場",
+     "summary": "台灣中小企業加速拓展海外市場，經濟部中小及新創企業署推動的數位產業聯盟，目前已促成 10 家聯盟企業共同出資新 […]",
+     "image": "",
+     "url": "https://finance.technews.tw/2026/12/16/moea-smes/",
      "source": "科技新報 TechNews",
-     "published": "2026-12-16T07:28:43+00:00"
+     "published": "2026-12-16T11:34:38+00:00"
+    },
+    {
+     "title": "美南加州警破獲重大貨運竊案，追回逾 2 億美元輝達晶片並逮兩嫌",
+     "summary": "美國南加州警方於台灣時間 16 日（當地時間 15 日）宣布，已在加州尋回一批遭竊的輝達（Nvidia）晶片， […]",
+     "image": "",
+     "url": "https://technews.tw/2026/12/16/nvidia-chips-stolen-recovered-southern-california/",
+     "source": "科技新報 TechNews",
+     "published": "2026-12-16T10:00:12+00:00"
+    },
+    {
+     "title": "美軍對伊朗作戰折損過多，通用原子重啟 MQ-9A「死神」產線",
+     "summary": "美國空軍才在 12 月 5 日選出 7 家廠商，為 MQ-9A「死神」（Reaper）無人機設計接替機型，10 […]",
+     "image": "",
+     "url": "https://technews.tw/2026/12/16/ga-asi-announced-the-mq-9a-production-has-restarted/",
+     "source": "科技新報 TechNews",
+     "published": "2026-12-16T09:57:45+00:00"
+    },
+    {
+     "title": "白宮盤點 G20 成果，川普締印越貿易協議、促俄烏停火",
+     "summary": "白宮今天發布新聞稿，盛讚美國總統川普主辦的 20 國集團（G20）峰會，不僅為美國帶來歷史性的貿易與安全勝利， […]",
+     "image": "",
+     "url": "https://technews.tw/2026/12/16/white-house-g20-trump-vietnam-trade-deal-russia-ukraine-ceasefire/",
+     "source": "科技新報 TechNews",
+     "published": "2026-12-16T09:50:25+00:00"
     },
     {
      "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
@@ -176,94 +264,6 @@
      "url": "https://arxiv.org/abs/2612.22966",
      "source": "arXiv cs.AI",
      "published": "2026-12-16T05:00:00+00:00"
-    },
-    {
-     "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
-     "summary": "arXiv:2612.22969v1 Announce Type: new Abstract: Skills capture procedural knowledge that helps agents solve complex tasks. Existing skill-refinement methods improve these instructions by generating ne…",
-     "image": "",
-     "url": "https://arxiv.org/abs/2612.22969",
-     "source": "arXiv cs.AI",
-     "published": "2026-12-16T05:00:00+00:00"
-    },
-    {
-     "title": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
-     "summary": "arXiv:2612.22981v1 Announce Type: new Abstract: Task completion and visually grounded interface control are related but distinct objectives for computer-use agents. When an agent fails a computer task…",
-     "image": "",
-     "url": "https://arxiv.org/abs/2612.22981",
-     "source": "arXiv cs.AI",
-     "published": "2026-12-16T05:00:00+00:00"
-    },
-    {
-     "title": "Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging",
-     "summary": "arXiv:2612.22994v1 Announce Type: new Abstract: Neuro-symbolic approaches aim to combine the flexible language understanding of neural models with the rigorous reasoning of symbolic solvers. These app…",
-     "image": "",
-     "url": "https://arxiv.org/abs/2612.22994",
-     "source": "arXiv cs.AI",
-     "published": "2026-12-16T05:00:00+00:00"
-    },
-    {
-     "title": "We call upon Congress to protect open source and open-weight A.I.",
-     "summary": "https://web.archive.org/web/20261216004833/https://openintel... Comments URL: https://news.ycombinator.com/item?id=50913048 Points: 683 # Comments: 246",
-     "image": "",
-     "url": "https://openintelligence.foundation/protect-open-models/",
-     "source": "Hacker News Front Page",
-     "published": "2026-12-16T00:36:57+00:00"
-    },
-    {
-     "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-     "summary": "Article URL: https://www.youtube.com/watch?v=1Lka-hNXP74 Comments URL: https://news.ycombinator.com/item?id=50912948 Points: 540 # Comments: 110",
-     "image": "",
-     "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
-     "source": "Hacker News Front Page",
-     "published": "2026-12-16T00:26:59+00:00"
-    },
-    {
-     "title": "FDA approves unproven blood test for multiple cancers; experts wary",
-     "summary": "The $800 test raises concerns about scary false positives and dangerous false negatives.",
-     "image": "https://cdn.arstechnica.net/wp-content/uploads/2019/08/GettyImages-129376388-500x500.jpg",
-     "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
-     "source": "Ars Technica",
-     "published": "2026-12-15T23:33:33+00:00"
-    },
-    {
-     "title": "Gemini Decision 2",
-     "summary": "https://artificialanalysis.ai/evaluations/artificial-analysi... Comments URL: https://news.ycombinator.com/item?id=50911482 Points: 368 # Comments: 105",
-     "image": "",
-     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-     "source": "Hacker News Front Page",
-     "published": "2026-12-15T22:07:20+00:00"
-    },
-    {
-     "title": "AI was cheap until we couldn't work without it",
-     "summary": "Article URL: https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/ Comments URL: https://news.ycombinator.com/item?id=50911359 Points: 193 # Comments: 238",
-     "image": "",
-     "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-     "source": "Hacker News Front Page",
-     "published": "2026-12-15T21:57:34+00:00"
-    },
-    {
-     "title": "Texas lawmakers beg Trump for \"Operation Warp Speed approach\" to screwworm surge",
-     "summary": "Cases of the parasitic flies have tripled since the start of November.",
-     "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/05/NWS-two-whole-larvae-500x372.png",
-     "url": "https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/",
-     "source": "Ars Technica",
-     "published": "2026-12-15T19:44:38+00:00"
-    },
-    {
-     "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
-     "summary": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
-     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Wikimedia-Foundation-server-500x500.jpeg",
-     "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
-     "source": "Ars Technica",
-     "published": "2026-12-15T18:49:20+00:00"
-    },
-    {
-     "title": "Google announces Lyria 4 music AI with more \"creative control\"",
-     "summary": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
-     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lyria-4-Flow-Music-copy-500x500.jpg",
-     "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
-     "source": "Ars Technica",
-     "published": "2026-12-15T18:00:31+00:00"
     }
    ]
   },
@@ -271,132 +271,132 @@
    "label": "運動",
    "items": [
     {
-     "title": "'I suffered a lot' - Khelif wins on boxing return",
-     "summary": "Imane Khelif says she is \"only looking at the positive\" after winning her first professional bout since claiming Olympic gold in 2024.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bea7/live/bb10b1b0-f91c-11f1-82c0-4df17a7fd7e0.jpg",
-     "url": "https://www.bbc.co.uk/sport/boxing/articles/ck1l039m2l3ro?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Sport",
-     "published": "2026-12-16T07:29:09+00:00"
-    },
-    {
-     "title": "From Man Utd exit to a 'good moment' - what Amorim did next",
-     "summary": "Almost a year after being sacked by Manchester United, BBC Sport looks at the challenge Ruben Amorim faces reviving the fortunes of AC Milan.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4cba/live/3c0303c0-f79e-11f1-b770-bfef53247cca.png",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cqkg7v19w9jeo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Sport",
-     "published": "2026-12-16T07:28:27+00:00"
-    },
-    {
-     "title": "Nikola Jokić, Ja Morant ejected for fighting late after errant groin kick in Nuggets' win over Trail Blazers",
-     "summary": "Nikola Jokić kicked Ja Morant in the groin after being shoved to the ground earlier in the fourth quarter, which sparked their altercation down the stretch.",
-     "image": "https://d29szjachogqwa.cloudfront.net/images/2026-12/e7a414e6-6cc6-4cc7-9551-752473cf9c8b",
-     "url": "https://sports.yahoo.com/nba/breaking-news/article/nikola-jokic-ja-morant-ejected-for-fighting-late-after-errant-groin-kick-in-nuggets-win-over-trail-blazers-065607017.html",
+     "title": "NBA Week 9 Injury Report: Damian Lillard's status up in the air due to calf injury",
+     "summary": "Damian Lillard has already missed eight games with a right calf injury.",
+     "image": "https://media.zenfs.com/en/nbcsports.com/f1c6c2c52ab948d020775cc60892fd3a.jpg",
+     "url": "https://sports.yahoo.com/nba/articles/nba-week-9-injury-report-192728837.html",
      "source": "Yahoo Sports NBA",
-     "published": "2026-12-16T06:55:57+00:00"
+     "published": "2026-12-16T19:27:28+00:00"
     },
     {
-     "title": "Player Grades: Cavs vs Spurs – Supporting cast is struggling",
-     "summary": "The Cavs aren’t getting enough production from their bench.",
-     "image": "https://media.zenfs.com/en/sb_nation_articles_115/7a0e9bbc2d463647a390731695c38508.jpg",
-     "url": "https://sports.yahoo.com/nba/articles/player-grades-cavs-vs-spurs-065145277.html",
+     "title": "Best Clutch Players of the 2026-27 NBA Season: Austin Reaves, Jalen Brunson, and more",
+     "summary": "Eric Samulski breaks down a litany of NBA stats to see who is the best clutch player and clutch team in the NBA",
+     "image": "https://media.zenfs.com/en/nbcsports.com/1a7049cde8723d8e70917e0913f8ab92.jpg",
+     "url": "https://sports.yahoo.com/nba/articles/best-clutch-players-2026-27-185248758.html",
      "source": "Yahoo Sports NBA",
-     "published": "2026-12-16T06:51:45+00:00"
+     "published": "2026-12-16T18:52:48+00:00"
     },
     {
-     "title": "The visually impaired 'climbing nerd' whose summit keeps getting higher",
-     "summary": "Abbie Robinson thought she had reached the summit of her sport, so quit. Then climbing was added to the Paralympics.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ab6e/live/fa6a8b50-f873-11f1-a11e-7d1d67700488.jpg",
-     "url": "https://www.bbc.co.uk/sport/sport-climbing/articles/cm1ewy04gw17o?at_medium=RSS&at_campaign=rss",
+     "title": "Ryan Rollins, P.J. Washington fined $25,000 by NBA after on-court altercation spilled into stands",
+     "summary": "Ryan Rollins and P.J. Washington got into it in the fourth quarter of Monday's game.",
+     "image": "",
+     "url": "https://sports.yahoo.com/nba/breaking-news/article/ryan-rollins-pj-washington-fined-25000-by-nba-after-on-court-altercation-spilled-into-stands-184501667.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-16T18:44:46+00:00"
+    },
+    {
+     "title": "Welsh teams 'not a serious option' to join Prem",
+     "summary": "Welsh teams joining the English Prem is \"not a serious option\", says the top flight's chief executive Simon Massie-Taylor.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f1d/live/795e8210-f976-11f1-be5f-ddde268a644a.jpg",
+     "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c3zxvjvp80yxo?at_medium=RSS&at_campaign=rss",
      "source": "BBC Sport",
-     "published": "2026-12-16T06:44:15+00:00"
+     "published": "2026-12-16T18:28:51+00:00"
     },
     {
-     "title": "Diving deeper into Cavs 117-113 loss to Spurs: We’ve never seen a player like Victor Wembanyama",
-     "summary": "“The evolution of the game is a beautiful thing.”",
-     "image": "https://media.zenfs.com/en/sb_nation_articles_115/9dfd2b236756f552a61d26a11a3d4bfa.jpg",
-     "url": "https://sports.yahoo.com/nba/articles/diving-deeper-cavs-117-113-062535241.html",
+     "title": "Steph Curry suddenly lands on Warriors’ injury report with new issue",
+     "summary": "It was just last Monday that Steph Curry returned from almost a monthlong absence.",
+     "image": "https://media.zenfs.com/en/ny_post_sports_articles_389/7fd7726baade9e122087f79875e16d2a.jpg",
+     "url": "https://sports.yahoo.com/nba/articles/steph-curry-suddenly-lands-warriors-182128261.html",
      "source": "Yahoo Sports NBA",
-     "published": "2026-12-16T06:25:35+00:00"
+     "published": "2026-12-16T18:21:28+00:00"
     },
     {
-     "title": "Victor Wembanyama gets his first win over Cavs with huge second half",
-     "summary": "The role players held down the fort for 2 1/2 quarters, then it was Wemby time once again.",
-     "image": "https://media.zenfs.com/en/sb_nation_articles_115/42eaed7d2bcd3fc521dc05a42f7933dd.jpg",
-     "url": "https://sports.yahoo.com/nba/articles/victor-wembanyama-gets-first-win-051128311.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-16T05:11:28+00:00"
-    },
-    {
-     "title": "Nuggets vs. Trail Blazers picks, odds, prediction: Use the Polymarket promo code CBSSPORTS and get a $25 bonus",
-     "summary": "The Portland Trail Blazers host the Denver Nuggets on Tuesday, and we look at the top prices on the prediction markets at Kalshi",
-     "image": "https://sportshub.cbsistatic.com/i/2026/11/11/f8948333-b37a-429d-8f5f-2c96701d8432/nikola-jokic.jpg",
-     "url": "https://www.cbssports.com/prediction/news/nuggets-vs-trail-blazers-picks-odds-prediction-use-the-polymarket-promo-code-cbssports-and-get-a-25-bonus-dec-15/",
+     "title": "NBA blow-it-up rankings: How badly all 30 teams need to tear down their rosters and start over",
+     "summary": "We're ranking from the Spurs, who shouldn't touch a thing, to a handful of teams that need completely fresh starts",
+     "image": "https://sportshub.cbsistatic.com/i/2026/12/15/ea4410b3-e33d-4fe5-aac7-5355c5c33e0b/jokic-getty.png",
+     "url": "https://www.cbssports.com/nba/news/nba-blow-it-up-rankings-2026-27/",
      "source": "CBS Sports NBA",
-     "published": "2026-12-16T02:40:18+00:00"
+     "published": "2026-12-16T18:07:19+00:00"
     },
     {
-     "title": "US House passes college sports bill capping international athletes at 20%",
-     "summary": "Revised bill clears House by 218-205 vote on Tuesday Roster limits could have major impact on college hockey Senate faces tight deadline to approve amended bill The US House ⁠of Representatives passed…",
-     "image": "https://i.guim.co.uk/img/media/bb975e98c4e8b422e550ffa564be9d6d4156fd89/2_0_4583_3667/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=baa72794979521f44be8e622f96452b4",
-     "url": "https://www.theguardian.com/sport/2026/dec/15/us-house-passes-sweeping-overhaul-college-sports",
-     "source": "Guardian Sport",
-     "published": "2026-12-16T02:16:08+00:00"
-    },
-    {
-     "title": "Spurs vs. Cavaliers odds, NBA picks, prediction, start time: Use Polymarket promo code CBSSPORTS for $25 bonus",
-     "summary": "San Antonio and Cleveland face off in the NBA on Tuesday, and you can make picks for the game at Polymarket",
-     "image": "https://sportshub.cbsistatic.com/i/2026/10/20/1f13ad45-5a08-4f07-8b81-ad11cd3af7b1/victor-wembanyama-spurs.jpg",
-     "url": "https://www.cbssports.com/prediction/news/spurs-vs-cavaliers-odds-nba-picks-prediction-start-time-use-polymarket-promo-code-cbssports-for-25-bonus/",
-     "source": "CBS Sports NBA",
-     "published": "2026-12-16T00:00:19+00:00"
-    },
-    {
-     "title": "Cherki's perfect response serves as reminder of magical talent",
-     "summary": "After a spell on the sidelines, Rayan Cherki showcased his talent as holders Manchester City swept Bradford City aside to reach the Carabao Cup semi-finals.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3add/live/243f5cc0-f8d9-11f1-8709-8773894d26e4.jpg",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cqdj1vzym0rpo?at_medium=RSS&at_campaign=rss",
+     "title": "After slow revolution, England run the Bullring",
+     "summary": "A year in the making, England's new era could not face a tougher start than reigning world champions South Africa at the intimidating Wanderers, writes Stephan Shemilt.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c104/live/38b25cf0-f971-11f1-bfa6-13e94cc62d08.jpg",
+     "url": "https://www.bbc.co.uk/sport/cricket/articles/c9m2j6j0mnzgo?at_medium=RSS&at_campaign=rss",
      "source": "BBC Sport",
-     "published": "2026-12-15T23:20:06+00:00"
+     "published": "2026-12-16T17:30:54+00:00"
     },
     {
-     "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Cavaliers-Spurs, North Carolina-NC State on Tuesday",
-     "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Tuesday's top games",
-     "image": "https://sportshub.cbsistatic.com/i/2026/09/29/a90f0e22-5b54-4b88-8257-901a4e7cd93f/kalshi-promo-code-cbssports55.jpg",
-     "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-cavaliers-spurs-north-carolina-nc-state-tuesday/",
+     "title": "Cavs in crisis: Cavaliers desperately need to shake it up, but there's no easy (or good) solution",
+     "summary": "Amid a wildly disappointing season, Cleveland seems desperate for answers where there are none",
+     "image": "https://sportshub.cbsistatic.com/i/2026/12/16/1189b7fa-3788-42c9-9a85-aa95c48184e7/cavs-getty.png",
+     "url": "https://www.cbssports.com/nba/news/cavaliers-shake-it-up-kenny-atkinson-donovan-mitchell-jarrett-allen-evan-mobley/",
      "source": "CBS Sports NBA",
-     "published": "2026-12-15T23:00:22+00:00"
+     "published": "2026-12-16T17:00:09+00:00"
     },
     {
-     "title": "Deion Sanders says critics tried to paint son Shedeur as a ‘dumb Negro’ before NFL draft",
-     "summary": "Sanders ‘brought to tears’ by son’s win over Falcons Browns quarterback completed 30 of 33 passes Fifth-round pick has five TDs and no interceptions Deion Sanders said he was “brought to tears” watchi…",
-     "image": "https://i.guim.co.uk/img/media/c2870d4d3ad64b01c1000a265f78d8f8da2a22fc/422_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=2c3c9a994bbc4c8f899bec4904614846",
-     "url": "https://www.theguardian.com/sport/2026/dec/15/deion-sanders-shedeur-critics-nfl-draft-cleveland-browns",
+     "title": "Unrivaled heads west as Santa Monica OKs 15-year deal for women’s 3x3 league",
+     "summary": "Women’s 3x3 basketball league signs 15-year lease Historic Barker Hangar to become league’s new home Unrivaled recently valued at $650m after two years Unrivaled is heading west as the 3x3 basketball…",
+     "image": "https://i.guim.co.uk/img/media/dfdd018d329e12a362efa779bfa1d396c0f8c6fe/520_0_4678_3745/master/4678.jpg?width=140&quality=85&auto=format&fit=max&s=a771ef5bb9d592f85aa1af7a9c3d073f",
+     "url": "https://www.theguardian.com/sport/2026/dec/16/unrivaled-womens-basketball-santa-monica-miami-move",
      "source": "Guardian Sport",
-     "published": "2026-12-15T23:00:06+00:00"
+     "published": "2026-12-16T16:31:51+00:00"
     },
     {
-     "title": "Blazers star Damian Lillard under NBA medical review for possibility of new blood clot in calf, per report",
-     "summary": "Lillard had a blood clot in his right calf in 2025 with the Bucks before tearing his Achilles",
-     "image": "https://sportshub.cbsistatic.com/i/2026/12/15/b24f5dbd-06c3-4f59-ba95-ff08e9dc2119/damian-lillard-getty.png",
-     "url": "https://www.cbssports.com/nba/news/damian-lillard-injury-update-blood-clot-portland-trail-blazers/",
+     "title": "Fifa to revamp Peace Prize after Trump controversy",
+     "summary": "The Fifa Peace Prize will not be awarded this year and it is to be reimagined after being controversially given to US President Donald Trump 12 months ago.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/acf0/live/3418bc20-f967-11f1-aa4a-73337801dd7a.jpg",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cm0ev00gwz47o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Sport",
+     "published": "2026-12-16T16:06:39+00:00"
+    },
+    {
+     "title": "NBA rumors: Warriors would trade Draymond Green before Jimmy Butler; Knicks 'aggressive' in big-man pursuit",
+     "summary": "Golden State is believed to have eyes on Anthony Davis, which would likely cost them Green",
+     "image": "https://sportshub.cbsistatic.com/i/2026/12/16/efd99bba-42d9-4d7d-91ea-2175ab50603e/draymond-getty.png",
+     "url": "https://www.cbssports.com/nba/news/nba-trade-rumors-warriors-draymond-green-jimmy-butler-knicks/",
      "source": "CBS Sports NBA",
-     "published": "2026-12-15T22:20:02+00:00"
+     "published": "2026-12-16T14:40:39+00:00"
     },
     {
-     "title": "Ferrari need new direction after Vasseur exit but the way ahead is far from clear",
-     "summary": "Christian Horner is a likely target for the team principal post, but whoever lands the role has a fearsome task Had the 2026 Formula One season not already been testing enough for Ferrari, the Scuderi…",
-     "image": "https://i.guim.co.uk/img/media/88bd5409bafc19899bfef2064f258508ee2b8e2a/263_0_2119_1695/master/2119.jpg?width=140&quality=85&auto=format&fit=max&s=fe207f5c27c643bf200ed3fab304f1bd",
-     "url": "https://www.theguardian.com/sport/2026/dec/15/ferrari-need-new-direction-fred-vasseur-exit-lewis-hamilton-charles-leclerc-formula-one-f1",
-     "source": "Guardian Sport",
-     "published": "2026-12-15T13:20:51+00:00"
+     "title": "Texas Tech loses QB days before CFP kicks off; Buccaneers' Bucky Irving might be retiring",
+     "summary": "Plus the top 50 NBA trade candidates",
+     "image": "https://sportshub.cbsistatic.com/i/2026/12/16/12a786f7-5b00-4bb7-acc2-b53bd54f003d/gettyimages-2304658414-1.jpg",
+     "url": "https://www.cbssports.com/college-football/news/texas-tech-loses-qb-days-before-cfp-kicks-off-buccaneers-bucky-irving-might-be-retiring/",
+     "source": "CBS Sports NBA",
+     "published": "2026-12-16T14:04:17+00:00"
     },
     {
-     "title": "Folding clubs, pro-rel plans and $25m expansion fees: has USL become soccer’s wild west?",
-     "summary": "The organization overseeing the US lower divisions has lost five clubs this offseason, prompting deep internal concerns Tommy McCabe knows what it’s like to live the life of a journeyman in American s…",
-     "image": "https://i.guim.co.uk/img/media/d22a69b7e44f2193045fa26dac3204a3cdbe088a/354_0_5000_4002/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=60e93d8b57b41a1230ee2f04ed5de07f",
-     "url": "https://www.theguardian.com/football/2026/dec/15/usl-club-folding-business-model-oakland-roots",
+     "title": "Newcastle United announce plan to build new stadium",
+     "summary": "Newcastle United announce that building a new stadium is the club's \"preferred direction\" for the future.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/49ac/live/975b3870-f94a-11f1-91f0-89536d3253f4.jpg",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cjqlqnxe06xlo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Sport",
+     "published": "2026-12-16T13:03:29+00:00"
+    },
+    {
+     "title": "Demise of Oakland Roots speaks to US soccer’s lack of concern for community",
+     "summary": "USL team is no more due to not having a stadium, which reflects the failings of a sports model solely focused on revenue The Oakland Roots seemed to have everything going for them, all of the things a…",
+     "image": "https://i.guim.co.uk/img/media/823432e599b2c9dcbdb0cbb52e2a9d90c5c86056/84_0_3780_3024/master/3780.jpg?width=140&quality=85&auto=format&fit=max&s=cd7489c680c35469b2e70c4f27519fd6",
+     "url": "https://www.theguardian.com/football/2026/dec/16/demise-of-oakland-roots-speaks-to-us-soccers-lack-of-concern-for-community",
      "source": "Guardian Sport",
-     "published": "2026-12-15T10:00:17+00:00"
+     "published": "2026-12-16T10:00:35+00:00"
+    },
+    {
+     "title": "Better than the MVP: Here are the MLS stats Messi doesn’t lead, and who does",
+     "summary": "The three-time MVP has put forth another fantastic season in North America, but other figures in the league have him beat in some highly specific areas While some of MLS’s year-end awards felt like op…",
+     "image": "https://i.guim.co.uk/img/media/55eb53606b385d013a1bdc22f2342c3d9519d250/486_166_3572_2858/master/3572.jpg?width=140&quality=85&auto=format&fit=max&s=f98c584520cf9d411b603b7444783235",
+     "url": "https://www.theguardian.com/football/2026/dec/16/lionel-messi-statistics-leaders-mls-gradient",
+     "source": "Guardian Sport",
+     "published": "2026-12-16T09:00:34+00:00"
+    },
+    {
+     "title": "The Knicks waited 53 years for a championship. How did it all go wrong so quickly?",
+     "summary": "Less than six months after ending a drought stretching back to 1973, the Knicks are beset by injuries, losing streaks and controversies of their own making Basketball is tenderly interwoven into New Y…",
+     "image": "https://i.guim.co.uk/img/media/905500e71e2e29c6ce08140b69821619b38c94e8/293_0_2704_2164/master/2704.jpg?width=140&quality=85&auto=format&fit=max&s=3d5097ac730f2a66760f833226175b87",
+     "url": "https://www.theguardian.com/sport/2026/dec/16/new-york-knicks-nba-title-defense-hangover-james-dolan-controversy",
+     "source": "Guardian Sport",
+     "published": "2026-12-16T09:00:33+00:00"
     }
    ]
   }
