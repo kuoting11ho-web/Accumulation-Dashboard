@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T18:29:58.670646+00:00",
+ "generated": "2026-12-17T20:38:27.089925+00:00",
  "streams": {
   "world": {
    "label": "世界",
@@ -10,47 +10,119 @@
      "image": "",
      "url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html",
      "source": "CNBC Top News",
-     "published": "2026-12-17T18:29:33+00:00"
+     "published": "2026-12-17T20:27:47+00:00"
+    },
+    {
+     "title": "US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report",
+     "summary": "Amnesty International's report examines how US military personnel were relocated from bases to hotels across the Gulf.",
+     "image": "",
+     "url": "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-17T20:27:04+00:00"
+    },
+    {
+     "title": "長鑫存儲、DeepSeek未列黑名單　美商務部長歸咎貿易團隊",
+     "summary": "美國商務部長盧特尼克今天告訴聯邦參議員，他沒推動將中國長鑫存儲與深度求索（DeepSeek）列入貿易黑名單的計畫，是因為川普政府的貿易團隊阻擋這些措施。 路透社先前報導，商務部暫緩將Dee...…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/world/breakingnews/5676382",
+     "source": "自由時報",
+     "published": "2026-12-17T20:27:04+00:00"
+    },
+    {
+     "title": "India and the EU sign landmark free trade agreement",
+     "summary": "Deal will eventually affect billions of dollars in goods.",
+     "image": "",
+     "url": "https://www.aljazeera.com/video/inside-story/2026/12/17/india-and-the-eu-sign-landmark-free-trade-agreement?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-17T20:26:51+00:00"
+    },
+    {
+     "title": "Congress overrides Trump’s Epstein files veto: What happens next?",
+     "summary": "The US Senate and House have voted to override Trump's veto in a rare check on the White House's power.",
+     "image": "",
+     "url": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-17T20:26:51+00:00"
+    },
+    {
+     "title": "Dune 3: Why Hollywood embraces Islamic culture but erases its roots",
+     "summary": "Dune draws heavily on Islamic history and Middle Eastern culture. But does the sci-fi franchise challenge colonialism?",
+     "image": "",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_with-music-dnrexp-261216-is_dune_orientalist-171226?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-17T20:22:32+00:00"
+    },
+    {
+     "title": "英相柏南提重塑國家10年計畫　上議院改革入列",
+     "summary": "英國首相柏南（Andy Burnham）今天公布「重塑」英國10年計畫，包括廢除現行未經選舉產生的上議院、將經營不善的自來水公司收歸國有，以及全面改革住宅政策。 法新社報導，柏南承諾要為國...…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/world/breakingnews/5676381",
+     "source": "自由時報",
+     "published": "2026-12-17T20:00:04+00:00"
+    },
+    {
+     "title": "黃仁勳婚外情涉安全風險　美商務部長：應對他進行調查",
+     "summary": "美國商務部長盧特尼克今天到聯邦參議院針對輝達晶片出口議題作證。議員抨擊，人工智慧（AI）晶片大廠輝達執行長黃仁勳婚外情對象涉嫌將晶片走私到中國，並質問黃仁勳是否將美國置於風險之中，盧特尼克說...…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/world/breakingnews/5676380",
+     "source": "自由時報",
+     "published": "2026-12-17T20:00:04+00:00"
+    },
+    {
+     "title": "美商務部長參院作證提台灣　稱中國若攻台就麻煩大了",
+     "summary": "美國商務部長盧特尼克今天赴參院作證時數度提到台灣，他在開場時直指輝達晶片是由台積電在台製造，又稱若中國真的攻擊台灣就麻煩大了，藉此強調晶片製造回流美國的重要性。 盧特尼克（Howard L...…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/world/breakingnews/5676377",
+     "source": "自由時報",
+     "published": "2026-12-17T19:36:04+00:00"
+    },
+    {
+     "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+     "summary": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
+     "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": "2026-12-17T19:29:17+00:00"
+    },
+    {
+     "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
+     "summary": "International criminal court unseals warrants issued last year, before US military operation deposed Nicolás Maduro The international criminal court (ICC) unsealed arrest warrants on Thursday for two…",
+     "image": "https://i.guim.co.uk/img/media/dab6e6b50126053aa674795b479e15264c9785e0/772_0_3658_2926/master/3658.jpg?width=140&quality=85&auto=format&fit=max&s=dca0e06f2d1a0d1edc1bcdcfb526539f",
+     "url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
+     "source": "Guardian World",
+     "published": "2026-12-17T19:21:42+00:00"
+    },
+    {
+     "title": "Congress overrides Trump veto of Epstein files bill; Blanche says DOJ plans legal challenge",
+     "summary": "Trump vetoed a bill that would let Epstein survivors sue over withheld records.",
+     "image": "",
+     "url": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
+     "source": "CNBC Top News",
+     "published": "2026-12-17T19:15:04+00:00"
+    },
+    {
+     "title": "Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law",
+     "summary": "After the president's late night veto on Wednesday, lawmakers vowed to override his decision. They easily reached a two-thirds majority in both chambers.",
+     "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7004x5253+188+0/resize/7004x5253!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F8f%2F42%2F4fb7be46477bb21ac706578a0162%2Fgettyimages-2309664444.jpg",
+     "url": "https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency",
+     "source": "NPR News",
+     "published": "2026-12-17T19:04:18+00:00"
     },
     {
      "title": "Lutnick defends Commerce's pace on restricting chip sales to Megaspeed: Live updates",
-     "summary": "Follow developments out of Commerce Secretary Howard Lutnick’s Senate banking testimony on Nvidia AI chips and U.S. export controls to China.",
+     "summary": "Commerce Secretary Howard Lutnick testified before the Senate banking committee on Nvidia AI chips and his department's role in U.S. export controls to China.",
      "image": "",
      "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html",
      "source": "CNBC Top News",
-     "published": "2026-12-17T18:14:25+00:00"
+     "published": "2026-12-17T18:54:19+00:00"
     },
     {
-     "title": "川普否決艾普斯坦檔案公開法案　遭美眾院壓倒性推翻",
-     "summary": "由共和黨掌控的美國聯邦眾議院今天推翻總統川普對一項法案的否決，凸顯川普在華府的影響力下降。該法案將迫使川普政府公布更多與已故性犯罪者艾普斯坦有關的檔案。 路透社報導，眾議院以415票贊成、...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/world/breakingnews/5676369",
-     "source": "自由時報",
-     "published": "2026-12-17T18:12:03+00:00"
-    },
-    {
-     "title": "Why did Donald Trump veto the Epstein files transparency bill?",
-     "summary": "Donald Trump has vetoed a bill that would have forced his administration to release more Jeffrey Epstein files.",
-     "image": "",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_why-did-donald-trump-veto-the-epstein-files-bill-171226?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-17T18:09:44+00:00"
-    },
-    {
-     "title": "Dozens of Kataib Hezbollah fighters leave Iraq stronghold",
-     "summary": "Iraq’s prime minister ordered disbandment of Iran-aligned brigades as government tries to centralise control.",
-     "image": "",
-     "url": "https://www.aljazeera.com/news/2026/12/17/dozens-of-kataib-hezbollah-fighters-leave-iraq-stronghold?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-17T18:07:28+00:00"
-    },
-    {
-     "title": "歐洲央行如預期升息、英國意外按兵不動　歐股收高",
-     "summary": "歐洲央行今天升息1碼，一如市場普遍預期；英國央行則出人意料地按兵不動，未連續升息。上述利率決策公布後，歐股漲幅擴大，3大股市今天均收高。 倫敦FTSE 100指數上漲99.64點或0.95...…",
-     "image": "",
-     "url": "https://ec.ltn.com.tw/article/breakingnews/5676366",
-     "source": "自由時報",
-     "published": "2026-12-17T17:54:04+00:00"
+     "title": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
+     "summary": "Commerce Secretary Howard Lutnick faced difficult questions from the Senate Banking Committee in a hearing that questioned his ties to Nvidia and the tech giant's chips subverting export controls.",
+     "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8152x5435+0+0/resize/8152x5435!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F29%2Fbf%2F141b3dcb470eb7b9920d3fd9afa9%2Fgettyimages-2309670273.jpg",
+     "url": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia",
+     "source": "NPR News",
+     "published": "2026-12-17T18:25:13+00:00"
     },
     {
      "title": "Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity",
@@ -59,84 +131,44 @@
      "url": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
      "source": "Guardian World",
      "published": "2026-12-17T17:52:54+00:00"
-    },
-    {
-     "title": "House votes to override Trump veto of Epstein files bill as DOJ plans to challenge law",
-     "summary": "Trump vetoed a bill that would let Epstein survivors sue over withheld records.",
-     "image": "",
-     "url": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
-     "source": "CNBC Top News",
-     "published": "2026-12-17T17:40:41+00:00"
-    },
-    {
-     "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
-     "summary": "An Israeli strike that killed four Nepalese UN peacekeepers in Syria is raising questions.",
-     "image": "",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-17T17:37:09+00:00"
-    },
-    {
-     "title": "ICC issues arrest warrants for two Venezuelan officials over alleged crimes",
-     "summary": "Officials are accused of torture and sexual violence against former President Nicolas Maduro’s political opponents.",
-     "image": "",
-     "url": "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-17T16:51:48+00:00"
-    },
-    {
-     "title": "「越獄大王」徐開喜又幹兩票大的！結夥持槍搶劫賭場 重判10年",
-     "summary": "76歲「越獄大王」徐開喜現改名徐睿宏，再與賴麒友等5人涉犯結夥強盜重案，屏東地方法院認定，集團持槍械闖入民宅洗劫，盜領存款，還押人搜刮財物，重判徐睿宏應執行有期徒刑10年，其餘...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/society/breakingnews/5676362",
-     "source": "自由時報",
-     "published": "2026-12-17T16:50:02+00:00"
-    },
-    {
-     "title": "Mark Carney fined C$100 for failing to disclose friendship with Telesat CEO",
-     "summary": "Satellite firm signed major Arctic contract with Canadian government but PM said he had no role in decision Mark Carney has been fined C$100 by Canada’s ethics commissioner after he failed to disclose…",
-     "image": "https://i.guim.co.uk/img/media/3a24769b0834d2309a4b7e69709e5d154b732765/625_0_6251_5004/master/6251.jpg?width=140&quality=85&auto=format&fit=max&s=cf0e3661ce84f21de82613af5413d608",
-     "url": "https://www.theguardian.com/world/2026/dec/17/mark-carney-100-dollars-fine-telesat-friendship",
-     "source": "Guardian World",
-     "published": "2026-12-17T16:38:44+00:00"
-    },
-    {
-     "title": "U.S. population growth slows sharply as 17 states and Washington, D.C. see declines",
-     "summary": "A new Census report found the U.S. population grew slightly through the middle of 2026, but the nation also saw the largest number of states losing ground in a single year since World War II.",
-     "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4000x2666+0+0/resize/4000x2666!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcc%2F3e%2Feb2bc6184ddd92139b9e587d45c9%2Fap26308662633955.jpg",
-     "url": "https://www.npr.org/2026/12/17/nx-s1-6078621/census-us-population-growth-slows",
-     "source": "NPR News",
-     "published": "2026-12-17T16:34:58+00:00"
-    },
-    {
-     "title": "冬至「聚財王Top5」出爐！ 5生肖穩鎖明年第一桶金",
-     "summary": "〔娛樂頻道／綜合報導〕想知道誰最懂得在歲末收攏資源、穩賺明年第一桶金？俗話說「冬至大如年」，這一天白晝最短、黑夜最長，正是陰極陽生、天地財氣重新洗牌的「極轉之日」。命理專家菲菲老師指出，冬至處於...…",
-     "image": "",
-     "url": "https://ent.ltn.com.tw/news/breakingnews/5676345",
-     "source": "自由時報",
-     "published": "2026-12-17T16:33:00+00:00"
-    },
-    {
-     "title": "Bank of England leaves interest rates on hold at 4%",
-     "summary": "MPC vote wrongfoots City predictions of rise and underlines fears over strength of UK economy Business live – latest updates The Bank of England has kept interest rates on hold at 4%, underscoring con…",
-     "image": "https://i.guim.co.uk/img/media/aa200c01fe952f79c219cafd9b1c79cfde58ce2b/143_252_6183_4950/master/6183.jpg?width=140&quality=85&auto=format&fit=max&s=a29f635f35dac47f69959dce5da099c8",
-     "url": "https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy",
-     "source": "Guardian Business",
-     "published": "2026-12-17T16:19:44+00:00"
-    },
-    {
-     "title": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
-     "summary": "Schwab said it found \"activity\" warranting further review when it took the desktop app offline Wednesday but has yet to give details of the underlying issue.",
-     "image": "",
-     "url": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
-     "source": "CNBC Top News",
-     "published": "2026-12-17T16:17:21+00:00"
     }
    ]
   },
   "ai": {
    "label": "AI",
    "items": [
+    {
+     "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
+     "summary": "Memory production for Apple's in-house modems is expected to begin in 2028.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Micron_RAM_Facility_Manassas_Virginia-500x500.jpg",
+     "url": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
+     "source": "Ars Technica",
+     "published": "2026-12-17T19:51:27+00:00"
+    },
+    {
+     "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+     "summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/assets_MS2055650_000001_261216_45GX950C_Key-Visual-ID-ce462727d38b-500x500.jpg",
+     "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+     "source": "Ars Technica",
+     "published": "2026-12-17T19:18:22+00:00"
+    },
+    {
+     "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
+     "summary": "TikTok plans to appeal the Digital Services Act ruling.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308285376-500x500-1797531457.jpg",
+     "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
+     "source": "Ars Technica",
+     "published": "2026-12-17T18:46:25+00:00"
+    },
+    {
+     "title": "Mistral 5 Nano and Flash",
+     "summary": "Article URL: https://mistral.ai/news/mistral-5/ Comments URL: https://news.ycombinator.com/item?id=50940325 Points: 377 # Comments: 156",
+     "image": "",
+     "url": "https://mistral.ai/news/mistral-5/",
+     "source": "Hacker News Front Page",
+     "published": "2026-12-17T18:33:57+00:00"
+    },
     {
      "title": "Gazelle's Ultimate C380+: A eurobike meets Class 3",
      "summary": "Is it worth putting some extra power into a standard commuter bike package?",
@@ -146,48 +178,16 @@
      "published": "2026-12-17T17:57:09+00:00"
     },
     {
-     "title": "Caution: That typeface could be hazardous to your driving",
-     "summary": "One ISO15008 typeface increased errors by 18 percent compared to another.",
-     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2246847846-500x500.jpg",
-     "url": "https://arstechnica.com/cars/2026/12/caution-that-typeface-could-be-hazardous-to-your-driving/",
-     "source": "Ars Technica",
-     "published": "2026-12-17T17:03:13+00:00"
-    },
-    {
-     "title": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
-     "summary": "Nvidia got the chips back, but the US smuggling probe comes amid intense scrutiny.",
-     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/via-Fontana-PD-Nvidia-cargo-theft-500x500-1797524074.jpeg",
-     "url": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/",
-     "source": "Ars Technica",
-     "published": "2026-12-17T16:51:38+00:00"
-    },
-    {
-     "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
-     "summary": "Article URL: https://canarics.com/blog/google-suspended-our-gcp-project Comments URL: https://news.ycombinator.com/item?id=50938539 Points: 161 # Comments: 77",
+     "title": "Claude Conjectures",
+     "summary": "Article URL: https://www.anthropic.com/conjectures Comments URL: https://news.ycombinator.com/item?id=50938868 Points: 310 # Comments: 156",
      "image": "",
-     "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+     "url": "https://www.anthropic.com/conjectures",
      "source": "Hacker News Front Page",
-     "published": "2026-12-17T16:45:43+00:00"
+     "published": "2026-12-17T17:05:34+00:00"
     },
     {
-     "title": "Mistral 5 Flash and Nano",
-     "summary": "Article URL: https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7 Comments URL: https://news.ycombinator.com/item?id=50937919 Points: 273 # Comm…",
-     "image": "",
-     "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
-     "source": "Hacker News Front Page",
-     "published": "2026-12-17T16:05:10+00:00"
-    },
-    {
-     "title": "Spotify Shocked to Learn Someone Else Distributing Music Without Paying Artists",
-     "summary": "Article URL: https://bloatberg.com/2026/12/17/spotify-shocked-to-learn-someone-else-distributing-music-without-paying-artists Comments URL: https://news.ycombinator.com/item?id=50937717 Points: 205 #…",
-     "image": "",
-     "url": "https://bloatberg.com/2026/12/17/spotify-shocked-to-learn-someone-else-distributing-music-without-paying-artists",
-     "source": "Hacker News Front Page",
-     "published": "2026-12-17T15:52:14+00:00"
-    },
-    {
-     "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
-     "summary": "Article URL: https://opencode.ai/changelog/v2.6.0 Comments URL: https://news.ycombinator.com/item?id=50936753 Points: 485 # Comments: 256",
+     "title": "Goodbye Electron: Native desktop and web on Rune",
+     "summary": "Article URL: https://opencode.ai/changelog/v2.6.0 Comments URL: https://news.ycombinator.com/item?id=50936753 Points: 657 # Comments: 349",
      "image": "",
      "url": "https://opencode.ai/changelog/v2.6.0",
      "source": "Hacker News Front Page",
@@ -202,12 +202,12 @@
      "published": "2026-12-17T14:30:05+00:00"
     },
     {
-     "title": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app",
-     "summary": "Microsoft’s Rust-based Xbox app cuts startup times by nearly 80 percent in our tests.",
-     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ASUS_ROG_Xbox_Ally_New_Rust_Client-500x500.jpg",
-     "url": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/",
-     "source": "Ars Technica",
-     "published": "2026-12-17T14:10:45+00:00"
+     "title": "Bill C-22's passage is a generational mistake",
+     "summary": "See also https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-s... Related ongoing threads: Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving - https://news.ycombin…",
+     "image": "",
+     "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+     "source": "Hacker News Front Page",
+     "published": "2026-12-17T14:24:52+00:00"
     },
     {
      "title": "錢卓拉 X 射線天文台發現年輕宇宙中最緊密的雙超大質量黑洞，相距僅約 570 光年",
@@ -271,28 +271,92 @@
    "label": "運動",
    "items": [
     {
-     "title": "Jaylen Brown nearing return? 76ers star could play vs. Mavericks",
-     "summary": "Jaylen Brown has missed eight games with a left hamstring injury but could return Thursday. Here's the latest on his recovery and availability.",
-     "image": "",
-     "url": "https://sports.yahoo.com/nba/articles/jaylen-brown-nearing-return-76ers-181427920.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-17T18:14:27+00:00"
+     "title": "Fleetwood Town v Everton: Carabao Cup quarter-final – live",
+     "summary": "⚽ Carabao Cup updates from the 8pm GMT kick-off ⚽ Fleetwood hunt another giantkilling | Email Michael ⚽ Follow it live – Panathinaikos v Brighton, Ajax v Getafe Here come the teams! The two teams emer…",
+     "image": "https://i.guim.co.uk/img/media/14fe3e49bc734dabec9e0744d9266973861ed840/104_0_2997_2397/master/2997.jpg?width=140&quality=85&auto=format&fit=max&s=2910f5fc123ac058f613e3c99b967987",
+     "url": "https://www.theguardian.com/football/live/2026/dec/17/fleetwood-town-v-everton-carabao-cup-quarter-final-live",
+     "source": "Guardian Sport",
+     "published": "2026-12-17T20:22:56+00:00"
     },
     {
-     "title": "Darius Acuff Jr. leads pack in wide-open NBA Rookie of the Year race",
-     "summary": "Darius Acuff Jr. remains No. 1 in the latest NBA rookie rankings, but Yaxel Lendeborg and AJ Dybantsa are lurking as Rookie of the Year candidates.",
+     "title": "Kawhi Leonard to miss at least two more months following knee surgery",
+     "summary": "Following a lengthy absence due to swelling in his left knee, seven-time NBA All-Star Kawhi Leonard has opted for arthroscopic surgery.",
      "image": "",
-     "url": "https://sports.yahoo.com/nba/articles/darius-acuff-jr-leads-pack-175128814.html",
+     "url": "https://sports.yahoo.com/nba/articles/kawhi-leonard-miss-least-two-201534220.html",
      "source": "Yahoo Sports NBA",
-     "published": "2026-12-17T17:51:28+00:00"
+     "published": "2026-12-17T20:15:34+00:00"
     },
     {
-     "title": "Nikola Jokic, Ja Morant each fined $25,000 by NBA for altercation Tuesday",
-     "summary": "Jokic was assessed an after-the-fact Flagrant 1 foul for his kick to Morant's groin.",
-     "image": "https://media.zenfs.com/en/nbcsports.com/c41ec62b8e0adc216183ce0e8c4be222.jpg",
-     "url": "https://sports.yahoo.com/nba/articles/nikola-jokic-ja-morant-fined-174145052.html",
+     "title": "Luka Doncic Magic on full display in historic night: ‘I saw the rim [get] pretty wide’",
+     "summary": "MINNEAPOLIS — Austin Reaves couldn’t help himself. Luka Doncic had just made history. So Reaves took it upon himself to humble his buddy a bit. “I told him walking off...",
+     "image": "https://media.zenfs.com/en/ny_post_sports_articles_389/099cdf6b1cc78dcb83ffd77c5f224aa1.jpg",
+     "url": "https://sports.yahoo.com/nba/articles/luka-doncic-magic-full-display-195820033.html",
      "source": "Yahoo Sports NBA",
-     "published": "2026-12-17T17:41:45+00:00"
+     "published": "2026-12-17T19:58:20+00:00"
+    },
+    {
+     "title": "Kawhi Leonard injury update: Raptors star undergoes knee surgery, return to court unclear",
+     "summary": "Leonard has played in only two games since returning to Toronto",
+     "image": "https://sportshub.cbsistatic.com/i/2026/12/17/6becddf2-589b-41f5-b384-44b4ca8a8d88/kawhi-imagn.png",
+     "url": "https://www.cbssports.com/nba/news/kawhi-leonard-injury-update-raptors-knee-surgery/",
+     "source": "CBS Sports NBA",
+     "published": "2026-12-17T19:54:28+00:00"
+    },
+    {
+     "title": "Austin Reaves 'doesn't care' about being an All-Star; Lakers firmly disagree",
+     "summary": "The veteran guard, who is averaging a career-high 25.4 points per game, said of being an All-Star, \"It's not why I play basketball.\"",
+     "image": "https://media.zenfs.com/en/la_times_articles_853/17850e33118edf89e7efd8a0065cec43.jpg_up.jpg",
+     "url": "https://sports.yahoo.com/nba/articles/austin-reaves-doesnt-care-being-194909814.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-17T19:49:09+00:00"
+    },
+    {
+     "title": "‘Decisions were made’: Matt Turner on the dream of winning MLS Cup and his USMNT snubs",
+     "summary": "The New England Revolution goalkeeper is back at the club where he made his name, playing better than ever even with his international career in limbo New England Revolution goalkeeper Matt Turner sat…",
+     "image": "https://i.guim.co.uk/img/media/3331c1a373d1f9d65f119eb451bcbe6445518216/171_0_2812_2251/master/2812.jpg?width=140&quality=85&auto=format&fit=max&s=822c4d79a8f3f02b591df93ea1cef665",
+     "url": "https://www.theguardian.com/football/2026/dec/17/matt-turner-interview-mls-cup-usmnt-new-england-revolution",
+     "source": "Guardian Sport",
+     "published": "2026-12-17T19:41:44+00:00"
+    },
+    {
+     "title": "Kawhi Leonard undergoes knee surgery, timetable revealed as misery continues after leaving Clippers",
+     "summary": "Raptors star Kawhi Leonard underwent knee surgery and is expected to miss most of the season.",
+     "image": "https://media.zenfs.com/en/ny_post_sports_articles_389/3476195f65a5cc18a843c9eb7b959b40.jpg",
+     "url": "https://sports.yahoo.com/nba/articles/kawhi-leonard-undergoes-knee-surgery-193638437.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-17T19:36:38+00:00"
+    },
+    {
+     "title": "How debutant Tribe seized the day in the Bullring",
+     "summary": "In little more than 24 hours, Asa Tribe went from being outside the England squad to scoring a half-century on his Test debut - this is how he seized the day in Johannesburg.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/16c2/live/10ef85a0-fa4b-11f1-9e1b-4d8e13ed65dd.jpg",
+     "url": "https://www.bbc.co.uk/sport/cricket/articles/cxlyll07zm1qo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Sport",
+     "published": "2026-12-17T19:32:40+00:00"
+    },
+    {
+     "title": "British equestrian stars 'blindsided' by Brisbane 2032 decision",
+     "summary": "British equestrian stars tell BBC Sport they are \"worried\" that the sport's disciplines have missed out on an automatic spot at the Brisbane 2032 Olympics.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b206/live/5a1590d0-fa4b-11f1-9e1b-4d8e13ed65dd.jpg",
+     "url": "https://www.bbc.co.uk/sport/olympics/articles/cqpv99djj2rno?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Sport",
+     "published": "2026-12-17T19:25:59+00:00"
+    },
+    {
+     "title": "Luka Dončić's 'absurd' first quarter breaks Kobe Bryant's Lakers record, makes point guard history",
+     "summary": "Dončić outscored the Timberwolves by himself in the opening frame on Wednesday",
+     "image": "https://sportshub.cbsistatic.com/i/2026/12/17/4c939674-a23b-401b-aa01-180790248799/luka-record-getty.png",
+     "url": "https://www.cbssports.com/nba/news/luka-doncic-first-quarter-lakers-record-kobe-bryant-timberwolves/",
+     "source": "CBS Sports NBA",
+     "published": "2026-12-17T18:34:23+00:00"
+    },
+    {
+     "title": "Kings landing spots: Best fits as Sacramento reportedly takes calls on Domantas Sabonis, Zach LaVine, more",
+     "summary": "The Sacramento Kings have been open for business since Scott Perry took over as general manager in 2025",
+     "image": "https://sportshub.cbsistatic.com/i/2026/12/17/eb4ed1b3-72e1-4765-8d8b-635b45dd9758/untitled-design-100.png",
+     "url": "https://www.cbssports.com/nba/news/kings-landing-spots-best-fits-domantas-sabonis-zach-lavine-more/",
+     "source": "CBS Sports NBA",
+     "published": "2026-12-17T18:06:33+00:00"
     },
     {
      "title": "Aaron Gordon's Nuggets tenure should be remembered as one of the all-time great player transformations",
@@ -303,30 +367,6 @@
      "published": "2026-12-17T17:30:42+00:00"
     },
     {
-     "title": "Nuggets-Clippers trade grades: Breaking down the Aaron Gordon deal",
-     "summary": "Let's examine an interesting case of financial forecasting, era-ending and an attempt to salvage a team in a downturn.",
-     "image": "",
-     "url": "https://sports.yahoo.com/nba/article/nuggets-clippers-trade-grades-breaking-down-the-aaron-gordon-deal-172521767.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-17T17:21:56+00:00"
-    },
-    {
-     "title": "Bunting wins scrappy affair to reach round two",
-     "summary": "Stephen Bunting comes through a scrappy affair against Japan's Motomu Sakai to reach the second round of the PDC World Championship.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/241c/live/1152abb0-fa34-11f1-83aa-1be806eb3ef7.jpg",
-     "url": "https://www.bbc.co.uk/sport/darts/articles/ckpdwwj6jqy3o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Sport",
-     "published": "2026-12-17T16:58:12+00:00"
-    },
-    {
-     "title": "2026 NBA betting promos: Get almost $4,000 in bonuses for top online betting apps, sportsbooks, December 17",
-     "summary": "Top NBA betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
-     "image": "https://sportshub.cbsistatic.com/i/2026/10/27/fad58ba7-34d1-4482-b0d4-d91dae56c70b/2025-12-06t040055z-316718583-mt1usatoday27751707-rtrmadp-3-nba-dallas-mavericks-at-oklahoma-city-thunder-jpg.jpg",
-     "url": "https://www.cbssports.com/betting/news/2026-nba-betting-promos-get-almost-4000-in-bonuses-for-top-online-betting-apps-sportsbooks-december-17/",
-     "source": "CBS Sports NBA",
-     "published": "2026-12-17T16:29:35+00:00"
-    },
-    {
      "title": "Fan protests, relegation fears -  Lazio are Serie A's surprise leaders",
      "summary": "With the fans boycotting their home matches and the team suffering a humiliating cup exit, Lazio were a team in crisis. Now they are top of Serie A and aiming for their first title since 2000.",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/05fd/live/8044ea30-f89d-11f1-bf9a-b5a2f62eb40e.jpg",
@@ -335,52 +375,12 @@
      "published": "2026-12-17T16:29:22+00:00"
     },
     {
-     "title": "NBA rumors: Latest on Anthony Davis trade speculation, plus what could be next for Aaron Gordon",
-     "summary": "Here's what's going on around the league on Thursday, Dec. 17",
-     "image": "https://sportshub.cbsistatic.com/i/2026/12/17/aceb406f-bd05-4c49-af57-1d834e5a64e5/ad-celtics-getty.png",
-     "url": "https://www.cbssports.com/nba/news/nba-trade-rumors-anthony-davis-wizards-sixers-celtics-aaron-gordon-clippers-kawhi-leonard/",
-     "source": "CBS Sports NBA",
-     "published": "2026-12-17T15:59:41+00:00"
-    },
-    {
-     "title": "Nortje derails England's solid start to Fleming era",
-     "summary": "England’s promising start to the reign of coach Stephen Fleming is derailed by a thunderous spell from South Africa’s Anrich Nortje and mistakes out of the Bazball era on the first day of the first Te…",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/36c2/live/4969ffd0-fa2a-11f1-89f2-4ff09550d950.jpg",
-     "url": "https://www.bbc.co.uk/sport/cricket/articles/ckd6112259v1o?at_medium=RSS&at_campaign=rss",
+     "title": "Ex-England star Ince charged with assaulting police officer",
+     "summary": "The ex-Manchester United and Liverpool star was allegedly seen driving above the speed limit.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea23/live/70483a10-fa2d-11f1-89f2-4ff09550d950.jpg",
+     "url": "https://www.bbc.co.uk/news/articles/cm78224qvzq5o?at_medium=RSS&at_campaign=rss",
      "source": "BBC Sport",
-     "published": "2026-12-17T15:43:03+00:00"
-    },
-    {
-     "title": "Brad Stevens signs contract extension to remain Boston Celtics president of basketball operations",
-     "summary": "Stevens will remain in charge of the Celtics' front office for years to come",
-     "image": "https://sportshub.cbsistatic.com/i/2026/12/17/253311bc-7412-4f37-a51a-4a1af9457927/brad-stevens-getty.png",
-     "url": "https://www.cbssports.com/nba/news/brad-stevens-signs-contract-extension-celtics-president-basketball-operations/",
-     "source": "CBS Sports NBA",
-     "published": "2026-12-17T15:33:21+00:00"
-    },
-    {
-     "title": "Bucs star Bucky Irving excused from team after erratic social media posts hinting at retirement",
-     "summary": "Instagram post: ‘At 24, I’m closing a chapter’ Bowles says player is ‘going through some things’ Irving is fourth-leading rusher in the NFL Tampa Bay Buccaneers running back Bucky Irving was excused f…",
-     "image": "https://i.guim.co.uk/img/media/37681f63d55edc5a0145317c13f280c64ac80c1a/388_0_3876_3101/master/3876.jpg?width=140&quality=85&auto=format&fit=max&s=92d18a053dfa0a728a7695d2b07c3d50",
-     "url": "https://www.theguardian.com/sport/2026/dec/17/bucky-irving-retirement-posts-tampa-bay-buccaneers",
-     "source": "Guardian Sport",
-     "published": "2026-12-17T12:55:54+00:00"
-    },
-    {
-     "title": "How young defenders and wide areas will define MLS Cup for the Whitecaps and Revolution",
-     "summary": "Battles all over the pitch at BC Place will go a long way toward determining who will take home the season’s biggest prize At last, after an unusually stop/start season, MLS wraps up its 2026 action w…",
-     "image": "https://i.guim.co.uk/img/media/297395f478b4812c0ca0b056bbc0115076e4404d/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=0089ce0a7cfdf5409f364e4eac839f74",
-     "url": "https://www.theguardian.com/football/2026/dec/17/mls-cup-three-factors",
-     "source": "Guardian Sport",
-     "published": "2026-12-17T12:00:38+00:00"
-    },
-    {
-     "title": "McIlroy goes close to hole-in-one with putter",
-     "summary": "Rory McIlroy almost holes a wonder shot from 150 yards with a putter at the Optum Golf Channel Games in Jupiter, Florida.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c5b/live/48571af0-fa03-11f1-8fa1-a54610e984de.jpg",
-     "url": "https://www.bbc.co.uk/sport/golf/articles/cm0l33n1pwk6o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Sport",
-     "published": "2026-12-17T10:44:15+00:00"
+     "published": "2026-12-17T15:31:35+00:00"
     },
     {
      "title": "‘It was only a matter of time’: Seattle can finally believe in the SuperSonics again",
