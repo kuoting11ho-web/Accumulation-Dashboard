@@ -1,40 +1,112 @@
 {
- "generated": "2026-12-18T16:22:02.549436+00:00",
+ "generated": "2026-12-18T18:11:36.289434+00:00",
  "streams": {
   "world": {
    "label": "世界",
    "items": [
     {
-     "title": "美光財測未滿足市場期待　早盤重挫逾10%",
-     "summary": "美股今天早盤走高，主要指數在經歷幾個交易日的劇烈波動後，可望週線收紅，但美國記憶體晶片大廠美光科技財測未滿足市場期待，股價重挫逾10%。 美國財經媒體CNBC報導，道瓊工業指數上漲215點...…",
+     "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+     "summary": "The Commerce Department has faced criticism over diversion of Nvidia advance chips to China.",
      "image": "",
-     "url": "https://ec.ltn.com.tw/article/breakingnews/5677447",
-     "source": "自由時報",
-     "published": "2026-12-18T16:15:04+00:00"
+     "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
+     "source": "CNBC Top News",
+     "published": "2026-12-18T18:09:50+00:00"
     },
     {
-     "title": "Britain has ‘a household financial resilience problem’ as insolvencies rise – business live",
-     "summary": "Third and fourth-highest monthly numbers of individual insolvencies on record were recorded in October and November Revealed: UK workers in Chinese-owned warehouses deprived of pay and asked to work f…",
-     "image": "https://i.guim.co.uk/img/media/74b16e9c72c8dfbc8adbaa1e25eaf90c0dc38557/1440_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=be8e0127389169bab9ea753074a418b1",
-     "url": "https://www.theguardian.com/business/live/2026/dec/18/retail-sales-grand-theft-auto-vi-soft-consumer-confidence-economy-stock-market-latest-news-updates",
+     "title": "US farm bill passes Senate, heads to Trump for signature",
+     "summary": "Farm bill passage ends years of gridlock, securing agricultural safety nets and new opportunities for US farmers.",
+     "image": "",
+     "url": "https://www.aljazeera.com/economy/2026/12/18/us-farm-bill-passes-senate-heads-to-trump-for-signature?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-18T17:58:07+00:00"
+    },
+    {
+     "title": "科技大廠AI投資消息激勵　歐股隨全球股市回彈",
+     "summary": "三星電子（Samsung）、Anthropic、輝達（Nvidia）及蘋果（Apple）等科技大廠紛傳對人工智慧（AI）領域的新投資消息，激勵華爾街在經歷數個交易日震盪後強勁反彈，歐洲股市今...…",
+     "image": "",
+     "url": "https://ec.ltn.com.tw/article/breakingnews/5677453",
+     "source": "自由時報",
+     "published": "2026-12-18T17:45:07+00:00"
+    },
+    {
+     "title": "Jerusalem Daily: Gaza baby dies from extreme cold",
+     "summary": "A 33-day-old Palestinian baby dies from extreme cold in Gaza.",
+     "image": "",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/jerusalem-daily-gaza-baby-dies-from-extreme-cold?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-18T17:38:45+00:00"
+    },
+    {
+     "title": "Canada’s top court cites racial profiling in forbidding arbitrary police stops",
+     "summary": "Quebec police had wide latitude to pull over drivers, but court found race played large role in who was stopped Canada ’s top court said on Friday that laws allowing police to arbitrarily stop motoris…",
+     "image": "https://i.guim.co.uk/img/media/9a7d855fc69e741316920971e3b70e7ece2aad10/0_0_4132_3281/master/4132.jpg?width=140&quality=85&auto=format&fit=max&s=81f573b503b52d064bc1aaf9b3dc0aeb",
+     "url": "https://www.theguardian.com/world/2026/dec/18/canada-court-racial-profiling-police",
+     "source": "Guardian World",
+     "published": "2026-12-18T17:18:16+00:00"
+    },
+    {
+     "title": "Nasdaq jumps 1% as market comeback continues for a third day: Live updates",
+     "summary": "The major averages benefitted massively from a two-day recovery in the stock market late in the week.",
+     "image": "",
+     "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html",
+     "source": "CNBC Top News",
+     "published": "2026-12-18T17:11:18+00:00"
+    },
+    {
+     "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+     "summary": "The central bank's famous \"dot plot\" faces an uncertain future.",
+     "image": "",
+     "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+     "source": "CNBC Top News",
+     "published": "2026-12-18T17:11:02+00:00"
+    },
+    {
+     "title": "Belgian forgery investigators seize thousands of artworks",
+     "summary": "Investigation focuses on counterfeits of works by Pablo Picasso, Claude Monet and Salvador Dali, among others.",
+     "image": "",
+     "url": "https://www.aljazeera.com/news/2026/12/18/belgian-forgery-investigators-seize-thousands-of-artworks?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-18T17:04:16+00:00"
+    },
+    {
+     "title": "Shootout in Glenville: Uncovered",
+     "summary": "USA: Cleveland students probe a deadly 1968 shootout, uncover racism and injustice, and become activists for truth.",
+     "image": "",
+     "url": "https://www.aljazeera.com/video/featured-documentaries/2026/12/18/shootout-in-glenville-uncovered?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-18T17:00:00+00:00"
+    },
+    {
+     "title": "歐洲民主黨台灣宣言 台灣前途須經台灣人民民主同意",
+     "summary": "歐洲民主黨（EDP）明天（20日）起將率團訪問台灣，他們近日通過「台灣宣言」，反對任何以恫嚇、脅迫或武力片面改變台海現狀的企圖，並強調任何關於台灣前途的決定，若未經台灣人民的民...…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/politics/breakingnews/5677089",
+     "source": "自由時報",
+     "published": "2026-12-18T16:40:02+00:00"
+    },
+    {
+     "title": "耶誕週穩接財氣！雨揚：3生肖爽收獎金貴人、2生肖錢包跟著鼓",
+     "summary": "〔娛樂頻道／綜合報導〕最棒耶誕禮來了！2026年進入最後倒數，本週（12/20～12/26）剛好橫跨冬至與耶誕節，歲末氣場交替之際，財運也跟著活絡起來。命理專家雨揚解析最新12生肖運勢，點名「5...…",
+     "image": "",
+     "url": "https://ent.ltn.com.tw/news/breakingnews/5677446",
+     "source": "自由時報",
+     "published": "2026-12-18T16:33:00+00:00"
+    },
+    {
+     "title": "北海道規模7.2地震 日本呼籲未來1週警戒",
+     "summary": "日本北海道東方外海18日晚間9時55分發生規模7.2地震，北海道別海町觀測到最大震度5強。日本氣象廳與防災廳19日凌晨發布「北海道、三陸外海後續地震注意情報」，呼籲北海道、東北及關東地區共7...…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/world/breakingnews/5677445",
+     "source": "自由時報",
+     "published": "2026-12-18T16:18:38+00:00"
+    },
+    {
+     "title": "Christmas ‘panic weekend’ shopping expected to hit record £3.6bn in UK",
+     "summary": "Spending forecast to be 4% higher than final weekend before Christmas last year as fashion retailers slash prices Business live – latest updates Traffic on UK roads expected to peak on Friday as Chris…",
+     "image": "https://i.guim.co.uk/img/media/637ce714ab8b2a8eddd2f14ce35e152c485977f6/486_0_2712_2169/master/2712.jpg?width=140&quality=85&auto=format&fit=max&s=c11825d33d03c69b24b80cf1c9649a83",
+     "url": "https://www.theguardian.com/business/2026/dec/18/christmas-panic-weekend-shopping-sales-uk",
      "source": "Guardian Business",
-     "published": "2026-12-18T16:14:43+00:00"
-    },
-    {
-     "title": "傅崐萁嗆黨中央不提總統提名規則中常會提 國民黨回應了",
-     "summary": "國民黨立法院團16日發布共同聲明，呼籲黨中央在2027年3月中旬前提出總統候選人，並主張由總統候選人決定不分區名單，但國民黨回應，制度不該因人而設、因人而廢。國民黨團總召傅崐萁...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/politics/breakingnews/5677443",
-     "source": "自由時報",
-     "published": "2026-12-18T15:58:04+00:00"
-    },
-    {
-     "title": "就是要查「客戶的客戶的客戶」 盧特尼克：輝達若沒做好KYC重罰",
-     "summary": "美國商務部長盧特尼克17日在參議院聽證會上說，如果美國政府發現輝達未能妥善審查客戶，將可能面臨重罰。輝達執行長黃仁勳3日在參院銀行委員會的公開聽證會上說，要晶片製造商掌握...…",
-     "image": "",
-     "url": "https://ec.ltn.com.tw/article/breakingnews/5677444",
-     "source": "自由時報",
-     "published": "2026-12-18T15:58:02+00:00"
+     "published": "2026-12-18T16:07:13+00:00"
     },
     {
      "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
@@ -59,84 +131,68 @@
      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
      "published": "2026-12-18T15:51:58+00:00"
-    },
-    {
-     "title": "徒手攀爬火山口！21歲男學「葉門蜘蛛人」也悲劇了 墜硫磺湖慘死",
-     "summary": "葉門發生一起驚悚攀岩意外！年僅21歲、綽號「蠍子」的特技攀岩者賈赫達里（Abdullah Abad Saleh Al-Jahdari）日前徒手攀爬當地知名火山口，不慎失手，從40...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/world/breakingnews/5677433",
-     "source": "自由時報",
-     "published": "2026-12-18T15:49:01+00:00"
-    },
-    {
-     "title": "Argentine lawmaker tears UK flag during Falklands debate",
-     "summary": "An Argentine opposition lawmaker and Falklands war veteran, Aldo Leiva, tore up the UK flag in parliament.",
-     "image": "",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/argentine-lawmaker-tears-uk-flag-during-falklands-debate?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-18T15:38:16+00:00"
-    },
-    {
-     "title": "WHO chief urges end to conflict complicating Congo’s bid to beat Ebola",
-     "summary": "Attacks on health centres and displacement hinder efforts to contain outbreak, which has killed more than 6,600 people.",
-     "image": "",
-     "url": "https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-18T15:33:47+00:00"
-    },
-    {
-     "title": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
-     "summary": "The Kentucky Republican was praised by colleagues on both sides of the aisle for his efforts to release the files in the Jeffrey Epstein case.",
-     "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5345x3563+0+0/resize/5345x3563!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F33%2Fb1%2F33f0a673421abced253109f519fc%2Fgettyimages-2307880501.jpg",
-     "url": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override",
-     "source": "NPR News",
-     "published": "2026-12-18T15:26:52+00:00"
-    },
-    {
-     "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-     "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
-     "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "published": "2026-12-18T15:16:26+00:00"
-    },
-    {
-     "title": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
-     "summary": "",
-     "image": "",
-     "url": "https://www.cnbc.com/2026/12/18/an-eerie-similarity-to-1929-emerges-as-markets-head-toward-record-breaking-options-expiry.html",
-     "source": "CNBC Top News",
-     "published": "2026-12-18T15:15:23+00:00"
-    },
-    {
-     "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-     "summary": "The central bank's famous \"dot plot\" faces an uncertain future.",
-     "image": "",
-     "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-     "source": "CNBC Top News",
-     "published": "2026-12-18T15:02:49+00:00"
-    },
-    {
-     "title": "Boat sinks off Italy’s Lampedusa killing at least 15 migrants",
-     "summary": "Dinghy with 49 aboard set off from Libya before hitting rocks off the Italian island.",
-     "image": "",
-     "url": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-18T14:55:45+00:00"
-    },
-    {
-     "title": "Marseille ordered to play European games in empty stadium over fan violence",
-     "summary": "French club also handed a one-competition ban from European tournaments, suspended for a two-year probationary period.",
-     "image": "",
-     "url": "https://www.aljazeera.com/sports/2026/12/18/marseille-ordered-to-play-european-games-in-empty-stadium-over-fan-violence?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-18T14:49:06+00:00"
     }
    ]
   },
   "ai": {
    "label": "AI",
    "items": [
+    {
+     "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+     "summary": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GREYSHARK-with-dolphins-500x500.jpg",
+     "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+     "source": "Ars Technica",
+     "published": "2026-12-18T17:59:32+00:00"
+    },
+    {
+     "title": "Reminder: Donate to win swag in our annual Charity Drive sweepstakes",
+     "summary": "Help raise a charity haul that's already near $9,000 in just a few days.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2017/01/charity-500x330.jpg",
+     "url": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20/",
+     "source": "Ars Technica",
+     "published": "2026-12-18T17:45:32+00:00"
+    },
+    {
+     "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+     "summary": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/data-theft-online-500x500.jpg",
+     "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+     "source": "Ars Technica",
+     "published": "2026-12-18T17:23:52+00:00"
+    },
+    {
+     "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+     "summary": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2284782020-500x500.jpg",
+     "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+     "source": "Ars Technica",
+     "published": "2026-12-18T17:00:22+00:00"
+    },
+    {
+     "title": "Gemini Helium",
+     "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ Comments URL: https://news.ycombinator.com/item?id=50953587 Points: 242 # Comments: 192",
+     "image": "",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+     "source": "Hacker News Front Page",
+     "published": "2026-12-18T16:33:12+00:00"
+    },
+    {
+     "title": "Anthropic's Rattle Language",
+     "summary": "Article URL: https://github.com/anthropics/rattle Comments URL: https://news.ycombinator.com/item?id=50953345 Points: 220 # Comments: 152",
+     "image": "",
+     "url": "https://github.com/anthropics/rattle",
+     "source": "Hacker News Front Page",
+     "published": "2026-12-18T16:15:01+00:00"
+    },
+    {
+     "title": "GPT‑Live‑1.2 with full-duplex video",
+     "summary": "Article URL: https://openai.com/index/introducing-gpt-live-1-2/ Comments URL: https://news.ycombinator.com/item?id=50953208 Points: 199 # Comments: 65",
+     "image": "",
+     "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+     "source": "Hacker News Front Page",
+     "published": "2026-12-18T16:04:39+00:00"
+    },
     {
      "title": "十款 AI 皮膚癌檢測 App 實測，沒有一款能同時通過準確度門檻",
      "summary": "美國西北大學（Northwestern University）醫學團隊近期進行的一項研究指出，市面上 10 款 […]",
@@ -162,52 +218,12 @@
      "published": "2026-12-18T16:00:05+00:00"
     },
     {
-     "title": "Smartphones have been two-handed devices for years—wide foldables make it official",
-     "summary": "Is one-handed use obsolete?",
-     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/Galaxy-Z8-1-500x500-1792692078.jpg",
-     "url": "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official/",
-     "source": "Ars Technica",
-     "published": "2026-12-18T15:47:52+00:00"
-    },
-    {
-     "title": "Long Live Anna's Archive",
-     "summary": "Article URL: https://murugappan.com/long-live-annas-archive/ Comments URL: https://news.ycombinator.com/item?id=50951237 Points: 423 # Comments: 130",
+     "title": "Contabo got pwned. How bad is it? They'd like to know too",
+     "summary": "Article URL: https://chalmovsky.com/posts/contabo Comments URL: https://news.ycombinator.com/item?id=50951711 Points: 210 # Comments: 46",
      "image": "",
-     "url": "https://murugappan.com/long-live-annas-archive/",
+     "url": "https://chalmovsky.com/posts/contabo",
      "source": "Hacker News Front Page",
-     "published": "2026-12-18T13:33:32+00:00"
-    },
-    {
-     "title": "Ask HN: Should HN have its own /meet page?",
-     "summary": "meet.hn creator here. With meet.hn trending again (https://news.ycombinator.com/item?id=50947153), I'd like to discuss adding /meet to HN itself again. When I reached out to dang back in September 202…",
-     "image": "",
-     "url": "https://news.ycombinator.com/item?id=50950472",
-     "source": "Hacker News Front Page",
-     "published": "2026-12-18T12:25:18+00:00"
-    },
-    {
-     "title": "Everything Is Shit Now",
-     "summary": "Article URL: https://enshittification.peng.ly/ Comments URL: https://news.ycombinator.com/item?id=50950460 Points: 721 # Comments: 403",
-     "image": "",
-     "url": "https://enshittification.peng.ly/",
-     "source": "Hacker News Front Page",
-     "published": "2026-12-18T12:24:05+00:00"
-    },
-    {
-     "title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
-     "summary": "\"Could there be a spot that could do that without putting the population at risk?\"",
-     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/NHQ20261217_admin_0003large-500x500.jpg",
-     "url": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
-     "source": "Ars Technica",
-     "published": "2026-12-18T12:00:01+00:00"
-    },
-    {
-     "title": "IP address retention by ISPs approved in Germany",
-     "summary": "Article URL: https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328 Comments URL: https://news.ycombinator.com/item?id=50950000 Points: 340 # Comments: 248",
-     "image": "",
-     "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
-     "source": "Hacker News Front Page",
-     "published": "2026-12-18T11:30:32+00:00"
+     "published": "2026-12-18T14:10:45+00:00"
     },
     {
      "title": "瞄準模型合併與效能退化診斷，Appier 三篇論文獲學術會議 ICLR 肯定",
@@ -248,22 +264,6 @@
      "url": "https://arxiv.org/abs/2612.27331",
      "source": "arXiv cs.AI",
      "published": "2026-12-18T05:00:00+00:00"
-    },
-    {
-     "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
-     "summary": "OpenAI canceled plans to unveil the gadget this year.",
-     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309291557-500x500.jpg",
-     "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
-     "source": "Ars Technica",
-     "published": "2026-12-17T21:45:45+00:00"
-    },
-    {
-     "title": "Celebrate the holidays with this nanoscale Christmas tree",
-     "summary": "The microstructure consists of 39 carbon atoms arranged in a Christmas tree shape.",
-     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/nanotree-500x500.jpg",
-     "url": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
-     "source": "Ars Technica",
-     "published": "2026-12-17T20:51:14+00:00"
     }
    ]
   },
@@ -271,20 +271,60 @@
    "label": "運動",
    "items": [
     {
+     "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Indiana vs. BYU, College Football Playoff predictions",
+     "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Friday's top games",
+     "image": "https://sportshub.cbsistatic.com/i/2026/09/29/a90f0e22-5b54-4b88-8257-901a4e7cd93f/kalshi-promo-code-cbssports55.jpg",
+     "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-indiana-byu-college-football-playoff-predictions/",
+     "source": "CBS Sports NBA",
+     "published": "2026-12-18T18:00:57+00:00"
+    },
+    {
+     "title": "Nyoni - the teenage midfielder who saved Liverpool a fortune",
+     "summary": "Liverpool's teenage midfielder Trey Nyoni discusses how he has exceeded his own expectations this season, scoring the \"perfect goal\" and working under Andoni Iraola.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7adc/live/c7ff8190-fa29-11f1-89f2-4ff09550d950.jpg",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Sport",
+     "published": "2026-12-18T17:19:03+00:00"
+    },
+    {
+     "title": "Why Arsenal spent £850k to make Cushing head coach",
+     "summary": "Arsenal Women appoint Nick Cushing as their new head coach after buying out his contract at Denver Summit for £850,000.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8e3/live/0d2d7020-f880-11f1-9aef-8f395e25563d.jpg",
+     "url": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Sport",
+     "published": "2026-12-18T17:00:07+00:00"
+    },
+    {
      "title": "Football regulator opens investigation into Hull City",
      "summary": "The independent football regulator begins an investigation into a potential breach of the Football Governance Act at Hull City.",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f1b/live/e6f797f0-fafa-11f1-80c4-a99833a66197.jpg",
      "url": "https://www.bbc.co.uk/sport/football/articles/cj3vgvk9g54zo?at_medium=RSS&at_campaign=rss",
      "source": "BBC Sport",
-     "published": "2026-12-18T16:13:06+00:00"
+     "published": "2026-12-18T16:40:25+00:00"
     },
     {
-     "title": "For Vancouver, MLS Cup is about a history honored – and hopefully continued",
-     "summary": "The Canadian club hosts the league championship on Friday on a maligned pitch with relocation rumors swirling There is a video that’s been circulating around social media for a few days, one of my all…",
-     "image": "https://i.guim.co.uk/img/media/0fefd87d3f6d994d5b303f8af3d75abd760613fd/699_270_5554_4446/master/5554.jpg?width=140&quality=85&auto=format&fit=max&s=96b55325fa80ee03728d4eb5eca528e3",
-     "url": "https://www.theguardian.com/football/2026/dec/17/vancouver-whitecaps-revs-mls-cup-bc-place-relocation",
+     "title": "USMNT in final stages of hiring Roberto Martínez as next coach",
+     "summary": "Spaniard has previously led Portugal, Belgium Deal awaiting approval of US Soccer board Mauricio Pochettino left job in November Roberto Martínez is expected to be named the next head coach of the US…",
+     "image": "https://i.guim.co.uk/img/media/6b1f413a1bb1e6c93a534d64188fdfab73bef6ff/558_0_6804_5446/master/6804.jpg?width=140&quality=85&auto=format&fit=max&s=95f55df7de95d2a35531e98679fbafc0",
+     "url": "https://www.theguardian.com/football/2026/dec/18/usmnt-roberto-martinez-coach-hiring",
      "source": "Guardian Sport",
-     "published": "2026-12-18T16:00:11+00:00"
+     "published": "2026-12-18T16:20:13+00:00"
+    },
+    {
+     "title": "NBA rumors: Joel Embiid dismisses trade rumblings; Cavs insist they won't move Donovan Mitchell, Evan Mobley",
+     "summary": "We're just under two months from the deadline, but the trade market is already heating up",
+     "image": "https://sportshub.cbsistatic.com/i/2026/12/18/8a9a6373-7c2e-4a4e-b00e-dc364f7e51f9/embiid-getty.png",
+     "url": "https://www.cbssports.com/nba/news/nba-rumors-joel-embiid-trade-cavaliers-donovan-mitchell-evan-mobley/",
+     "source": "CBS Sports NBA",
+     "published": "2026-12-18T16:05:33+00:00"
+    },
+    {
+     "title": "Hawks wrap up Western road trip with victory against Nuggets",
+     "summary": "Wrapping up a three-game trip with a victory in Denver",
+     "image": "https://media.zenfs.com/en/sb_nation_articles_115/a7d01d9f4c80a72583637614255840ee.jpg",
+     "url": "https://sports.yahoo.com/nba/articles/hawks-wrap-western-road-trip-160000510.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-18T16:00:00+00:00"
     },
     {
      "title": "Ja Morant pulled off the nastiest move of the NBA season that somehow wasn’t a travel",
@@ -319,14 +359,6 @@
      "published": "2026-12-18T15:44:13+00:00"
     },
     {
-     "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Indiana vs. BYU, College Football Playoff predictions",
-     "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Friday's top games",
-     "image": "https://sportshub.cbsistatic.com/i/2026/09/29/a90f0e22-5b54-4b88-8257-901a4e7cd93f/kalshi-promo-code-cbssports55.jpg",
-     "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-indiana-vs-byu-college-football-playoff-predictions/",
-     "source": "CBS Sports NBA",
-     "published": "2026-12-18T15:35:45+00:00"
-    },
-    {
      "title": "What's next for Nuggets, Clippers after Aaron Gordon trade? Why several more deals could be on the horizon",
      "summary": "Denver is in position to further reshape its roster around Nikola Jokić while the Clippers work to rebuild",
      "image": "https://sportshub.cbsistatic.com/i/2026/12/18/b45aaf25-257c-423a-9e4d-3458c6233bbe/jokic-imagn.png",
@@ -343,22 +375,6 @@
      "published": "2026-12-18T15:27:26+00:00"
     },
     {
-     "title": "Use DraftKings promo code to get $150 bonus bets for Alabama-Cincinnati, Indiana-BYU, College Football Playoff",
-     "summary": "DraftKings offers $150 in bonus bets, paid within 14 days, after your first $5 wager for college football, NBA betting on Friday",
-     "image": "https://sportshub.cbsistatic.com/i/2026/09/21/58c9328c-818f-4a6b-9b3d-2f7d7296573e/draftkings-150-promo.png",
-     "url": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-alabama-cincinnati-indiana-byu-college-football-playoff/",
-     "source": "CBS Sports NBA",
-     "published": "2026-12-18T15:24:10+00:00"
-    },
-    {
-     "title": "Cavs at Pistons: Preview, how to watch, odds, and injury report",
-     "summary": "The Cavaliers will try to keep the positive momentum going.",
-     "image": "https://media.zenfs.com/en/sb_nation_articles_115/879c80c681cc4d0367901e4edf74c595.jpg",
-     "url": "https://sports.yahoo.com/nba/articles/cavs-pistons-preview-watch-odds-150000036.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-18T15:00:00+00:00"
-    },
-    {
      "title": "Netflix has no plans to sub-license games to free US broadcasters amid backlash to World Cup paywall",
      "summary": "Mamdani among politicians to criticize TV rights deal Streamer says matches will air for free in parks, bars Netflix has no plans to sub-license World Cup games to a free-to-air broadcaster despite ca…",
      "image": "https://i.guim.co.uk/img/media/5797e092a3f5f284efe3d47da95fa32698db9bc5/272_0_2718_2174/master/2718.jpg?width=140&quality=85&auto=format&fit=max&s=abc4d96b2125dcb79264783f2644c0f1",
@@ -367,28 +383,12 @@
      "published": "2026-12-18T14:48:32+00:00"
     },
     {
-     "title": "Pochettino happy with Rashford talks over nightclub appearance",
-     "summary": "Manchester United head coach Mauricio Pochettino says he has had a good conversation with striker Marcus Rashford.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9850/live/16ee5720-fad6-11f1-9a3b-5d1eca5dc5f4.jpg",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Sport",
-     "published": "2026-12-18T11:52:33+00:00"
-    },
-    {
      "title": "NFL playoff race: Bears v Bills is a riveting potential Super Bowl preview",
      "summary": "Buffalo and Chicago are among the seven teams who can secure their postseason berths if results go their way Several contenders can clinch their place in the playoffs this week. Buffalo, Jacksonville…",
      "image": "https://i.guim.co.uk/img/media/a66209e1246136ae9b01df7119b2eef25f1b1853/536_0_5333_4269/master/5333.jpg?width=140&quality=85&auto=format&fit=max&s=e7beb5c7f22906ac709ff8b12751606f",
      "url": "https://www.theguardian.com/sport/2026/dec/18/nfl-playoff-race-bears-bills-panthers-giants-dolphins",
      "source": "Guardian Sport",
      "published": "2026-12-18T10:00:04+00:00"
-    },
-    {
-     "title": "The vulnerability of Liverpool's new cult hero",
-     "summary": "Ronald Araujo's parents would wrap cloth bandages around his ankles to stop him being kicked, now he's becoming a favourite at Liverpool.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c340/live/f9f2ea30-f9fb-11f1-8fa1-a54610e984de.jpg",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Sport",
-     "published": "2026-12-18T09:15:33+00:00"
     },
     {
      "title": "Premier League: 10 things to look out for this weekend",
