@@ -1,48 +1,112 @@
 {
- "generated": "2026-12-18T18:11:36.289434+00:00",
+ "generated": "2026-12-18T20:37:45.512766+00:00",
  "streams": {
   "world": {
    "label": "世界",
    "items": [
     {
-     "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
-     "summary": "The Commerce Department has faced criticism over diversion of Nvidia advance chips to China.",
-     "image": "",
-     "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
-     "source": "CNBC Top News",
-     "published": "2026-12-18T18:09:50+00:00"
+     "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
+     "summary": "In newly unsealed court testimony, the singer recounts dropping to the ground and crawling as bullets flew through her Beverly Hills property.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7842/live/e3bf6860-ecf9-11f1-acab-11ae6ecdc5c2.jpg",
+     "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": "2026-12-18T20:23:54+00:00"
     },
     {
-     "title": "US farm bill passes Senate, heads to Trump for signature",
-     "summary": "Farm bill passage ends years of gridlock, securing agricultural safety nets and new opportunities for US farmers.",
+     "title": "輝達晶片走私風波擴大　Megaspeed印尼分支遭美列黑名單",
+     "summary": "美國川普政府今天將數十家企業列入貿易黑名單，其中包括新加坡雲端服務公司Megaspeed的印尼子公司。這是美國在輝達（Nvidia）風波延燒之際，加強打擊先進晶片走私至中國的行動之一。 路...…",
      "image": "",
-     "url": "https://www.aljazeera.com/economy/2026/12/18/us-farm-bill-passes-senate-heads-to-trump-for-signature?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-18T17:58:07+00:00"
-    },
-    {
-     "title": "科技大廠AI投資消息激勵　歐股隨全球股市回彈",
-     "summary": "三星電子（Samsung）、Anthropic、輝達（Nvidia）及蘋果（Apple）等科技大廠紛傳對人工智慧（AI）領域的新投資消息，激勵華爾街在經歷數個交易日震盪後強勁反彈，歐洲股市今...…",
-     "image": "",
-     "url": "https://ec.ltn.com.tw/article/breakingnews/5677453",
+     "url": "https://news.ltn.com.tw/news/world/breakingnews/5677463",
      "source": "自由時報",
-     "published": "2026-12-18T17:45:07+00:00"
+     "published": "2026-12-18T20:21:03+00:00"
     },
     {
-     "title": "Jerusalem Daily: Gaza baby dies from extreme cold",
-     "summary": "A 33-day-old Palestinian baby dies from extreme cold in Gaza.",
+     "title": "「楠梓漢」竟然輸了！ 高雄5大移居熱區重新洗牌",
+     "summary": "「楠梓漢」竟然輸了！當年台積電設廠掀起高雄買房熱潮，網路還出現「楠梓漢」的稱號，如今楠梓卻跌出人口移居前5強，連老市區新興、蛋白區大樹都贏過它。今年上半年由仁武登上「移居王寶」座，而5大移居熱區房價呈現3漲2跌，其中新興區漲幅最大。…",
      "image": "",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/jerusalem-daily-gaza-baby-dies-from-extreme-cold?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-18T17:38:45+00:00"
+     "url": "https://estate.ltn.com.tw/article/29714",
+     "source": "自由時報",
+     "published": "2026-12-18T20:20:00+00:00"
     },
     {
-     "title": "Canada’s top court cites racial profiling in forbidding arbitrary police stops",
-     "summary": "Quebec police had wide latitude to pull over drivers, but court found race played large role in who was stopped Canada ’s top court said on Friday that laws allowing police to arbitrarily stop motoris…",
-     "image": "https://i.guim.co.uk/img/media/9a7d855fc69e741316920971e3b70e7ece2aad10/0_0_4132_3281/master/4132.jpg?width=140&quality=85&auto=format&fit=max&s=81f573b503b52d064bc1aaf9b3dc0aeb",
-     "url": "https://www.theguardian.com/world/2026/dec/18/canada-court-racial-profiling-police",
+     "title": "How tricky will it be to scrap the House of Lords?",
+     "summary": "UK PM Andy Burnham's surprise announcement raises rare royal reaction to political question.",
+     "image": "",
+     "url": "https://www.aljazeera.com/video/inside-story/2026/12/18/how-tricky-will-it-be-to-scrap-the-house-of-lords?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-18T20:08:53+00:00"
+    },
+    {
+     "title": "Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas",
+     "summary": "Israeli Prime Minister Gadi Eisenkot says Israeli troops will stay in Gaza.",
+     "image": "",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-18T20:06:49+00:00"
+    },
+    {
+     "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
+     "summary": "Filimon Ghirmay had sought refuge in the US after fleeing and despite being granted protection against removal, was deported An Eritrean man who sought safety in the United States but was deported to…",
+     "image": "https://i.guim.co.uk/img/media/7ed364a2f3e83f4e855b77a14807ebc4f3a06742/336_0_3363_2691/master/3363.jpg?width=140&quality=85&auto=format&fit=max&s=d19c72aad785e1a8dea0d253c95520d3",
+     "url": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
      "source": "Guardian World",
-     "published": "2026-12-18T17:18:16+00:00"
+     "published": "2026-12-18T20:06:26+00:00"
+    },
+    {
+     "title": "Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal",
+     "summary": "PM says deal will help avert a security vacuum, but rues lack of permanent ceasefire agreement from Israel.",
+     "image": "",
+     "url": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-18T20:06:01+00:00"
+    },
+    {
+     "title": "紐約政要出席梁傑財告別式　民眾追思要求修法",
+     "summary": "在紐約地鐵站遭青少年暴力攻擊身亡的中國移民梁傑財的親屬，今天在布魯克林舉行告別式。紐約州長與市長等政要出席，民眾在殯儀館路旁悼念，要求修改法律與推動族裔正義。 中國移民廚師梁傑財11月25...…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/world/breakingnews/5677462",
+     "source": "自由時報",
+     "published": "2026-12-18T20:00:03+00:00"
+    },
+    {
+     "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+     "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81f2/live/8d272180-fb0b-11f1-a65e-c357c97eeb8b.jpg",
+     "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": "2026-12-18T19:55:02+00:00"
+    },
+    {
+     "title": "Serbia raises death toll from arms factory explosions to 16 people",
+     "summary": "Searches continue as European experts assess whether evacuated residents can safely return home.",
+     "image": "",
+     "url": "https://www.aljazeera.com/news/2026/12/18/serbia-raises-death-toll-from-arms-factory-explosions-to-16-people?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-18T19:47:42+00:00"
+    },
+    {
+     "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+     "summary": "Exclusive: Neel Nanda believes industry is advancing too fast and risks losing ability to monitor how AI models operate I’m resigning from Google DeepMind. We must slow AI development – now A leading…",
+     "image": "https://i.guim.co.uk/img/media/fdf5bbe4cc6fe819c0f9b399a501a2411cc3c174/238_0_3781_3024/master/3781.jpg?width=140&quality=85&auto=format&fit=max&s=5f681b554b09ab626175245ffadae287",
+     "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+     "source": "Guardian Business",
+     "published": "2026-12-18T19:37:05+00:00"
+    },
+    {
+     "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+     "summary": "Flooding caused by the climate phenomenon has also displaced more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 house…",
+     "image": "https://i.guim.co.uk/img/media/fff9b22904fe63977fc7baedd48818fde0425f3a/557_0_5574_4459/master/5574.jpg?width=140&quality=85&auto=format&fit=max&s=69ef1a554613e00e2fc44d16e974d08e",
+     "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+     "source": "Guardian World",
+     "published": "2026-12-18T19:23:13+00:00"
+    },
+    {
+     "title": "《TAIPEI TIMES》 Police killer’s sentence changed to life",
+     "summary": "OFFICER DOWN: A sister of one of the two victims fainted in court after hearing the verdict, while a...…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/focus/breakingnews/5677424",
+     "source": "自由時報",
+     "published": "2026-12-18T19:00:00+00:00"
     },
     {
      "title": "Nasdaq jumps 1% as market comeback continues for a third day: Live updates",
@@ -50,93 +114,53 @@
      "image": "",
      "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html",
      "source": "CNBC Top News",
-     "published": "2026-12-18T17:11:18+00:00"
+     "published": "2026-12-18T18:56:56+00:00"
     },
     {
-     "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-     "summary": "The central bank's famous \"dot plot\" faces an uncertain future.",
+     "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+     "summary": "The Commerce Department has faced criticism over diversion of Nvidia advance chips to China.",
      "image": "",
-     "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+     "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
      "source": "CNBC Top News",
-     "published": "2026-12-18T17:11:02+00:00"
+     "published": "2026-12-18T18:38:32+00:00"
     },
     {
-     "title": "Belgian forgery investigators seize thousands of artworks",
-     "summary": "Investigation focuses on counterfeits of works by Pablo Picasso, Claude Monet and Salvador Dali, among others.",
-     "image": "",
-     "url": "https://www.aljazeera.com/news/2026/12/18/belgian-forgery-investigators-seize-thousands-of-artworks?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-18T17:04:16+00:00"
-    },
-    {
-     "title": "Shootout in Glenville: Uncovered",
-     "summary": "USA: Cleveland students probe a deadly 1968 shootout, uncover racism and injustice, and become activists for truth.",
-     "image": "",
-     "url": "https://www.aljazeera.com/video/featured-documentaries/2026/12/18/shootout-in-glenville-uncovered?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-18T17:00:00+00:00"
-    },
-    {
-     "title": "歐洲民主黨台灣宣言 台灣前途須經台灣人民民主同意",
-     "summary": "歐洲民主黨（EDP）明天（20日）起將率團訪問台灣，他們近日通過「台灣宣言」，反對任何以恫嚇、脅迫或武力片面改變台海現狀的企圖，並強調任何關於台灣前途的決定，若未經台灣人民的民...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/politics/breakingnews/5677089",
-     "source": "自由時報",
-     "published": "2026-12-18T16:40:02+00:00"
-    },
-    {
-     "title": "耶誕週穩接財氣！雨揚：3生肖爽收獎金貴人、2生肖錢包跟著鼓",
-     "summary": "〔娛樂頻道／綜合報導〕最棒耶誕禮來了！2026年進入最後倒數，本週（12/20～12/26）剛好橫跨冬至與耶誕節，歲末氣場交替之際，財運也跟著活絡起來。命理專家雨揚解析最新12生肖運勢，點名「5...…",
-     "image": "",
-     "url": "https://ent.ltn.com.tw/news/breakingnews/5677446",
-     "source": "自由時報",
-     "published": "2026-12-18T16:33:00+00:00"
-    },
-    {
-     "title": "北海道規模7.2地震 日本呼籲未來1週警戒",
-     "summary": "日本北海道東方外海18日晚間9時55分發生規模7.2地震，北海道別海町觀測到最大震度5強。日本氣象廳與防災廳19日凌晨發布「北海道、三陸外海後續地震注意情報」，呼籲北海道、東北及關東地區共7...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/world/breakingnews/5677445",
-     "source": "自由時報",
-     "published": "2026-12-18T16:18:38+00:00"
-    },
-    {
-     "title": "Christmas ‘panic weekend’ shopping expected to hit record £3.6bn in UK",
-     "summary": "Spending forecast to be 4% higher than final weekend before Christmas last year as fashion retailers slash prices Business live – latest updates Traffic on UK roads expected to peak on Friday as Chris…",
-     "image": "https://i.guim.co.uk/img/media/637ce714ab8b2a8eddd2f14ce35e152c485977f6/486_0_2712_2169/master/2712.jpg?width=140&quality=85&auto=format&fit=max&s=c11825d33d03c69b24b80cf1c9649a83",
-     "url": "https://www.theguardian.com/business/2026/dec/18/christmas-panic-weekend-shopping-sales-uk",
-     "source": "Guardian Business",
-     "published": "2026-12-18T16:07:13+00:00"
-    },
-    {
-     "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
-     "summary": "The legislation includes several other SNAP-related provisions, such as allowing recipients to purchase hot rotisserie chickens using their food benefits.",
-     "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5487x3658+0+0/resize/5487x3658!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F17%2F8b%2F1ae6e89644f38796ea6672b7629e%2Fgettyimages-2309933353.jpg",
-     "url": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
-     "source": "NPR News",
-     "published": "2026-12-18T15:53:15+00:00"
-    },
-    {
-     "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
-     "summary": "The provision that makes up part of the 2026 farm bill could slightly lower gasoline costs; it's also a boost for the agricultural sector.",
-     "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4032x3024+0+0/resize/4032x3024!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb0%2Fda%2F41ebdbca4a5e8633033378aace9c%2Fap26344037965924.jpg",
-     "url": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
-     "source": "NPR News",
-     "published": "2026-12-18T15:52:14+00:00"
-    },
-    {
-     "title": "German states back commission to assess possible ban on far-right AfD",
-     "summary": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/92cd/live/c3fc1920-fad6-11f1-9a3b-5d1eca5dc5f4.jpg",
-     "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+     "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+     "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
+     "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
-     "published": "2026-12-18T15:51:58+00:00"
+     "published": "2026-12-18T18:22:59+00:00"
     }
    ]
   },
   "ai": {
    "label": "AI",
    "items": [
+    {
+     "title": "Foxfire is the key to this wooden necklace's green glow",
+     "summary": "Fungi feed on decaying wood and generate chemical reactions that emit a green glow.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/bioluminwood-500x500.jpg",
+     "url": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/",
+     "source": "Ars Technica",
+     "published": "2026-12-18T19:40:03+00:00"
+    },
+    {
+     "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
+     "summary": "DHS will get names of anonymous ICE critics but can’t look until a judge okays it.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2298642711-500x500-1797616219.jpg",
+     "url": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/",
+     "source": "Ars Technica",
+     "published": "2026-12-18T18:41:54+00:00"
+    },
+    {
+     "title": "Anna's Archive Torrent Swarm Triage",
+     "summary": "Article URL: https://project-elyx.github.io/ATor/ Comments URL: https://news.ycombinator.com/item?id=50955002 Points: 461 # Comments: 162",
+     "image": "",
+     "url": "https://project-elyx.github.io/ATor/",
+     "source": "Hacker News Front Page",
+     "published": "2026-12-18T18:06:01+00:00"
+    },
     {
      "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
      "summary": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
@@ -154,24 +178,8 @@
      "published": "2026-12-18T17:45:32+00:00"
     },
     {
-     "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
-     "summary": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
-     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/data-theft-online-500x500.jpg",
-     "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
-     "source": "Ars Technica",
-     "published": "2026-12-18T17:23:52+00:00"
-    },
-    {
-     "title": "Anthropic wants to solve biology. It needs scientists’ help.",
-     "summary": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
-     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2284782020-500x500.jpg",
-     "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-     "source": "Ars Technica",
-     "published": "2026-12-18T17:00:22+00:00"
-    },
-    {
      "title": "Gemini Helium",
-     "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ Comments URL: https://news.ycombinator.com/item?id=50953587 Points: 242 # Comments: 192",
+     "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ Comments URL: https://news.ycombinator.com/item?id=50953587 Points: 425 # Comments: 375",
      "image": "",
      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
      "source": "Hacker News Front Page",
@@ -179,7 +187,7 @@
     },
     {
      "title": "Anthropic's Rattle Language",
-     "summary": "Article URL: https://github.com/anthropics/rattle Comments URL: https://news.ycombinator.com/item?id=50953345 Points: 220 # Comments: 152",
+     "summary": "Article URL: https://github.com/anthropics/rattle Comments URL: https://news.ycombinator.com/item?id=50953345 Points: 388 # Comments: 277",
      "image": "",
      "url": "https://github.com/anthropics/rattle",
      "source": "Hacker News Front Page",
@@ -187,7 +195,7 @@
     },
     {
      "title": "GPT‑Live‑1.2 with full-duplex video",
-     "summary": "Article URL: https://openai.com/index/introducing-gpt-live-1-2/ Comments URL: https://news.ycombinator.com/item?id=50953208 Points: 199 # Comments: 65",
+     "summary": "Article URL: https://openai.com/index/introducing-gpt-live-1-2/ Comments URL: https://news.ycombinator.com/item?id=50953208 Points: 307 # Comments: 132",
      "image": "",
      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
      "source": "Hacker News Front Page",
@@ -216,14 +224,6 @@
      "url": "https://technews.tw/2026/12/19/uranus-neptune-magnetic-poles-drift-decades/",
      "source": "科技新報 TechNews",
      "published": "2026-12-18T16:00:05+00:00"
-    },
-    {
-     "title": "Contabo got pwned. How bad is it? They'd like to know too",
-     "summary": "Article URL: https://chalmovsky.com/posts/contabo Comments URL: https://news.ycombinator.com/item?id=50951711 Points: 210 # Comments: 46",
-     "image": "",
-     "url": "https://chalmovsky.com/posts/contabo",
-     "source": "Hacker News Front Page",
-     "published": "2026-12-18T14:10:45+00:00"
     },
     {
      "title": "瞄準模型合併與效能退化診斷，Appier 三篇論文獲學術會議 ICLR 肯定",
@@ -271,12 +271,100 @@
    "label": "運動",
    "items": [
     {
+     "title": "Use DraftKings promo code to get $150 bonus bets for Indiana vs. BYU, College Football Playoff",
+     "summary": "DraftKings offers $150 in bonus bets, paid within 14 days, after your first $5 wager for college football, NBA betting on Friday",
+     "image": "https://sportshub.cbsistatic.com/i/2026/09/21/58c9328c-818f-4a6b-9b3d-2f7d7296573e/draftkings-150-promo.png",
+     "url": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-indiana-byu-college-football-playoff/",
+     "source": "CBS Sports NBA",
+     "published": "2026-12-18T20:15:01+00:00"
+    },
+    {
+     "title": "The future is now? Breaking down Netflix's £3.1bn World Cup swoop",
+     "summary": "BBC Sport looks at Netflix's £3.1bn deal to show the 2030 and 2034 men's World Cups in the United States.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/850c/live/0ad2b970-fb00-11f1-ab45-c5c33df3b5a5.jpg",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Sport",
+     "published": "2026-12-18T20:14:31+00:00"
+    },
+    {
+     "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Indiana-BYU, College Football Playoff picks",
+     "summary": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for college football, NBA betting on Friday",
+     "image": "https://sportshub.cbsistatic.com/i/2026/09/08/8c9b2f2a-2dd9-45bb-932a-45e8faf837ef/betmgm-promo-code-september-2026.jpg",
+     "url": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-indiana-byu-college-football-playoff-picks/",
+     "source": "CBS Sports NBA",
+     "published": "2026-12-18T20:13:46+00:00"
+    },
+    {
+     "title": "Pacers' Tyrese Haliburton to reportedly miss 'extended period' with left hamstring strain",
+     "summary": "A similar injury sidelined Haliburton for five weeks earlier this season, from late October to early December.",
+     "image": "",
+     "url": "https://sports.yahoo.com/nba/article/pacers-tyrese-haliburton-to-reportedly-miss-extended-period-with-left-hamstring-strain-200617969.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-18T20:05:44+00:00"
+    },
+    {
+     "title": "Use FanDuel promo code to claim $150 bonus bets for Indiana-BYU, College Football Playoff betting on Friday",
+     "summary": "Sign up with the latest FanDuel promo code to get your bonus bets when you wager on the College Football Playoff and more Friday",
+     "image": "https://sportshub.cbsistatic.com/i/2026/12/01/ce2962c8-bdac-4825-a4b8-a72a4798b146/fanduel-200-promo.jpg",
+     "url": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-claim-150-bonus-bets-indiana-byu-college-football-playoff-betting-friday/",
+     "source": "CBS Sports NBA",
+     "published": "2026-12-18T20:05:13+00:00"
+    },
+    {
      "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Indiana vs. BYU, College Football Playoff predictions",
      "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Friday's top games",
      "image": "https://sportshub.cbsistatic.com/i/2026/09/29/a90f0e22-5b54-4b88-8257-901a4e7cd93f/kalshi-promo-code-cbssports55.jpg",
      "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-indiana-byu-college-football-playoff-predictions/",
      "source": "CBS Sports NBA",
-     "published": "2026-12-18T18:00:57+00:00"
+     "published": "2026-12-18T20:00:40+00:00"
+    },
+    {
+     "title": "Showtime Lakers legend reflects on end of Buss era with message for new owners",
+     "summary": "Lakers legend Norm Nixon provides his perspective to the California Post on a variety of topics about the franchise.",
+     "image": "https://media.zenfs.com/en/ny_post_sports_articles_389/ef654c834b38764c7e0de37ab1bf70e5.jpg",
+     "url": "https://sports.yahoo.com/nba/articles/showtime-lakers-legend-reflects-end-195141345.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-18T19:51:41+00:00"
+    },
+    {
+     "title": "Roberto Martínez is polite, pleasant and an uninspiring choice to lead the USMNT",
+     "summary": "The former Belgium and Portugal coach has a high-profile résumé, but there’s little evidence suggesting he’s the best man to take these players to the next level Look, he’s a nice man. Everybody seems…",
+     "image": "https://i.guim.co.uk/img/media/bd34989a071a6597eda10815057459ce8192a38e/0_0_6712_5373/master/6712.jpg?width=140&quality=85&auto=format&fit=max&s=0306990e8e2d9444a53b3af48bf119ec",
+     "url": "https://www.theguardian.com/football/2026/dec/18/roberto-martinez-usmnt-coaching-job",
+     "source": "Guardian Sport",
+     "published": "2026-12-18T19:45:27+00:00"
+    },
+    {
+     "title": "A day later, England show glimpses of new era",
+     "summary": "While England's performance on day one of the first Test against South Africa was typically Bazball, day two hinted at the Joe Root-Stephen Fleming era, says Stephan Shemilt.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d55b/live/7e04e110-fb15-11f1-ba4c-1bc97b323afe.jpg",
+     "url": "https://www.bbc.co.uk/sport/cricket/articles/c6r7g7nrxj5vo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Sport",
+     "published": "2026-12-18T19:41:25+00:00"
+    },
+    {
+     "title": "All-Star Check-in, Aaron Gordon Trade Reaction + Mercury & Sky Offseason Outlook",
+     "summary": "Nekias Duncan and Steve Jones have their first All-Star check-in of the season, analyze the Aaron Gordon trade to the Clippers, and continue their WNBA Offseason Outlook series.",
+     "image": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/tds-gordon-thumb_0105.png",
+     "url": "https://sports.yahoo.com/nba/article/all-star-check-in-aaron-gordon-trade-reaction--mercury--sky-offseason-outlook-191820782.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-18T19:18:20+00:00"
+    },
+    {
+     "title": "Yahoo Perfect 5: Injury pivots Immanuel Quickley, RJ Barrett and Gui Santos lead my Warriors-Raptors lineup",
+     "summary": "Check out fantasy basketball analyst Dan Titus' Perfect 5 lineup for Friday, December 18.",
+     "image": "",
+     "url": "https://sports.yahoo.com/fantasy/article/yahoo-perfect-5-injury-pivots-immanuel-quickley-rj-barrett-and-gui-santos-lead-my-warriors-raptors-lineup-184156874.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-18T18:41:56+00:00"
+    },
+    {
+     "title": "You went to a game with your partner. Now your relationship is a reality TV show",
+     "summary": "In the wake of the Coldplay kiss-cam scandal, sports broadcasters have discovered a rich new source of entertainment in the private lives of fans Here’s some free dating advice: avoid sporting events.…",
+     "image": "https://i.guim.co.uk/img/media/591dd9b8b5a56d1d5af0fc57c61e94942f247703/391_27_1380_1106/master/1380.jpg?width=140&quality=85&auto=format&fit=max&s=851f7f0c78240cc6c5c2baf2422f9ca7",
+     "url": "https://www.theguardian.com/sport/2026/dec/18/sports-tv-viral-couples-kiss-cam-fan-privacy",
+     "source": "Guardian Sport",
+     "published": "2026-12-18T18:30:47+00:00"
     },
     {
      "title": "Nyoni - the teenage midfielder who saved Liverpool a fortune",
@@ -293,94 +381,6 @@
      "url": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss",
      "source": "BBC Sport",
      "published": "2026-12-18T17:00:07+00:00"
-    },
-    {
-     "title": "Football regulator opens investigation into Hull City",
-     "summary": "The independent football regulator begins an investigation into a potential breach of the Football Governance Act at Hull City.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f1b/live/e6f797f0-fafa-11f1-80c4-a99833a66197.jpg",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cj3vgvk9g54zo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Sport",
-     "published": "2026-12-18T16:40:25+00:00"
-    },
-    {
-     "title": "USMNT in final stages of hiring Roberto Martínez as next coach",
-     "summary": "Spaniard has previously led Portugal, Belgium Deal awaiting approval of US Soccer board Mauricio Pochettino left job in November Roberto Martínez is expected to be named the next head coach of the US…",
-     "image": "https://i.guim.co.uk/img/media/6b1f413a1bb1e6c93a534d64188fdfab73bef6ff/558_0_6804_5446/master/6804.jpg?width=140&quality=85&auto=format&fit=max&s=95f55df7de95d2a35531e98679fbafc0",
-     "url": "https://www.theguardian.com/football/2026/dec/18/usmnt-roberto-martinez-coach-hiring",
-     "source": "Guardian Sport",
-     "published": "2026-12-18T16:20:13+00:00"
-    },
-    {
-     "title": "NBA rumors: Joel Embiid dismisses trade rumblings; Cavs insist they won't move Donovan Mitchell, Evan Mobley",
-     "summary": "We're just under two months from the deadline, but the trade market is already heating up",
-     "image": "https://sportshub.cbsistatic.com/i/2026/12/18/8a9a6373-7c2e-4a4e-b00e-dc364f7e51f9/embiid-getty.png",
-     "url": "https://www.cbssports.com/nba/news/nba-rumors-joel-embiid-trade-cavaliers-donovan-mitchell-evan-mobley/",
-     "source": "CBS Sports NBA",
-     "published": "2026-12-18T16:05:33+00:00"
-    },
-    {
-     "title": "Hawks wrap up Western road trip with victory against Nuggets",
-     "summary": "Wrapping up a three-game trip with a victory in Denver",
-     "image": "https://media.zenfs.com/en/sb_nation_articles_115/a7d01d9f4c80a72583637614255840ee.jpg",
-     "url": "https://sports.yahoo.com/nba/articles/hawks-wrap-western-road-trip-160000510.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-18T16:00:00+00:00"
-    },
-    {
-     "title": "Ja Morant pulled off the nastiest move of the NBA season that somehow wasn’t a travel",
-     "summary": "This is clean!",
-     "image": "https://media.zenfs.com/en/sb_nation_articles_115/5fc458c6148c1ade2e015594a9f660b8.png",
-     "url": "https://sports.yahoo.com/nba/articles/ja-morant-pulled-off-nastiest-155442799.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-18T15:54:42+00:00"
-    },
-    {
-     "title": "NBA considering allowing teams to avoid expansion draft with three second-round picks",
-     "summary": "This is a terrible idea.",
-     "image": "",
-     "url": "https://sports.yahoo.com/nba/articles/nba-considering-allowing-teams-avoid-155313668.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-18T15:53:13+00:00"
-    },
-    {
-     "title": "Superb England take charge of first Test in SA",
-     "summary": "England’s new era is given lift-off by a sensational bowling display that hands the tourists complete control of the first Test against South Africa.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4d93/live/063ae2d0-faf5-11f1-80c4-a99833a66197.jpg",
-     "url": "https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Sport",
-     "published": "2026-12-18T15:48:04+00:00"
-    },
-    {
-     "title": "Joel Embiid shuts down rumors he could be dealt from 76ers: 'I'm not getting traded'",
-     "summary": "Embiid wants to remain in Philadelphia and help the 76ers win an NBA title.",
-     "image": "",
-     "url": "https://sports.yahoo.com/nba/article/joel-embiid-shuts-down-rumors-he-could-be-dealt-from-76ers-im-not-getting-traded-154413371.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-18T15:44:13+00:00"
-    },
-    {
-     "title": "What's next for Nuggets, Clippers after Aaron Gordon trade? Why several more deals could be on the horizon",
-     "summary": "Denver is in position to further reshape its roster around Nikola Jokić while the Clippers work to rebuild",
-     "image": "https://sportshub.cbsistatic.com/i/2026/12/18/b45aaf25-257c-423a-9e4d-3458c6233bbe/jokic-imagn.png",
-     "url": "https://www.cbssports.com/nba/news/nuggets-clippers-aaron-gordon-trade-whats-next/",
-     "source": "CBS Sports NBA",
-     "published": "2026-12-18T15:28:59+00:00"
-    },
-    {
-     "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Alabama-Cincinnati, Indiana-BYU, college football",
-     "summary": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for college football, NBA betting on Friday",
-     "image": "https://sportshub.cbsistatic.com/i/2026/09/08/8c9b2f2a-2dd9-45bb-932a-45e8faf837ef/betmgm-promo-code-september-2026.jpg",
-     "url": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-alabama-cincinnati-indiana-byu-college-football/",
-     "source": "CBS Sports NBA",
-     "published": "2026-12-18T15:27:26+00:00"
-    },
-    {
-     "title": "Netflix has no plans to sub-license games to free US broadcasters amid backlash to World Cup paywall",
-     "summary": "Mamdani among politicians to criticize TV rights deal Streamer says matches will air for free in parks, bars Netflix has no plans to sub-license World Cup games to a free-to-air broadcaster despite ca…",
-     "image": "https://i.guim.co.uk/img/media/5797e092a3f5f284efe3d47da95fa32698db9bc5/272_0_2718_2174/master/2718.jpg?width=140&quality=85&auto=format&fit=max&s=abc4d96b2125dcb79264783f2644c0f1",
-     "url": "https://www.theguardian.com/football/2026/dec/18/netflix-fifa-world-cup-paywall-sublicense-tv-rights",
-     "source": "Guardian Sport",
-     "published": "2026-12-18T14:48:32+00:00"
     },
     {
      "title": "NFL playoff race: Bears v Bills is a riveting potential Super Bowl preview",
