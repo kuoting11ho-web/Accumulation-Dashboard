@@ -1,88 +1,96 @@
 {
- "generated": "2026-12-20T17:50:09.535620+00:00",
+ "generated": "2026-12-20T20:11:28.705461+00:00",
  "streams": {
   "world": {
    "label": "世界",
    "items": [
     {
-     "title": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
+     "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
      "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
      "image": "",
      "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
      "source": "CNBC Top News",
-     "published": "2026-12-20T17:39:54+00:00"
+     "published": "2026-12-20T20:06:14+00:00"
     },
     {
-     "title": "美參院通過晶片出口管制法案　眾院料於21日表決",
-     "summary": "在輝達（Nvidia）醜聞發生後，美國參議員今天通過3項旨在加強晶片出口管制的法案，此舉恐遭中國報復，讓美中之間的貿易緊張關係再次升溫。 法新社報導，這項立法也引發華府盟友的疑慮，因為部分...…",
+     "title": "Beirut shooting leaves one person dead after Hezbollah rally",
+     "summary": "Gunfire erupted in Beirut after a mass rally by Hezbollah supporters, leaving one person dead and many others wounded.",
      "image": "",
-     "url": "https://news.ltn.com.tw/news/world/breakingnews/5678846",
-     "source": "自由時報",
-     "published": "2026-12-20T17:36:03+00:00"
-    },
-    {
-     "title": "Trying to reach a goal? Make a breakthrough this year with our newsletter",
-     "summary": "Instead of picking a new resolution this new year, challenge yourself to retry a hobby you quit. Sign up for Life Kit's Guide to Trying Again for tips on how to turn your goal into a lasting habit.",
-     "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2000+0+0/resize/3000x2000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F31%2F9c%2Fbf608b7641f39affce408d082313%2F00-lk-tryagain-promoimage-3000x2000.png",
-     "url": "https://www.npr.org/2026/12/20/g-s1-159191/restart-old-habit-life-kit-guide-trying-again",
-     "source": "NPR News",
-     "published": "2026-12-20T17:02:00+00:00"
-    },
-    {
-     "title": "烏駐美大使成燙手山芋？澤倫斯基頻遭打槍 這人選曾被川普盛讚",
-     "summary": "出任駐美國大使向來被視為外交界最具份量的「肥缺」之一，但烏克蘭總統澤倫斯基（Volodymyr Zelenskyy）近來陷入窘境，難以說服任何一名主要人選接下這項重任。金融時...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/world/breakingnews/5678841",
-     "source": "自由時報",
-     "published": "2026-12-20T17:01:31+00:00"
-    },
-    {
-     "title": "高雄電影館VR體感劇院推7部XR新作 沉浸體驗從藝術到白色恐怖",
-     "summary": "高雄市電影館VR體感劇院即日起推出全新一季沉浸式節目，精選《看見幻貓又何妨》、《遇見冰川那頭鵝》等7部國內外優秀XR作品，帶領觀眾展開一場由外而內的感官探索。 高市電影館...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/life/breakingnews/5678839",
-     "source": "自由時報",
-     "published": "2026-12-20T16:58:05+00:00"
-    },
-    {
-     "title": "黃國昌惱羞嗆王義川「蠢人做蠢事」 翁達瑞批：雙標又俗仔",
-     "summary": "民眾黨立院黨團上週發函台北大學，要求限期交出民進黨立委沈伯洋任教以來相關資料惹議，隨後綠委王義川揚言擬比照白營索資公文，去函白營主席黃國昌等人曾任教的大學索資，讓黃國昌惱羞嗆「怎...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/politics/breakingnews/5678830",
-     "source": "自由時報",
-     "published": "2026-12-20T16:53:41+00:00"
-    },
-    {
-     "title": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
-     "summary": "More than 170 attacks on commercial shipping have been reported in Black Sea and Sea of Azov since July.",
-     "image": "",
-     "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
      "source": "Al Jazeera",
-     "published": "2026-12-20T16:46:28+00:00"
+     "published": "2026-12-20T19:32:57+00:00"
     },
     {
-     "title": "Jordan executes nine convicted of ‘terrorist’ crimes",
-     "summary": "Jordan has executed nine people convicted of terrorism-related crimes.",
+     "title": "Anthropic to block Claude from being used to pretrain new AI models",
+     "summary": "Anthropic has also been closely associated with the AI safety movement since its founding.",
      "image": "",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jordan-executes-nine-convicted-of-terrorist-crimes?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-20T16:39:47+00:00"
+     "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+     "source": "CNBC Top News",
+     "published": "2026-12-20T19:30:58+00:00"
     },
     {
-     "title": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
-     "summary": "Israeli tanks have advanced into the city of Deir el-Balah and targeted Palestinians.",
+     "title": "《TAIPEI TIMES》 Lawmakers seek curbs on altered candidate photos",
+     "summary": "UNRECOGNIZABLE:Election regulations should keep pace with artificial intelligence and candidates hav...…",
      "image": "",
-     "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-20T16:17:54+00:00"
+     "url": "https://news.ltn.com.tw/news/focus/breakingnews/5678796",
+     "source": "自由時報",
+     "published": "2026-12-20T19:00:00+00:00"
     },
     {
-     "title": "Fourth baby dies from severe cold in Gaza",
-     "summary": "NGOs warn that Israel's obstruction of humanitarian aid into Gaza is putting children and families at risk.",
+     "title": "《TAIPEI TIMES》 EU lawmaker calls for peace in Taiwan Strait",
+     "summary": "WORKING TOGETHER: Strengthening Taiwan’s presence in the international community is the right thing ...…",
      "image": "",
-     "url": "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza?traffic_source=rss",
+     "url": "https://news.ltn.com.tw/news/focus/breakingnews/5678798",
+     "source": "自由時報",
+     "published": "2026-12-20T19:00:00+00:00"
+    },
+    {
+     "title": "《TAIPEI TIMES》 China escalates election interference: researcher",
+     "summary": "PRECISION TARGETING: China tailored political messages to specific communities based on demographic ...…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/focus/breakingnews/5678801",
+     "source": "自由時報",
+     "published": "2026-12-20T19:00:00+00:00"
+    },
+    {
+     "title": "《TAIPEI TIMES》 National urban forestation plan being developed",
+     "summary": "By Esme Yeh / Staff reporter The National Land Management Agency yesterday said it would promote ...…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/focus/breakingnews/5678800",
+     "source": "自由時報",
+     "published": "2026-12-20T19:00:00+00:00"
+    },
+    {
+     "title": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
+     "summary": "The arrests coincided with a string of settler attacks across the territory, as France condemns 'acts of terror'.",
+     "image": "",
+     "url": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss",
      "source": "Al Jazeera",
-     "published": "2026-12-20T16:02:09+00:00"
+     "published": "2026-12-20T18:37:44+00:00"
+    },
+    {
+     "title": "Manchester United go bottom of Premier League table after defeat to Arsenal",
+     "summary": "Arsenal beat Manchester United 3-2 for a six-point lead at the top of the league as Pochettino's side sink.",
+     "image": "",
+     "url": "https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-20T18:33:17+00:00"
+    },
+    {
+     "title": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
+     "summary": "Protests in Israel against the new government intensify, with over 7,000 protestors blocking Tel Aviv’s Ayalon highway.",
+     "image": "",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-20T18:25:29+00:00"
+    },
+    {
+     "title": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
+     "summary": "Disney and Marvel's \"Avengers: Doomsday\" and Warner Bros.' \"Dune: Part Three\" boosted the weekend box office to an estimated record of $460.2 million.",
+     "image": "",
+     "url": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html",
+     "source": "CNBC Top News",
+     "published": "2026-12-20T18:18:29+00:00"
     },
     {
      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
@@ -90,7 +98,15 @@
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg",
      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
-     "published": "2026-12-20T15:59:49+00:00"
+     "published": "2026-12-20T17:57:08+00:00"
+    },
+    {
+     "title": "Struggling to restart an old habit? Sign up for Life Kit's Guide to Trying Again",
+     "summary": "Instead of picking a new resolution this new year, challenge yourself to retry a hobby you quit. Sign up for Life Kit's Guide to Trying Again for tips on how to turn your goal into a lasting habit.",
+     "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2000+0+0/resize/3000x2000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F31%2F9c%2Fbf608b7641f39affce408d082313%2F00-lk-tryagain-promoimage-3000x2000.png",
+     "url": "https://www.npr.org/2026/12/20/g-s1-159191/restart-old-habit-life-kit-guide-trying-again",
+     "source": "NPR News",
+     "published": "2026-12-20T17:02:00+00:00"
     },
     {
      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
@@ -115,22 +131,6 @@
      "url": "https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress",
      "source": "NPR News",
      "published": "2026-12-20T15:23:20+00:00"
-    },
-    {
-     "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
-     "summary": "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.",
-     "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2570x1713+0+0/resize/2570x1713!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fda%2Fd3%2F0af0b854425a85af190303c336bd%2Fap26354417616161.jpg",
-     "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
-     "source": "NPR News",
-     "published": "2026-12-20T14:12:40+00:00"
-    },
-    {
-     "title": "How did a doctor banned from practicing medicine in Canada get licensed in Florida?",
-     "summary": "And why does he recommend industrial bleach and antiparasitics to treat Covid, flu and cancer? Viliam “William” Makis lost his medical license in Canada in 2019 and was forbidden this year from referr…",
-     "image": "https://i.guim.co.uk/img/media/a8c5f9a904e050f0a8d929a418e62a19a556967d/460_0_2385_1910/master/2385.jpg?width=140&quality=85&auto=format&fit=max&s=91e36bb18d8bb7dfbe97faa9cd412443",
-     "url": "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida",
-     "source": "Guardian World",
-     "published": "2026-12-20T14:09:17+00:00"
     }
    ]
   },
@@ -139,7 +139,7 @@
    "items": [
     {
      "title": "It's already too late",
-     "summary": "Article URL: https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html Comments URL: https://news.ycombinator.com/item?id=50978627 Points: 249 # Comments: 197",
+     "summary": "Article URL: https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html Comments URL: https://news.ycombinator.com/item?id=50978627 Points: 568 # Comments: 535",
      "image": "",
      "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
      "source": "Hacker News Front Page",
@@ -147,7 +147,7 @@
     },
     {
      "title": "Block Anthropic traffic from your websites",
-     "summary": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 1023 # Comments: 423",
+     "summary": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 1218 # Comments: 510",
      "image": "",
      "url": "https://github.com/LEXUGE/robotic",
      "source": "Hacker News Front Page",
@@ -155,7 +155,7 @@
     },
     {
      "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
-     "summary": "Average global surface air temperature for an entire month was more than 2° Celsius.",
+     "summary": "Average global surface air temperature for an entire month was more than 2° Celsius warmer than in the preindustrial era.",
      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2299705386-500x500.jpg",
      "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
      "source": "Ars Technica",
@@ -163,19 +163,11 @@
     },
     {
      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
-     "summary": "Article URL: https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg Comments URL: https://news.ycombinator.com/item?id=50975635 Points: 417 # Comments: 231",
+     "summary": "Article URL: https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg Comments URL: https://news.ycombinator.com/item?id=50975635 Points: 516 # Comments: 276",
      "image": "",
      "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
      "source": "Hacker News Front Page",
      "published": "2026-12-20T11:13:15+00:00"
-    },
-    {
-     "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
-     "summary": "Article URL: https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388 Comments URL: https://news.ycombinator.com/item?id=50975457 Points: 267 # Comments: 152",
-     "image": "",
-     "url": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
-     "source": "Hacker News Front Page",
-     "published": "2026-12-20T10:44:11+00:00"
     },
     {
      "title": "施崇棠為黃仁勳抱屈：水能載舟，也能覆舟",
@@ -184,6 +176,14 @@
      "url": "https://finance.technews.tw/2026/12/20/asus-jonney-shih-jensen/",
      "source": "科技新報 TechNews",
      "published": "2026-12-20T10:20:08+00:00"
+    },
+    {
+     "title": "40C3 – Schedule Calendar",
+     "summary": "Article URL: https://fahrplan.events.ccc.de/congress/2026/fahrplan/ Comments URL: https://news.ycombinator.com/item?id=50975293 Points: 161 # Comments: 26",
+     "image": "",
+     "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+     "source": "Hacker News Front Page",
+     "published": "2026-12-20T10:20:00+00:00"
     },
     {
      "title": "告別如廁尷尬？GPT‑6.3 Astra 出奇招挑戰廁所難題",
@@ -231,26 +231,74 @@
    "label": "運動",
    "items": [
     {
+     "title": "Ipswich sack manager O'Neil after just six months",
+     "summary": "Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2927/live/85424d60-fcae-11f1-83aa-1be806eb3ef7.jpg",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Sport",
+     "published": "2026-12-20T20:09:38+00:00"
+    },
+    {
+     "title": "NFL week 15: Bengals v Panthers, Browns v Giants, Ravens v Steelers, and more – live",
+     "summary": "NFL updates from the 6pm GMT / 1pm ET kick-offs Bills battle past Bears to clinch AFC East | Mail Graham TOUCHDOWN! Colts 0-7 Titans 10:33, 1st quarter C Ward to E Ayomanor for 10 yards A Szmyt 27 yar…",
+     "image": "https://i.guim.co.uk/img/media/b895a6c4d351451489040dc16807aa29b164b017/165_128_3873_3098/master/3873.jpg?width=140&quality=85&auto=format&fit=max&s=7188783a4f95bf1160e48e3a466a77d2",
+     "url": "https://www.theguardian.com/sport/live/2026/dec/20/nfl-week-15-bengals-v-panthers-browns-v-giants-ravens-v-steelers-and-more-live",
+     "source": "Guardian Sport",
+     "published": "2026-12-20T19:59:22+00:00"
+    },
+    {
+     "title": "Man Utd bottom of the table at Christmas - what does history tell us?",
+     "summary": "Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e9f/live/bc6d3b20-fca3-11f1-b58d-1b7a227a3a13.jpg",
+     "url": "https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Sport",
+     "published": "2026-12-20T18:53:52+00:00"
+    },
+    {
+     "title": "Manchester United bottom of Premier League at Christmas after Arsenal resist barrage",
+     "summary": "Manchester United will be bottom of the table on Christmas Day and history shows that only four teams during the Premier League era have avoided relegation from this desperate position. Yet anybody wh…",
+     "image": "https://i.guim.co.uk/img/media/ba77b225da521223e48d0a793569ed92e8e615a9/72_145_4818_3855/master/4818.jpg?width=140&quality=85&auto=format&fit=max&s=1e0a32cd692bf8cea0ef6061da15f811",
+     "url": "https://www.theguardian.com/football/2026/dec/20/arsenal-manchester-united-premier-league-match-report",
+     "source": "Guardian Sport",
+     "published": "2026-12-20T18:46:41+00:00"
+    },
+    {
+     "title": "Timothee Chalamet apologizes to Tina Fey for Knicks ‘manspreading’ incident during ‘SNL’",
+     "summary": "Timothée Chalamet is getting out his apologies before the end of the year, and he didn’t forget this viral moment with Tina Fey during the Knicks’ playoff run.",
+     "image": "https://media.zenfs.com/en/ny_post_sports_articles_389/ce1627abaab55ab7d0a84ce1209934de.jpg",
+     "url": "https://www.yahoo.com/entertainment/celebrity/articles/timothee-chalamet-apologizes-tina-fey-182056732.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-20T18:20:56+00:00"
+    },
+    {
+     "title": "Spurs make WSL strides as Man Utd seek forward power",
+     "summary": "Tottenham have taken big strides as they close in the Women's Super League's top three - and Manchester United are determined to match them, despite defeat when they met on Sunday.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d417/live/9a938ef0-fc9e-11f1-83aa-1be806eb3ef7.jpg",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cm7003e48ed6o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Sport",
+     "published": "2026-12-20T18:12:52+00:00"
+    },
+    {
      "title": "England still 'miles off' despite SA win - Root",
      "summary": "England captain Joe Root says his team are still “miles off”, despite an impressive victory over South Africa in the first Test in Johannesburg.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/21fb/live/e2c1bfe0-fc8e-11f1-9ed3-398e6ca8259e.jpg",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2aa5/live/18a88420-fca0-11f1-b58d-1b7a227a3a13.jpg",
      "url": "https://www.bbc.co.uk/sport/cricket/articles/cmkggw12wrzpo?at_medium=RSS&at_campaign=rss",
      "source": "BBC Sport",
      "published": "2026-12-20T17:47:56+00:00"
     },
     {
-     "title": "Arsenal v Manchester United: Premier League – live",
-     "summary": "⚽ Premier League updates from the 4.30pm GMT kick-off ⚽ Live scores | Latest table | Follow on TikTok | Mail Scott Let’s illustrate that in another way. This is surreal, bordering on psychedelic. So t…",
-     "image": "https://i.guim.co.uk/img/media/44bf294c8786c5205a2598fa00b8316683f6ac19/214_0_5114_4094/master/5114.jpg?width=140&quality=85&auto=format&fit=max&s=a42b64f1d869d250e5676f0f0b00ac9b",
-     "url": "https://www.theguardian.com/football/live/2026/dec/20/arsenal-v-manchester-united-premier-league-live-score-updates",
-     "source": "Guardian Sport",
-     "published": "2026-12-20T17:35:45+00:00"
-    },
-    {
-     "title": "Week 9 Fantasy Basketball Week Ahead: Luka Dončić is back, and the Bucks' rebuild took a major hit",
+     "title": "Week 9 Fantasy Basketball Week Ahead: Luka Dončić is back; Bucks' rebuild takes a major hit",
      "summary": "Christmas week means Week 9 will have three days with double-digit days and a silent Christmas Eve.",
      "image": "https://media.zenfs.com/en/nbcsports.com/4a9c1ab72e7c8fb76078f54f41433e6f.jpg",
      "url": "https://sports.yahoo.com/fantasy/articles/week-9-fantasy-basketball-week-173000022.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-20T17:30:00+00:00"
+    },
+    {
+     "title": "Rockets prepare for international incident vs. Raptors",
+     "summary": "The Rockets go overseas for an afternoon contest",
+     "image": "https://media.zenfs.com/en/sb_nation_articles_115/10ce023b2741c822f0fe868bf4c38094.jpg",
+     "url": "https://sports.yahoo.com/nba/articles/rockets-prepare-international-incident-vs-173000407.html",
      "source": "Yahoo Sports NBA",
      "published": "2026-12-20T17:30:00+00:00"
     },
@@ -261,30 +309,6 @@
      "url": "https://sports.yahoo.com/nba/articles/one-lakers-best-film-players-172826880.html",
      "source": "Yahoo Sports NBA",
      "published": "2026-12-20T17:28:26+00:00"
-    },
-    {
-     "title": "No Luka Doncic, no problem; Lakers beat Nuggets for fourth straight win",
-     "summary": "No Luka Doncic, no problem for the Lakers in Denver.",
-     "image": "https://media.zenfs.com/en/ny_post_sports_articles_389/78e04d5f50d0c4e6e1bcc141558a9e28.jpg",
-     "url": "https://sports.yahoo.com/nba/articles/no-luka-doncic-no-problem-172322495.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-20T17:23:22+00:00"
-    },
-    {
-     "title": "Lakers ‘passed the test’ with best win of their season without Luka Doncic",
-     "summary": "This was a character-defining win for the Lakers. They were missing Luka Doncic, Matisse Thybulle and Adou Thiero. They were playing on the second night of a back-to-back following a...",
-     "image": "https://media.zenfs.com/en/ny_post_sports_articles_389/b4a598400835672104c8e6cd6b90677e.jpg",
-     "url": "https://sports.yahoo.com/nba/articles/lakers-passed-test-best-win-172113622.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-20T17:21:13+00:00"
-    },
-    {
-     "title": "Scratch golfer Drayton reaches third round on debut",
-     "summary": "Jack Drayton's decision to pursue a career in darts over golf continues to be vindicated with a stunning win over Jeffrey de Graaf to reach the third round of the PDC World Championship.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/12ef/live/c56ebb00-fc8e-11f1-9ed3-398e6ca8259e.jpg",
-     "url": "https://www.bbc.co.uk/sport/darts/articles/cwx22yn6jdzeo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Sport",
-     "published": "2026-12-20T17:16:08+00:00"
     },
     {
      "title": "Antti Niemi, Finnish ice hockey legend and Stanley Cup winner, dies aged 43",
@@ -303,36 +327,12 @@
      "published": "2026-12-20T14:45:10+00:00"
     },
     {
-     "title": "England begin Fleming era with statement win in South Africa",
-     "summary": "England dodge the Johannesburg weather and overcome the resistance of Temba Bavuma to complete a statement win in the first Test against South Africa.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5c3b/live/142cade0-fc7d-11f1-a601-dfcf3c550564.jpg",
-     "url": "https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Sport",
-     "published": "2026-12-20T14:42:37+00:00"
-    },
-    {
-     "title": "Bills battle past Bears to clinch AFC East as Seahawks fight back to clip Eagles",
-     "summary": "Buffalo rally from 14 points down to win 34-28 Bills secure eighth consecutive playoff berth Seahawks boost playoff hopes with 25-17 win Josh Allen threw four touchdown passes and the Bills rallied fr…",
-     "image": "https://i.guim.co.uk/img/media/66c5daf34549ae26ae58e698fef98cde4c1ee44a/269_0_2680_2145/master/2680.jpg?width=140&quality=85&auto=format&fit=max&s=8c4cc99721cc6877408b36e384284f62",
-     "url": "https://www.theguardian.com/sport/2026/dec/20/nfl-roundup-buffalo-bills-chicago-bears-josh-allen-seahawks-eagles",
+     "title": "‘Mom, there’s no way’: why do some pro athletes think the US moon landing was fake?",
+     "summary": "Experts caution against sports teams promoting conspiracy theories as quirky hot takes in an age of misinformation St Louis Blues forward Dylan Holloway recently said his mother “fully believes” in th…",
+     "image": "https://i.guim.co.uk/img/media/278c44d887b119783093b102af5b125c01287157/55_655_1649_1320/master/1649.jpg?width=140&quality=85&auto=format&fit=max&s=8c3983da18ccd45cbacc9b57be8a10e0",
+     "url": "https://www.theguardian.com/us-news/2026/dec/21/sports-athletes-moon-landing-conspiracy-theory",
      "source": "Guardian Sport",
-     "published": "2026-12-20T07:22:29+00:00"
-    },
-    {
-     "title": "US Senate sends landmark college sports overhaul to Trump’s desk",
-     "summary": "Senate votes 71-27 to send legislation to Trump Bill restricts transfers and reins in booster spending International athletes capped at 20% from 2029 The Senate has approved a sweeping overhaul of col…",
-     "image": "https://i.guim.co.uk/img/media/1bb6d87e168d9da2bb51e9901b2d459d92fd5abb/832_0_6723_5379/master/6723.jpg?width=140&quality=85&auto=format&fit=max&s=c21a797a5a2145cd8561b293ff9045b0",
-     "url": "https://www.theguardian.com/sport/2026/dec/20/us-senate-protect-college-sports-act-international-athletes-ncaa",
-     "source": "Guardian Sport",
-     "published": "2026-12-20T07:08:51+00:00"
-    },
-    {
-     "title": "Man Utd's January signings need 'mentality for a relegation battle'",
-     "summary": "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9ea5/live/07ffcdf0-fa3d-11f1-9bf3-3358e77b22d3.jpg",
-     "url": "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Sport",
-     "published": "2026-12-20T06:37:35+00:00"
+     "published": "2026-12-20T13:00:07+00:00"
     },
     {
      "title": "Gary Trent Jr. investigation: Bucks stripped of two first-round picks, fined $15M for circumventing salary cap",
