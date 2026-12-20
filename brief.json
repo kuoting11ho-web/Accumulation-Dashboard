@@ -1,56 +1,112 @@
 {
- "generated": "2026-12-20T15:43:06.395025+00:00",
+ "generated": "2026-12-20T17:50:09.535620+00:00",
  "streams": {
   "world": {
    "label": "世界",
    "items": [
     {
-     "title": "England beat South Africa by 218 runs in first Test to take 1-0 series lead",
-     "summary": "Gus Atkinson takes ⁠⁠4-51 as ⁠⁠England claim a convincing 218-run win over South Africa ⁠⁠on day four of ​the first Test.",
+     "title": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
+     "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
      "image": "",
-     "url": "https://www.aljazeera.com/sports/2026/12/20/england-south-africa-first-test-win-218-runs-gus-atkinson-ollie-robinson?traffic_source=rss",
+     "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+     "source": "CNBC Top News",
+     "published": "2026-12-20T17:39:54+00:00"
+    },
+    {
+     "title": "美參院通過晶片出口管制法案　眾院料於21日表決",
+     "summary": "在輝達（Nvidia）醜聞發生後，美國參議員今天通過3項旨在加強晶片出口管制的法案，此舉恐遭中國報復，讓美中之間的貿易緊張關係再次升溫。 法新社報導，這項立法也引發華府盟友的疑慮，因為部分...…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/world/breakingnews/5678846",
+     "source": "自由時報",
+     "published": "2026-12-20T17:36:03+00:00"
+    },
+    {
+     "title": "Trying to reach a goal? Make a breakthrough this year with our newsletter",
+     "summary": "Instead of picking a new resolution this new year, challenge yourself to retry a hobby you quit. Sign up for Life Kit's Guide to Trying Again for tips on how to turn your goal into a lasting habit.",
+     "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2000+0+0/resize/3000x2000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F31%2F9c%2Fbf608b7641f39affce408d082313%2F00-lk-tryagain-promoimage-3000x2000.png",
+     "url": "https://www.npr.org/2026/12/20/g-s1-159191/restart-old-habit-life-kit-guide-trying-again",
+     "source": "NPR News",
+     "published": "2026-12-20T17:02:00+00:00"
+    },
+    {
+     "title": "烏駐美大使成燙手山芋？澤倫斯基頻遭打槍 這人選曾被川普盛讚",
+     "summary": "出任駐美國大使向來被視為外交界最具份量的「肥缺」之一，但烏克蘭總統澤倫斯基（Volodymyr Zelenskyy）近來陷入窘境，難以說服任何一名主要人選接下這項重任。金融時...…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/world/breakingnews/5678841",
+     "source": "自由時報",
+     "published": "2026-12-20T17:01:31+00:00"
+    },
+    {
+     "title": "高雄電影館VR體感劇院推7部XR新作 沉浸體驗從藝術到白色恐怖",
+     "summary": "高雄市電影館VR體感劇院即日起推出全新一季沉浸式節目，精選《看見幻貓又何妨》、《遇見冰川那頭鵝》等7部國內外優秀XR作品，帶領觀眾展開一場由外而內的感官探索。 高市電影館...…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/life/breakingnews/5678839",
+     "source": "自由時報",
+     "published": "2026-12-20T16:58:05+00:00"
+    },
+    {
+     "title": "黃國昌惱羞嗆王義川「蠢人做蠢事」 翁達瑞批：雙標又俗仔",
+     "summary": "民眾黨立院黨團上週發函台北大學，要求限期交出民進黨立委沈伯洋任教以來相關資料惹議，隨後綠委王義川揚言擬比照白營索資公文，去函白營主席黃國昌等人曾任教的大學索資，讓黃國昌惱羞嗆「怎...…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/politics/breakingnews/5678830",
+     "source": "自由時報",
+     "published": "2026-12-20T16:53:41+00:00"
+    },
+    {
+     "title": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
+     "summary": "More than 170 attacks on commercial shipping have been reported in Black Sea and Sea of Azov since July.",
+     "image": "",
+     "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
      "source": "Al Jazeera",
-     "published": "2026-12-20T15:38:12+00:00"
+     "published": "2026-12-20T16:46:28+00:00"
     },
     {
-     "title": "卑詩台商僑界許新年願望 盼儘速簽署台加貿易協議",
-     "summary": "歲末年終，卑詩省多個台灣社團皆舉辦耶誕新年活動，面對全球經濟動盪，商界和僑界成員都認為台灣和加拿大之間的「貿易合作架構協議」（TCFA）是活絡兩國經濟的強心針。僑胞呼籲一人一信給國會議員，敦...…",
+     "title": "Jordan executes nine convicted of ‘terrorist’ crimes",
+     "summary": "Jordan has executed nine people convicted of terrorism-related crimes.",
      "image": "",
-     "url": "https://ec.ltn.com.tw/article/breakingnews/5678666",
-     "source": "自由時報",
-     "published": "2026-12-20T15:33:14+00:00"
-    },
-    {
-     "title": "中國大學推出「官方翻牆」 實名看Google學術、維基",
-     "summary": "中國的大學正在推廣「國際學術資源訪問通道」，允許師生合規實名瀏覽谷歌學術（Google Scholar）、維基百科等被中國封鎖多年的網站，以解決學術界資訊獲取和國際交流障礙。 Goog...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/world/breakingnews/5678825",
-     "source": "自由時報",
-     "published": "2026-12-20T15:31:33+00:00"
-    },
-    {
-     "title": "2027年中國經濟成長 中國社科院副院長估4.5％至4.6％",
-     "summary": "中國社會科學院副院長李雪松今天在中國經濟年會上表示，預估2027年中國經濟成長率（GDP成長率）4.5%至4.6%，新動能貢獻率超過40%，人工智慧（AI）產業發展方向將向應用端延伸。 ...…",
-     "image": "",
-     "url": "https://ec.ltn.com.tw/article/breakingnews/5678767",
-     "source": "自由時報",
-     "published": "2026-12-20T15:31:09+00:00"
-    },
-    {
-     "title": "打破年齡框架！54歲企業家想娶嫩妻生子 30歲工程師偏愛熟女姊弟戀",
-     "summary": "傳統婚姻觀念多認為「男大女小」，但隨著世代更迭，現代人的擇偶條件逐漸打破年齡框架。桃園市中壢區某婚友社分享近期接觸2名擇偶觀念迥異的男性，一名54歲企業家希望尋找30歲以下女性...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/life/breakingnews/5678823",
-     "source": "自由時報",
-     "published": "2026-12-20T15:29:57+00:00"
-    },
-    {
-     "title": "Cuba warns against US invasion: Will Trump topple its communist government?",
-     "summary": "Cuban President Diaz-Canel says invaders will face ‘hell on earth’ as reports of potential US military action circulate.",
-     "image": "",
-     "url": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government?traffic_source=rss",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jordan-executes-nine-convicted-of-terrorist-crimes?traffic_source=rss",
      "source": "Al Jazeera",
-     "published": "2026-12-20T15:29:28+00:00"
+     "published": "2026-12-20T16:39:47+00:00"
+    },
+    {
+     "title": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
+     "summary": "Israeli tanks have advanced into the city of Deir el-Balah and targeted Palestinians.",
+     "image": "",
+     "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-20T16:17:54+00:00"
+    },
+    {
+     "title": "Fourth baby dies from severe cold in Gaza",
+     "summary": "NGOs warn that Israel's obstruction of humanitarian aid into Gaza is putting children and families at risk.",
+     "image": "",
+     "url": "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-20T16:02:09+00:00"
+    },
+    {
+     "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+     "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg",
+     "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": "2026-12-20T15:59:49+00:00"
+    },
+    {
+     "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+     "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
+     "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": "2026-12-20T15:50:30+00:00"
+    },
+    {
+     "title": "Thousands of Jaguar owners face EV charging limit over battery fire fears",
+     "summary": "Carmaker says some I-Pace models now require software update cutting maximum capacity to 90% due to ‘thermal overload’ risk Thousands of Jaguar owners are being stopped from fully charging their elect…",
+     "image": "https://i.guim.co.uk/img/media/1c12e7f9f101279887c037b65652333940838d79/361_0_4731_3787/master/4731.jpg?width=140&quality=85&auto=format&fit=max&s=b38e19497641d5421ec667dd27e4bd4f",
+     "url": "https://www.theguardian.com/business/2026/dec/20/jaguar-i-pace-ev-car-owners-charging-limit-battery-fire-risk",
+     "source": "Guardian Business",
+     "published": "2026-12-20T15:33:54+00:00"
     },
     {
      "title": "Senate burns the midnight oil in last gasp of 119th Congress",
@@ -59,38 +115,6 @@
      "url": "https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress",
      "source": "NPR News",
      "published": "2026-12-20T15:23:20+00:00"
-    },
-    {
-     "title": "Trump’s Iran dilemma: Is ‘no war, no peace’ working?",
-     "summary": "Analyst Vali Nasr argues that Trump cannot sign a deal with Iran because it would be 'politically costly' at home.",
-     "image": "",
-     "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/20/trumps-iran-dilemma-is-no-war-no-peace-working?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-20T15:16:10+00:00"
-    },
-    {
-     "title": "Rohingya ‘held for ransom’ on uninhabited Thai island",
-     "summary": "Over 100 people from Bangladesh, Myanmar, and ethnic Rohingya, have been found on an uninhabited island in Thailand.",
-     "image": "",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/rohingya-held-for-ransom-on-uninhabited-thai-island?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-20T15:03:17+00:00"
-    },
-    {
-     "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-     "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
-     "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "published": "2026-12-20T14:42:11+00:00"
-    },
-    {
-     "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-     "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg",
-     "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "published": "2026-12-20T14:38:23+00:00"
     },
     {
      "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
@@ -107,30 +131,6 @@
      "url": "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida",
      "source": "Guardian World",
      "published": "2026-12-20T14:09:17+00:00"
-    },
-    {
-     "title": "Who is the Blackburn property tycoon behind Poundland’s rescue?",
-     "summary": "Salim Patel’s Adhan Group has been more low key than rivals the Issa brothers – but the tough dealer has high hopes With his acquisition of Poundland, Salim Patel is being propelled from low-key Black…",
-     "image": "https://i.guim.co.uk/img/media/dfa62be9c22f4e743aef6d0d44df68e95887c86a/0_142_6917_5537/master/6917.jpg?width=140&quality=85&auto=format&fit=max&s=ca85bddb1addf94412afb377936b52ab",
-     "url": "https://www.theguardian.com/business/2026/dec/20/blackburn-property-tycoon-poundland-salim-patel-adhan-group",
-     "source": "Guardian Business",
-     "published": "2026-12-20T14:00:07+00:00"
-    },
-    {
-     "title": "Hezbollah supporters stream into Beirut for anti-government protest",
-     "summary": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies.",
-     "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7842x5228+0+0/resize/7842x5228!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F26%2F8a%2Fcfce4f3242f59b2aa318f796a9ee%2Fap26354332692069.jpg",
-     "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
-     "source": "NPR News",
-     "published": "2026-12-20T13:41:34+00:00"
-    },
-    {
-     "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
-     "summary": "The coalition said the drone struck liquefied petroleum gas company Khazeen in the western Saudi Arabian port city of Jeddah.",
-     "image": "",
-     "url": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
-     "source": "CNBC Top News",
-     "published": "2026-12-20T13:26:34+00:00"
     }
    ]
   },
@@ -138,8 +138,16 @@
    "label": "AI",
    "items": [
     {
+     "title": "It's already too late",
+     "summary": "Article URL: https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html Comments URL: https://news.ycombinator.com/item?id=50978627 Points: 249 # Comments: 197",
+     "image": "",
+     "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+     "source": "Hacker News Front Page",
+     "published": "2026-12-20T16:41:00+00:00"
+    },
+    {
      "title": "Block Anthropic traffic from your websites",
-     "summary": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 643 # Comments: 298",
+     "summary": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 1023 # Comments: 423",
      "image": "",
      "url": "https://github.com/LEXUGE/robotic",
      "source": "Hacker News Front Page",
@@ -155,7 +163,7 @@
     },
     {
      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
-     "summary": "Article URL: https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg Comments URL: https://news.ycombinator.com/item?id=50975635 Points: 299 # Comments: 165",
+     "summary": "Article URL: https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg Comments URL: https://news.ycombinator.com/item?id=50975635 Points: 417 # Comments: 231",
      "image": "",
      "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
      "source": "Hacker News Front Page",
@@ -163,7 +171,7 @@
     },
     {
      "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
-     "summary": "Article URL: https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388 Comments URL: https://news.ycombinator.com/item?id=50975457 Points: 187 # Comments: 99",
+     "summary": "Article URL: https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388 Comments URL: https://news.ycombinator.com/item?id=50975457 Points: 267 # Comments: 152",
      "image": "",
      "url": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
      "source": "Hacker News Front Page",
@@ -192,14 +200,6 @@
      "url": "https://finance.technews.tw/2026/12/20/asus-jonney-shih-ai/",
      "source": "科技新報 TechNews",
      "published": "2026-12-20T10:01:29+00:00"
-    },
-    {
-     "title": "Show HN: A web browser for going down rabbit holes",
-     "summary": "Hey HN! I'm John, the solo dev behind Canvas Browser. I've been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet? After a few months of w…",
-     "image": "",
-     "url": "https://news.ycombinator.com/item?id=50975131",
-     "source": "Hacker News Front Page",
-     "published": "2026-12-20T09:50:06+00:00"
     },
     {
      "title": "AI 伺服器走私疑雲延燒，施崇棠：主動暫停東南亞部分出貨",
@@ -231,20 +231,68 @@
    "label": "運動",
    "items": [
     {
-     "title": "Sunderland v Crystal Palace, Brighton v Ipswich, Nottingham Forest v Everton: Premier League – live",
-     "summary": "⚽ Premier League news from Sunday’s 2pm GMT kick-offs ⚽ Live scores | Latest tables | Follow us on TikTok | Mail Rob Arsenal v Man Utd (4.30pm) On Valentine’s Day 1891, Newton Heath LYR (Lancashire &…",
-     "image": "https://i.guim.co.uk/img/media/7db60ac959a3319b0329b7c8984d98ea24aaf2f9/20_0_3603_2883/master/3603.jpg?width=140&quality=85&auto=format&fit=max&s=165e55a68d4fa7dc76345090c1dccbd7",
-     "url": "https://www.theguardian.com/football/live/2026/dec/20/brighton-ipswich-nottingham-forest-everton-sunderland-crystal-palace-premier-league-live-updates",
-     "source": "Guardian Sport",
-     "published": "2026-12-20T15:28:53+00:00"
+     "title": "England still 'miles off' despite SA win - Root",
+     "summary": "England captain Joe Root says his team are still “miles off”, despite an impressive victory over South Africa in the first Test in Johannesburg.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/21fb/live/e2c1bfe0-fc8e-11f1-9ed3-398e6ca8259e.jpg",
+     "url": "https://www.bbc.co.uk/sport/cricket/articles/cmkggw12wrzpo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Sport",
+     "published": "2026-12-20T17:47:56+00:00"
     },
     {
-     "title": "Has Tribe created selection decision? SA-England player ratings",
-     "summary": "Asa Tribe only came into the England team on the morning of the first Test against South Africa, but two impressive and composed knocks may have given Stephen Fleming and Joe Root a decision to make.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/184a/live/53653d40-fc6b-11f1-b462-6bbda1ac84cb.jpg",
-     "url": "https://www.bbc.co.uk/sport/cricket/articles/cmz773q30djlo?at_medium=RSS&at_campaign=rss",
+     "title": "Arsenal v Manchester United: Premier League – live",
+     "summary": "⚽ Premier League updates from the 4.30pm GMT kick-off ⚽ Live scores | Latest table | Follow on TikTok | Mail Scott Let’s illustrate that in another way. This is surreal, bordering on psychedelic. So t…",
+     "image": "https://i.guim.co.uk/img/media/44bf294c8786c5205a2598fa00b8316683f6ac19/214_0_5114_4094/master/5114.jpg?width=140&quality=85&auto=format&fit=max&s=a42b64f1d869d250e5676f0f0b00ac9b",
+     "url": "https://www.theguardian.com/football/live/2026/dec/20/arsenal-v-manchester-united-premier-league-live-score-updates",
+     "source": "Guardian Sport",
+     "published": "2026-12-20T17:35:45+00:00"
+    },
+    {
+     "title": "Week 9 Fantasy Basketball Week Ahead: Luka Dončić is back, and the Bucks' rebuild took a major hit",
+     "summary": "Christmas week means Week 9 will have three days with double-digit days and a silent Christmas Eve.",
+     "image": "https://media.zenfs.com/en/nbcsports.com/4a9c1ab72e7c8fb76078f54f41433e6f.jpg",
+     "url": "https://sports.yahoo.com/fantasy/articles/week-9-fantasy-basketball-week-173000022.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-20T17:30:00+00:00"
+    },
+    {
+     "title": "One of Lakers’ best ‘film players’ saves the day against Nuggets",
+     "summary": "Jake LaRavia started journaling during the offseason as a way to center himself. He had mental lapses last season. He fell out of the rotation in the playoffs. He wanted...",
+     "image": "https://media.zenfs.com/en/ny_post_sports_articles_389/11ecd983b24e027c10e26c628e096692.jpg",
+     "url": "https://sports.yahoo.com/nba/articles/one-lakers-best-film-players-172826880.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-20T17:28:26+00:00"
+    },
+    {
+     "title": "No Luka Doncic, no problem; Lakers beat Nuggets for fourth straight win",
+     "summary": "No Luka Doncic, no problem for the Lakers in Denver.",
+     "image": "https://media.zenfs.com/en/ny_post_sports_articles_389/78e04d5f50d0c4e6e1bcc141558a9e28.jpg",
+     "url": "https://sports.yahoo.com/nba/articles/no-luka-doncic-no-problem-172322495.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-20T17:23:22+00:00"
+    },
+    {
+     "title": "Lakers ‘passed the test’ with best win of their season without Luka Doncic",
+     "summary": "This was a character-defining win for the Lakers. They were missing Luka Doncic, Matisse Thybulle and Adou Thiero. They were playing on the second night of a back-to-back following a...",
+     "image": "https://media.zenfs.com/en/ny_post_sports_articles_389/b4a598400835672104c8e6cd6b90677e.jpg",
+     "url": "https://sports.yahoo.com/nba/articles/lakers-passed-test-best-win-172113622.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-20T17:21:13+00:00"
+    },
+    {
+     "title": "Scratch golfer Drayton reaches third round on debut",
+     "summary": "Jack Drayton's decision to pursue a career in darts over golf continues to be vindicated with a stunning win over Jeffrey de Graaf to reach the third round of the PDC World Championship.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/12ef/live/c56ebb00-fc8e-11f1-9ed3-398e6ca8259e.jpg",
+     "url": "https://www.bbc.co.uk/sport/darts/articles/cwx22yn6jdzeo?at_medium=RSS&at_campaign=rss",
      "source": "BBC Sport",
-     "published": "2026-12-20T15:04:09+00:00"
+     "published": "2026-12-20T17:16:08+00:00"
+    },
+    {
+     "title": "Antti Niemi, Finnish ice hockey legend and Stanley Cup winner, dies aged 43",
+     "summary": "Niemi became the first Finnish goaltender to win NHL’s Stanley Cup in 2010 when he played for Chicago Antti Niemi, the first Finnish goaltender to win the Stanley Cup, has died at the age of 43. Niemi…",
+     "image": "https://i.guim.co.uk/img/media/adf6117c7db563ae05cd6e015644bf25afc21786/269_0_2693_2154/master/2693.jpg?width=140&quality=85&auto=format&fit=max&s=0f2e82f3586153222215f2a0b52693e1",
+     "url": "https://www.theguardian.com/sport/2026/dec/20/antti-niemi-finnish-ice-hockey-legend-dies-aged-43",
+     "source": "Guardian Sport",
+     "published": "2026-12-20T16:20:46+00:00"
     },
     {
      "title": "The Bucks were mismanaged long before they were caught cheating, and now they need an organizational overhaul",
@@ -261,54 +309,6 @@
      "url": "https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o?at_medium=RSS&at_campaign=rss",
      "source": "BBC Sport",
      "published": "2026-12-20T14:42:37+00:00"
-    },
-    {
-     "title": "Jimmy Haslam's basketball team gets whacked for circumventing salary cap",
-     "summary": "People need to stop saying \"the Browns is the Browns.\"",
-     "image": "",
-     "url": "https://sports.yahoo.com/nba/articles/jimmy-haslams-basketball-team-gets-142024644.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-20T14:20:24+00:00"
-    },
-    {
-     "title": "How many games can Lakers star Luka Dončić miss and remain MVP eligible?",
-     "summary": "Luka Dončić has accumulated accolades and accomplishments during his career, but the Lakers star remains in search of his first NBA MVP award.",
-     "image": "https://media.zenfs.com/en/usa_today_sports_articles_558/187eaba0d841fccb07a91524fa9f6dd7.jpg",
-     "url": "https://sports.yahoo.com/nba/articles/many-games-lakers-star-luka-140031429.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-20T14:00:31+00:00"
-    },
-    {
-     "title": "Cooper Flagg’s Latest Big Game & Milestone",
-     "summary": "Cooper Flagg’s NBA career goes from high point to high point.",
-     "image": "https://media.zenfs.com/en/sb_nation_articles_115/29b926137be602cf1c90c8a07ce732ee.jpg",
-     "url": "https://sports.yahoo.com/nba/articles/cooper-flagg-latest-big-game-133700508.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-20T13:37:00+00:00"
-    },
-    {
-     "title": "Can the Raptors beat Houston and start a new winning streak?",
-     "summary": "The shorthanded Raptors will have their hands full with the red-hot Rockets",
-     "image": "https://media.zenfs.com/en/sb_nation_articles_115/13c8f937d500106b871289b699cb8592.jpg",
-     "url": "https://sports.yahoo.com/nba/articles/raptors-beat-houston-start-winning-130000310.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-20T13:00:00+00:00"
-    },
-    {
-     "title": "Antti Niemi, Finnish ice hockey legend and Stanley Cup winner, dies aged 43",
-     "summary": "Niemi became the first Finnish goaltender to win NHL’s Stanley Cup in 2010 when he played for Chicago Antti Niemi, the first Finnish goaltender to win the Stanley Cup, has died at the age of 43, his j…",
-     "image": "https://i.guim.co.uk/img/media/adf6117c7db563ae05cd6e015644bf25afc21786/269_0_2693_2154/master/2693.jpg?width=140&quality=85&auto=format&fit=max&s=0f2e82f3586153222215f2a0b52693e1",
-     "url": "https://www.theguardian.com/sport/2026/dec/20/antti-niemi-finnish-ice-hockey-legend-dies-aged-43",
-     "source": "Guardian Sport",
-     "published": "2026-12-20T12:55:59+00:00"
-    },
-    {
-     "title": "New Zealand declare to set up thrilling finish v Australia",
-     "summary": "New Zealand are eyeing a famous win against Australia in Adelaide after setting the hosts a target of 351 on the final day of the second Test.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb60/live/e46c1a80-fc4c-11f1-87cf-b1b1af6440af.jpg",
-     "url": "https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Sport",
-     "published": "2026-12-20T09:05:24+00:00"
     },
     {
      "title": "Bills battle past Bears to clinch AFC East as Seahawks fight back to clip Eagles",
