@@ -1,96 +1,128 @@
 {
- "generated": "2026-12-21T21:43:23.335657+00:00",
+ "generated": "2026-12-21T23:06:49.152890+00:00",
  "streams": {
   "world": {
    "label": "世界",
    "items": [
+    {
+     "title": "LTN經濟通》中美汽車大戰 賓士躺著也中槍",
+     "summary": "眾議院通過《2026年聯網車輛安全法案》 〔財經頻道／綜合報導〕美中汽車大戰一觸即發！美國聯邦眾議院12月9日通過一項禁止中國汽車的法案《2026年聯網車輛安全法案》（Connected V...…",
+     "image": "",
+     "url": "https://ec.ltn.com.tw/article/breakingnews/5677844",
+     "source": "自由時報",
+     "published": "2026-12-21T23:00:00+00:00"
+    },
+    {
+     "title": "最美消防員生了  融融喜曬女兒腳丫升格當爸",
+     "summary": "YTR融融去年娶回被稱為「最美消防員」女友Tasha，7月才分享老婆懷孕喜訊，透露是女兒並開心直呼「爽啦」，自認未來會是女兒傻瓜。 融融21日曬出寶寶腳丫子照片感動寫...…",
+     "image": "",
+     "url": "https://ent.ltn.com.tw/news/breakingnews/5679865",
+     "source": "自由時報",
+     "published": "2026-12-21T22:58:44+00:00"
+    },
+    {
+     "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+     "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg",
+     "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": "2026-12-21T22:52:24+00:00"
+    },
+    {
+     "title": "美眾院331比0通過晶片出口管制法案！將送川普簽署 阻技術流向中國",
+     "summary": "美國眾議院21日以331票贊成、0票反對，表決通過晶片出口管制法案。隨著外界對輝達（Nvidia）及其執行長黃仁勳的質疑聲浪升高，美國國會議員的壓力也日益增加，要求加強防堵中國取...…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/world/breakingnews/5679860",
+     "source": "自由時報",
+     "published": "2026-12-21T22:51:46+00:00"
+    },
+    {
+     "title": "賈永婕被爆遛狗亂大便 陳沂酸：驚動董座親回應",
+     "summary": "台北101董座賈永婕被一名自稱曾任其住家物業管理人員爆料，指她經常帶愛犬到社區健身房，卻未清理狗狗排泄物，並進一步公開她的家人及私下交友狀況。 賈永婕21日發文反擊，...…",
+     "image": "",
+     "url": "https://ent.ltn.com.tw/news/breakingnews/5679868",
+     "source": "自由時報",
+     "published": "2026-12-21T22:49:20+00:00"
+    },
+    {
+     "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+     "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbf7/live/f8e39e60-fd6f-11f1-b462-6bbda1ac84cb.jpg",
+     "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": "2026-12-21T22:44:35+00:00"
+    },
+    {
+     "title": "Nike ends lifetime deal with Kevin Durant",
+     "summary": "Nike said it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades.",
+     "image": "",
+     "url": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
+     "source": "CNBC Top News",
+     "published": "2026-12-21T22:39:22+00:00"
+    },
+    {
+     "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
+     "summary": "The legislation clamps down on selling advanced chips to U.S. adversaries, requires location trackers on those chips and restricts the sale of advanced chipmaking equipment.",
+     "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6400x4272+0+0/resize/6400x4272!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa3%2Fd3%2F676c1ab64f06b6911cd10576ec16%2Fgettyimages-2307229531.jpg",
+     "url": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
+     "source": "NPR News",
+     "published": "2026-12-21T22:29:58+00:00"
+    },
+    {
+     "title": "SpaceX launches Starship in bid for first full rocket recovery",
+     "summary": "SpaceX launched its giant Starship rocket, aiming to pull off an unprecedented feat by returning both stages of the spacecraft to their launch site.",
+     "image": "",
+     "url": "https://www.cnbc.com/2026/12/21/spacex-launches-starship-in-bid-for-first-full-rocket-recovery.html",
+     "source": "CNBC Top News",
+     "published": "2026-12-21T22:25:09+00:00"
+    },
     {
      "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
      "summary": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips.",
      "image": "",
      "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
      "source": "CNBC Top News",
-     "published": "2026-12-21T21:37:21+00:00"
+     "published": "2026-12-21T22:08:11+00:00"
     },
     {
-     "title": "太子集團洗錢180億分支被抄了 刑事局逮15嫌 查扣近3千萬",
-     "summary": "〔記者陸運鋒／台北報導〕具資訊工程背景的男子蔡東航、邵煥為 成立奕迪科技公司，涉嫌替太子集團旗下線上博弈「優塔娛樂城」洗錢逾一八〇億元，刑事警察局分析一六五報案資料，逐層追查虛擬貨幣金流，今年七月拘提蔡嫌等十五人送辦，查扣價值近三千萬的現金、泰達幣及名錶等證物。 刑事局調查發現，至少十二名…",
+     "title": "Boat carrying ‘over a dozen migrants’ reaches San Diego beach",
+     "summary": "A boat allegedly carrying “over a dozen migrants” has reached a San Diego beach, where people were seen running.",
      "image": "",
-     "url": "https://news.ltn.com.tw/news/society/paper/1783144",
-     "source": "自由時報",
-     "published": "2026-12-21T21:30:00+00:00"
-    },
-    {
-     "title": "不滿鄭麗文領導路線 國民黨基隆2資深議員退黨",
-     "summary": "〔記者俞肇福／基隆報導〕國民黨六連霸基隆市議員藍敏煌、資深議員蔡旺璉，宣稱不滿國民黨主席鄭麗文的領導風格與政治路線，昨天相繼退黨，未來將以無黨籍服務地方。藍營內部是否掀起「逼宮」鄭麗文下台的骨牌效應，有待觀察。 6連霸藍敏煌：敗選 鄭應扛責 藍敏煌指出，面對國民黨當前的政治路線及領導方向…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/politics/paper/1783146",
-     "source": "自由時報",
-     "published": "2026-12-21T21:30:00+00:00"
-    },
-    {
-     "title": "F-16 BLK70雙座機到了",
-     "summary": "〔記者劉人瑋、黃明堂／台東報導〕終於等到雙座機了！我國向美國採購的新F-16 Block 70戰機，昨天包括兩架單座機編號6730、6734及編號6832首架雙座戰機陸續降落志航基地，為今年度的交機作業畫下完美句點，也令守候多日的軍事迷沸騰。 從10月首批兩架、11月第2批3架，到…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/politics/paper/1783148",
-     "source": "自由時報",
-     "published": "2026-12-21T21:30:00+00:00"
-    },
-    {
-     "title": "企業高薪挖角 鐵道局離職員工 土木工程師占4成／民間開出年薪200萬 交部：積極改善工作環境、福利待遇",
-     "summary": "〔記者黃宜靜／台北報導〕近年來國內重大軌道建設計畫陸續推動，急需人才，但面對民間企業對土木工程師開出年薪二百萬的誘惑，年薪只有百萬元的鐵道局根本留不住人才，每年離職者約四成是土木工程師；交通部鐵道局積極改善工作環境及福利待遇，並祭出花東地區員工每月八千元專案津貼，希望能提升留任意願。 交通部鐵道局…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/life/paper/1783177",
-     "source": "自由時報",
-     "published": "2026-12-21T21:30:00+00:00"
-    },
-    {
-     "title": "Israel orders Palestinians near Jerusalem to demolish their own homes",
-     "summary": "Residents of Anata have until January 7 to tear down homes and businesses they say were built with Palestinian permits.",
-     "image": "",
-     "url": "https://www.aljazeera.com/news/2026/12/21/israel-orders-palestinians-near-jerusalem-to-demolish-their-own-homes?traffic_source=rss",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/boat-carrying-over-a-dozen-migrants-reaches-san-diego-beach?traffic_source=rss",
      "source": "Al Jazeera",
-     "published": "2026-12-21T21:21:22+00:00"
+     "published": "2026-12-21T22:07:32+00:00"
     },
     {
-     "title": "S&P 500 rises for a fourth session as tech stocks extend rally",
-     "summary": "The moves kicked off a holiday-shortened trading week after all the major averages rallied in the final three days of last week.",
+     "title": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
+     "summary": "The new measures would give Congress greater oversight of AI chip exports and require companies to track certain chips.",
      "image": "",
-     "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html",
+     "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-21T21:55:59+00:00"
+    },
+    {
+     "title": "Famine threatens South Sudan as millions face worsening hunger",
+     "summary": "A UN-backed panel warns famine could hit parts of South Sudan by March 2027, as millions face severe hunger.",
+     "image": "",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/famine-threatens-south-sudan-as-millions-face-worsening-hunger?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-21T21:41:29+00:00"
+    },
+    {
+     "title": "Venezuela’s jailed dissidents absent from Christmas celebrations",
+     "summary": "Venezuelan families have marked Christmas with empty chairs for political prisoners still behind bars.",
+     "image": "",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/venezuelas-jailed-dissidents-absent-from-christmas-celebrations?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-21T21:37:11+00:00"
+    },
+    {
+     "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
+     "summary": "Trump Account holders have started to receive the first widespread distribution of SpaceX shares.",
+     "image": "",
+     "url": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
      "source": "CNBC Top News",
-     "published": "2026-12-21T21:20:45+00:00"
-    },
-    {
-     "title": "Four people killed in drone attack on Iraq highway",
-     "summary": "At least four people were killed in a car explosion on a highway in Al-Batha, southern Iraq.",
-     "image": "",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/four-people-killed-in-drone-attack-on-iraq-highway?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-21T21:05:29+00:00"
-    },
-    {
-     "title": "British court sentences man to life for raping ex-wife in Pelicot-like case",
-     "summary": "Joanne Young chose to waive her anonymity, saying she hoped case would encourage other victims to come forward.",
-     "image": "",
-     "url": "https://www.aljazeera.com/news/2026/12/21/british-court-sentences-man-to-life-for-raping-ex-wife-in-pelicot-like-case?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-21T20:59:07+00:00"
-    },
-    {
-     "title": "Anthropic and OpenAI announce new models as safety debate intensifies",
-     "summary": "The new models from the leading AI labs come as Anthropic is facing backlash for new safeguards that it announced last week.",
-     "image": "",
-     "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
-     "source": "CNBC Top News",
-     "published": "2026-12-21T20:57:21+00:00"
-    },
-    {
-     "title": "Egyptian music legend Mohamed Mounir dies at 72",
-     "summary": "El Malik (The King) and Egyptian music legend Mohamed Mounir has died at the age of 72.",
-     "image": "",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/egyptian-music-legend-mohamed-mounir-dies-at-72?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-21T20:50:13+00:00"
+     "published": "2026-12-21T21:04:44+00:00"
     },
     {
      "title": "2026: The images that stayed with us",
@@ -99,38 +131,6 @@
      "url": "https://www.npr.org/sections/the-picture-show/2026/12/21/g-s1-159407/2026-the-images-that-stayed-with-us",
      "source": "NPR News",
      "published": "2026-12-21T20:36:21+00:00"
-    },
-    {
-     "title": "The lawsuits are starting. When could we see more Epstein files?",
-     "summary": "Congress overrode Trump's veto to enact a second Epstein transparency law. That doesn't necessarily mean the Justice Department will disclose more Epstein files soon.",
-     "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3491x2328+0+0/resize/3491x2328!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd9%2F71%2F8dd824014b439f34c603b966d201%2Fgettyimages-2275151946.jpg",
-     "url": "https://www.npr.org/2026/12/21/nx-s1-6088017/epstein-trump-doj-files",
-     "source": "NPR News",
-     "published": "2026-12-21T20:23:58+00:00"
-    },
-    {
-     "title": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
-     "summary": "Jensen Huang tells Nvidia employees 'I will work tirelessly to earn back your trust.' Here's the full letter.",
-     "image": "",
-     "url": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
-     "source": "CNBC Top News",
-     "published": "2026-12-21T20:09:14+00:00"
-    },
-    {
-     "title": "Two polar bears killed in Iceland after rare sighting in country",
-     "summary": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/407e/live/fa308d90-fd6b-11f1-b462-6bbda1ac84cb.jpg",
-     "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "published": "2026-12-21T18:58:37+00:00"
-    },
-    {
-     "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-     "summary": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba3c/live/151e1e70-fd5c-11f1-83aa-1be806eb3ef7.jpg",
-     "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "published": "2026-12-21T18:35:49+00:00"
     }
    ]
   },
@@ -138,12 +138,36 @@
    "label": "AI",
    "items": [
     {
+     "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
+     "summary": "A clever workaround strips AI summaries while preserving useful search tools.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/466864-500x500.png",
+     "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
+     "source": "Ars Technica",
+     "published": "2026-12-21T22:11:56+00:00"
+    },
+    {
+     "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+     "summary": "Developers are turning free data export into shareable cards.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2292059313-500x500-1797888404.jpg",
+     "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+     "source": "Ars Technica",
+     "published": "2026-12-21T21:44:38+00:00"
+    },
+    {
      "title": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
      "summary": "There are some nice set pieces and poignant moments, but the parts never add up to a compelling whole.",
      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/doctordoom19-500x500.jpg",
      "url": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/",
      "source": "Ars Technica",
      "published": "2026-12-21T21:31:05+00:00"
+    },
+    {
+     "title": "Starship Flight 16",
+     "summary": "Article URL: https://www.spacex.com/launches/starship-flight-16 Comments URL: https://news.ycombinator.com/item?id=50997451 Points: 158 # Comments: 51",
+     "image": "",
+     "url": "https://www.spacex.com/launches/starship-flight-16",
+     "source": "Hacker News Front Page",
+     "published": "2026-12-21T21:10:34+00:00"
     },
     {
      "title": "When AI can outthink us, what still makes humans special?",
@@ -154,16 +178,24 @@
      "published": "2026-12-21T21:08:03+00:00"
     },
     {
-     "title": "Robots build solar farms as US solar power growth faces labor shortage",
-     "summary": "One robot can install 600 solar panels per day in tandem with a human coworker.",
-     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Maximo-Solar-Panel-Installation-Aerial-500x500.jpg",
-     "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
-     "source": "Ars Technica",
-     "published": "2026-12-21T20:29:59+00:00"
+     "title": "Don't cancel your subscriptions, open-source your traces",
+     "summary": "Article URL: https://www.jonat.li/writing/share-your-traces Comments URL: https://news.ycombinator.com/item?id=50997088 Points: 334 # Comments: 92",
+     "image": "",
+     "url": "https://www.jonat.li/writing/share-your-traces",
+     "source": "Hacker News Front Page",
+     "published": "2026-12-21T20:45:25+00:00"
+    },
+    {
+     "title": "Upload your agent logs to accelerate open-source LLM research",
+     "summary": "Article URL: https://commontraces.org/ Comments URL: https://news.ycombinator.com/item?id=50996047 Points: 169 # Comments: 23",
+     "image": "",
+     "url": "https://commontraces.org/",
+     "source": "Hacker News Front Page",
+     "published": "2026-12-21T19:52:37+00:00"
     },
     {
      "title": "Opus 5.6 and Sonnet 5.6",
-     "summary": "System card: https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb... Comments URL: https://news.ycombinator.com/item?id=50995718 Points: 625 # Comments: 549",
+     "summary": "System card: https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb... Comments URL: https://news.ycombinator.com/item?id=50995718 Points: 788 # Comments: 873",
      "image": "",
      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
      "source": "Hacker News Front Page",
@@ -176,38 +208,6 @@
      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
      "source": "MIT Tech Review AI",
      "published": "2026-12-21T19:26:41+00:00"
-    },
-    {
-     "title": "Private companies will land astronauts on the Moon. But who's calling the shots?",
-     "summary": "Agency chief highlights the need for NASA to maintain \"command and control\" of lunar operations.",
-     "image": "https://cdn.arstechnica.net/wp-content/uploads/2017/04/13-230-500x500.jpg",
-     "url": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/",
-     "source": "Ars Technica",
-     "published": "2026-12-21T19:11:18+00:00"
-    },
-    {
-     "title": "There's currently no reason to use Fable 5.2 or Opus 5.5",
-     "summary": "Article URL: https://micjm.com/blog/fable-5-2-and-opus-5-5/ Comments URL: https://news.ycombinator.com/item?id=50994244 Points: 521 # Comments: 279",
-     "image": "",
-     "url": "https://micjm.com/blog/fable-5-2-and-opus-5-5/",
-     "source": "Hacker News Front Page",
-     "published": "2026-12-21T18:04:34+00:00"
-    },
-    {
-     "title": "Google Antigravity on Android and iOS",
-     "summary": "Article URL: https://antigravity.google/blog/antigravity-mobile/ Comments URL: https://news.ycombinator.com/item?id=50994007 Points: 242 # Comments: 91",
-     "image": "",
-     "url": "https://antigravity.google/blog/antigravity-mobile/",
-     "source": "Hacker News Front Page",
-     "published": "2026-12-21T17:48:14+00:00"
-    },
-    {
-     "title": "Pi Roam",
-     "summary": "Article URL: https://pi.dev/roam Comments URL: https://news.ycombinator.com/item?id=50993391 Points: 540 # Comments: 162",
-     "image": "",
-     "url": "https://pi.dev/roam",
-     "source": "Hacker News Front Page",
-     "published": "2026-12-21T17:05:56+00:00"
     },
     {
      "title": "NASA 影像揭露火星冰層上的近乎完美圓洞",
@@ -271,20 +271,60 @@
    "label": "運動",
    "items": [
     {
-     "title": "Chelsea v Aston Villa: Premier League – live",
-     "summary": "⚽️ Premier League updates from the 8pm GMT kick-off ⚽️ How they stand | Follow us on Instagram | Mail Scott Unai Emery talks to Sky Sports. “Good evening … we are building the team … trying to get our…",
-     "image": "https://i.guim.co.uk/img/media/e54398c2f9104f2efb7cd852a780aae9ca953726/460_192_2307_1845/master/2307.jpg?width=140&quality=85&auto=format&fit=max&s=d25965ff7c8f02168ea771d831051860",
-     "url": "https://www.theguardian.com/football/live/2026/dec/21/chelsea-v-aston-villa-premier-league-live-score-updates",
-     "source": "Guardian Sport",
-     "published": "2026-12-21T21:33:40+00:00"
+     "title": "Nike terminates partnership with Kevin Durant",
+     "summary": "Nike abruptly terminated its relationship with Houston Rockets star forward Kevin Durant after nearly 20 years, reportedly over a breach of contract.",
+     "image": "",
+     "url": "https://sports.yahoo.com/sports-business/articles/nike-terminates-partnership-kevin-durant-225241557.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-21T22:52:41+00:00"
     },
     {
-     "title": "NBA trade rumors 2026-27: Latest on market for Anthony Davis, Naz Reid wants to stay in Charlotte",
-     "summary": "Also there is talk of what the Knicks might do, and the Cavaliers reportedly plan to do very little.",
-     "image": "",
-     "url": "https://sports.yahoo.com/nba/articles/nba-trade-rumors-2026-27-211829073.html",
+     "title": "Alysson double helps 10-man Villa beat Chelsea to extend unbeaten run",
+     "summary": "Alysson scores twice as 10-man Aston Villa extend their unbeaten run to 12 Premier League games with victory over Chelsea in a dramatic match at Stamford Bridge.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6d2e/live/3f08df20-fd90-11f1-857b-116d6e26972c.jpg",
+     "url": "https://www.bbc.co.uk/sport/football/videos/cxj05vve9lr1o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Sport",
+     "published": "2026-12-21T22:52:40+00:00"
+    },
+    {
+     "title": "Jalen Brunson gets shot in ailing wrist ahead of first DNP of season",
+     "summary": "Jalen Brunson received a cortisone shot to relieve the discomfort in his surgically repaired shooting wrist, The Post has learned.",
+     "image": "https://media.zenfs.com/en/ny_post_sports_articles_389/6fdfe4c5f61ffcdc11d9f75678da1c7a.jpg",
+     "url": "https://sports.yahoo.com/nba/articles/jalen-brunson-gets-shot-ailing-224600307.html",
      "source": "Yahoo Sports NBA",
-     "published": "2026-12-21T21:18:29+00:00"
+     "published": "2026-12-21T22:46:00+00:00"
+    },
+    {
+     "title": "Nike dumps Kevin Durant after 19 years in surprising move",
+     "summary": "Nike's latest drop set the internet ablaze on Monday -- and it wasn't about a new shoe.",
+     "image": "https://media.zenfs.com/en/ny_post_sports_articles_389/59273f2f8b43fee4fe3b5c98d6c2a959.jpg",
+     "url": "https://sports.yahoo.com/nba/articles/nike-cuts-ties-kevin-durant-222423189.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-21T22:24:23+00:00"
+    },
+    {
+     "title": "Lakers’ Austin Reaves does something for first time in NBA career",
+     "summary": "Austin Reaves led the Lakers to a perfect week.",
+     "image": "https://media.zenfs.com/en/ny_post_sports_articles_389/cb28a941e2ac47712dd4b2133f178a5e.jpg",
+     "url": "https://sports.yahoo.com/nba/articles/lakers-austin-reaves-does-something-221402351.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-21T22:14:02+00:00"
+    },
+    {
+     "title": "Alysson’s double punishes Chelsea before red-card chaos engulfs Aston Villa",
+     "summary": "Emiliano Martínez was not at his most diplomatic when he said the weather in Birmingham reminded him of a cemetery, but there is plenty of life in his old side. This was Unai Emery’s Aston Villa at th…",
+     "image": "https://i.guim.co.uk/img/media/686fe6bf51ab2a80416ca11faea6ce2a8722a5b8/629_161_3465_2773/master/3465.jpg?width=140&quality=85&auto=format&fit=max&s=fbe9af5da99fc3ae0afee53c16f41456",
+     "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-aston-villa-premier-league-match-report",
+     "source": "Guardian Sport",
+     "published": "2026-12-21T22:00:56+00:00"
+    },
+    {
+     "title": "Self, 17, wins thriller to reach round three",
+     "summary": "Archie Self got the better of Joe Hunt as the 17-year-old marched on to round three of the PDC World Championship.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9428/live/c88122e0-fd85-11f1-aeb1-83db637bfd35.jpg",
+     "url": "https://www.bbc.co.uk/sport/darts/articles/ck4ggl3r5209o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Sport",
+     "published": "2026-12-21T21:47:23+00:00"
     },
     {
      "title": "Man City appeal hearing concludes with outcome expected in January",
@@ -295,36 +335,12 @@
      "published": "2026-12-21T21:09:37+00:00"
     },
     {
-     "title": "Fanatics Sportsbook Promo Code YAHOO26: Up to $1,000 + Monday Patriots at Chiefs Picks",
-     "summary": "Use the Fanatics Sportsbook promo code YAHOO26 to get up to $1000 matched in FanCash, and bet the under in Monday's Patriots at Chiefs game.",
-     "image": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/fanatics-banner-cta-121026_5592.jpg",
-     "url": "https://sports.yahoo.com/betting/promos/article/fanatics-sportsbook-promo-code-yahoo26-up-to-1000--monday-patriots-at-chiefs-picks-210000520.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-21T21:00:00+00:00"
-    },
-    {
-     "title": "Brutal injury wave, Denver’s ugly debut & the NBA’s newsy weekend with Andrew Sharp",
-     "summary": "Kevin O’Connor and Andrew Sharp recap the biggest NBA news from the weekend.",
-     "image": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/1221-koc-thumb-copy_8015.png",
-     "url": "https://sports.yahoo.com/nba/article/brutal-injury-wave-denvers-ugly-debut--the-nbas-newsy-weekend-with-andrew-sharp-203553206.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-21T20:35:53+00:00"
-    },
-    {
      "title": "Today's top games to watch, best bets, odds: Patriots vs. Chiefs on MNF, Kings vs. Magic and more",
      "summary": "Find best bets and props for the biggest games in sports on Monday from the SportsLine Projection Model and top CBS Sports experts",
      "image": "https://sportshub.cbsistatic.com/i/2026/12/02/41b239f2-0ec8-4cee-a5a9-f63819af1dc7/patrick-mahomes-kansas-city-chiefs-imagn-images.jpg",
      "url": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-patriots-vs-chiefs-on-mnf-kings-vs-magic-and-more/",
      "source": "CBS Sports NBA",
      "published": "2026-12-21T20:30:18+00:00"
-    },
-    {
-     "title": "San Antonio to rest Victor Wembanyama against Bucks on Monday night",
-     "summary": "The Spurs need to get their big man some rest and that comes on Monday against the struggling Bucks.",
-     "image": "",
-     "url": "https://sports.yahoo.com/nba/articles/san-antonio-rest-victor-wembanyama-201835507.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-21T20:18:35+00:00"
     },
     {
      "title": "Roberto Martínez has a chance to write the USMNT’s next chapter – and rewrite his own legacy | Jeff Rueter",
@@ -351,14 +367,6 @@
      "published": "2026-12-21T16:06:50+00:00"
     },
     {
-     "title": "'She's world-class' - Greaves' stock continues to rise",
-     "summary": "Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1810/live/d9864300-fd4d-11f1-846a-eb263a05727a.jpg",
-     "url": "https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Sport",
-     "published": "2026-12-21T15:59:04+00:00"
-    },
-    {
      "title": "In aftermath of the Gary Trent Jr. scandal, Bucks fans stuck wondering what's left -- and if it was worth it",
      "summary": "As punishment for circumventing the salary cap, the Bucks lost two first-round picks amid other fines",
      "image": "https://sportshub.cbsistatic.com/i/2026/12/21/cdfa6edc-c513-47a3-b751-0dc89c006372/trent-imagn.png",
@@ -381,14 +389,6 @@
      "url": "https://www.theguardian.com/sport/2026/dec/21/protect-college-sports-act-ncaa-athletes-rights-pay-transfers",
      "source": "Guardian Sport",
      "published": "2026-12-21T13:00:37+00:00"
-    },
-    {
-     "title": "'People expected us to get smashed' - Atkinson on 'huge' win",
-     "summary": "Gus Atkinson says England's win in the first Test against South Africa is \"huge\" after some had expected the tourists to get \"smashed\" in Johannesburg.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0418/live/f1c66c50-fd2b-11f1-92be-130b135e015a.jpg",
-     "url": "https://www.bbc.co.uk/sport/cricket/articles/c39wwjej42jjo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Sport",
-     "published": "2026-12-21T12:00:06+00:00"
     },
     {
      "title": "The miserable, Sisyphean Steelers are holding NFL fans hostage",
