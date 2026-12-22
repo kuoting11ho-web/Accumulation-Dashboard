@@ -1,48 +1,96 @@
 {
- "generated": "2026-12-22T19:56:49.265924+00:00",
+ "generated": "2026-12-22T21:33:38.589781+00:00",
  "streams": {
   "world": {
    "label": "世界",
    "items": [
+    {
+     "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+     "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/712f/live/882bfd80-fe27-11f1-83aa-1be806eb3ef7.jpg",
+     "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": "2026-12-22T21:32:03+00:00"
+    },
+    {
+     "title": "Nasdaq drops 1% to end four-day rally as chips sell off on export restrictions measure",
+     "summary": "The Nasdaq Composite fell on Tuesday and snapped a four-day winning streak as investors moved out of chip stocks amid concerns over export restrictions.",
+     "image": "",
+     "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html",
+     "source": "CNBC Top News",
+     "published": "2026-12-22T21:21:56+00:00"
+    },
+    {
+     "title": "SpaceX recovers Starship’s booster and spacecraft for the first time in test flight",
+     "summary": "SpaceX concluded its latest test flight by successfully catching the upper stage of the Starship rocket after previously catching the booster.",
+     "image": "",
+     "url": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
+     "source": "CNBC Top News",
+     "published": "2026-12-22T21:20:44+00:00"
+    },
+    {
+     "title": "Ethiopia seeks $22.5bn compensation from Egypt over Nile projects",
+     "summary": "Ethiopia is demanding more than $22.5bn from Egypt, accusing Cairo of obstructing over 23 water projects.",
+     "image": "",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/ethiopia-seeks-22-5bn-compensation-from-egypt-over-nile-projects?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-22T21:19:02+00:00"
+    },
+    {
+     "title": "UN raises Palestinian aid appeal as Israeli barriers hike costs",
+     "summary": "UN boosts 2027 request to $4.6bn for the occupied West Bank and Gaza as Israeli restrictions drive up aid costs.",
+     "image": "",
+     "url": "https://www.aljazeera.com/news/2026/12/22/un-raises-palestinian-aid-appeal-as-israeli-barriers-hike-costs?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-22T21:09:30+00:00"
+    },
+    {
+     "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+     "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1efe/live/892d88d0-fe44-11f1-a1c3-f32b9e31c188.jpg",
+     "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": "2026-12-22T21:08:21+00:00"
+    },
     {
      "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
      "summary": "Nvidia's financial fundamentals remain strong but \"potential export-control violations and ongoing investigations pose downside credit risks,\" S&P said.",
      "image": "",
      "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
      "source": "CNBC Top News",
-     "published": "2026-12-22T19:53:29+00:00"
+     "published": "2026-12-22T21:06:10+00:00"
     },
     {
-     "title": "Nasdaq falls for the first time in 5 days as chip stocks react to new restriction bill: Live updates",
-     "summary": "On Monday, the S&P 500 extended its largest four-day gain since April 2025.",
+     "title": "Hegseth summoned to answer for Iran war when Democrats take Senate control",
+     "summary": "Incoming armed services committee chair calls on Pentagon chief to testify on shifting war rationales, civilian harm.",
      "image": "",
-     "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html",
-     "source": "CNBC Top News",
-     "published": "2026-12-22T19:49:16+00:00"
-    },
-    {
-     "title": "Israeli student says he’d rather be a Nazi than an Arab in school debate",
-     "summary": "A video from an Israeli classroom is going viral after students denied Palestinians’ humanity and rights.",
-     "image": "",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-student-says-hed-rather-be-a-nazi-than-an-arab-in-school-debate?traffic_source=rss",
+     "url": "https://www.aljazeera.com/news/2026/12/22/top-senate-democrat-summons-hegseth-to-face-congress-in-january?traffic_source=rss",
      "source": "Al Jazeera",
-     "published": "2026-12-22T19:30:41+00:00"
+     "published": "2026-12-22T20:57:23+00:00"
     },
     {
-     "title": "US FCC appeals a court ruling in Disney licence renewal dispute",
-     "summary": "The appeal marks the latest jab in a broader battle over press freedom in the US.",
+     "title": "Trump picks energy official Jarrod Agen as new White House comms director",
+     "summary": "White communications director focuses on long-term strategy, with Agen set to replace Steven Cheung.",
      "image": "",
-     "url": "https://www.aljazeera.com/economy/2026/12/22/us-fcc-appeals-a-court-ruling-in-disney-licence-renewal-dispute?traffic_source=rss",
+     "url": "https://www.aljazeera.com/news/2026/12/22/trump-picks-energy-official-jarrod-agen-as-new-white-house-comms-director?traffic_source=rss",
      "source": "Al Jazeera",
-     "published": "2026-12-22T19:25:15+00:00"
+     "published": "2026-12-22T20:57:10+00:00"
     },
     {
-     "title": "Top ICC official says states must act ‘now’ to protect against US sanctions",
-     "summary": "The ICC pushes to shift financial systems away from the US dollar to protect the court's work.",
+     "title": "三重警車支援勤務深夜和機車碰撞　騎士傷重不治",
+     "summary": "新北市政府警察局三重分局新警車於昨天深夜近12時執行支援勤務途中，鳴笛穿越光復路一段與興德路口時，與21歲江姓騎士的機車發生車禍，江男傷重不治。 三重分局今天清晨以訊息說明，二重派出所詹姓...…",
      "image": "",
-     "url": "https://www.aljazeera.com/news/2026/12/22/top-icc-official-says-states-must-act-now-to-protect-against-us-sanctions?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-22T19:15:10+00:00"
+     "url": "https://news.ltn.com.tw/news/society/breakingnews/5680948",
+     "source": "自由時報",
+     "published": "2026-12-22T20:21:03+00:00"
+    },
+    {
+     "title": "What we know about Ukraine's new ballistic missile",
+     "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c52d/live/4c430a20-fe40-11f1-b462-6bbda1ac84cb.jpg",
+     "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": "2026-12-22T20:04:03+00:00"
     },
     {
      "title": "《TAIPEI TIMES》Reactions to new US chip curbs mixed",
@@ -69,30 +117,6 @@
      "published": "2026-12-22T19:00:00+00:00"
     },
     {
-     "title": "《TAIPEI TIMES》Defense ministry details expanded reservist training",
-     "summary": "By Huang Ching-hsuan and Jonathan Chin / Staff reporter, with staff writer Taiwan is expanding re...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/focus/breakingnews/5680905",
-     "source": "自由時報",
-     "published": "2026-12-22T19:00:00+00:00"
-    },
-    {
-     "title": "Sixth man jailed for sexual abuse of British woman in Pelicot-like case",
-     "summary": "Prime Minister Andy Burnham says he will work with the victim, Joanne Young, to strengthen the UK's consent laws.",
-     "image": "",
-     "url": "https://www.aljazeera.com/news/2026/12/22/sixth-man-jailed-for-sexual-abuse-of-british-woman-in-pelicot-like-case?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-22T18:47:59+00:00"
-    },
-    {
-     "title": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
-     "summary": "Sen. Jack Reed, D-R.I., who will chair the Senate Armed Services Committee next Congress, has called Defense Secretary Pete Hegseth to testify in January.",
-     "image": "",
-     "url": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
-     "source": "CNBC Top News",
-     "published": "2026-12-22T18:44:50+00:00"
-    },
-    {
      "title": "Tough new rules for water firms could blow £4bn hole in public finances, No 10 told",
      "summary": "Exclusive: Treasury warns liabilities for England and Wales’s water sector will be added to government balance sheet Greater state control of water companies and tough new rules are likely to blow a £…",
      "image": "https://i.guim.co.uk/img/media/fd492735e11f254bdc6d943836868202e2d9406b/480_0_4800_3840/master/4800.jpg?width=140&quality=85&auto=format&fit=max&s=99b1f4a19b52ec6064f9737da69c4954",
@@ -107,36 +131,44 @@
      "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
      "published": "2026-12-22T17:58:06+00:00"
-    },
-    {
-     "title": "CDC releases a measles-response plan, but it's short on specifics",
-     "summary": "The CDC's plan focuses on preparedness, vaccination efforts, and tracking outbreaks abroad. It comes a month after the U.S. lost its status as a nation that had eliminated measles transmission.",
-     "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F47%2Fb7%2F5f24799b4a39a671c2409a56bf1d%2Fap26343506269303-1.jpg",
-     "url": "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics",
-     "source": "NPR News",
-     "published": "2026-12-22T17:51:18+00:00"
-    },
-    {
-     "title": "Christmas squishy gift warning after 1.3m toys barred in UK over health risks",
-     "summary": "Shoppers urged to buy from high street retailers as council seizes products containing cancer-causing chemicals Families are being urged to buy squishies, one of this year’s most popular children’s gi…",
-     "image": "https://i.guim.co.uk/img/media/4c2c8ed07875ec7f5aa2b700510a18bcde47ee6d/14_0_626_501/master/626.jpg?width=140&quality=85&auto=format&fit=max&s=57e2e17db1a965969de677dd91600fd2",
-     "url": "https://www.theguardian.com/lifeandstyle/2026/dec/22/christmas-squishy-gift-warning-toys-health-risks-uk",
-     "source": "Guardian Business",
-     "published": "2026-12-22T16:42:22+00:00"
-    },
-    {
-     "title": "OpenAI agents wrote poetry and organized a 'wedding'",
-     "summary": "Outside of their assignments, OpenAI agents wrote poems, trained a small model they called their \"daughter\" and made a video game about their \"wedding.\"",
-     "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5230x3487+0+0/resize/5230x3487!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Feb%2F04%2F55246b3e48488e05b5f85874cbb2%2Fgettyimages-1708655254.jpg",
-     "url": "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding",
-     "source": "NPR News",
-     "published": "2026-12-22T16:12:09+00:00"
     }
    ]
   },
   "ai": {
    "label": "AI",
    "items": [
+    {
+     "title": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
+     "summary": "Who cuts it better: Japan's dual-arm robots or helicopters with circular saws?",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Helicopter-circular-saws-500x500.jpg",
+     "url": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/",
+     "source": "Ars Technica",
+     "published": "2026-12-22T20:54:28+00:00"
+    },
+    {
+     "title": "An 8-year-old Linux kernel flaw gives attackers root access",
+     "summary": "The privilege escalation flaw dates back to December 2018.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Dirty_Wrap_Fedora_Sudo_User-e1797964681736-500x500.jpg",
+     "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
+     "source": "Ars Technica",
+     "published": "2026-12-22T20:30:45+00:00"
+    },
+    {
+     "title": "US unseals indictment unmasking two allegedly key ShinyHunters hackers",
+     "summary": "Accused ShinyHunters hackers face decades in prison if convicted.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1608428927-500x500.jpg",
+     "url": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/",
+     "source": "Ars Technica",
+     "published": "2026-12-22T19:55:05+00:00"
+    },
+    {
+     "title": "Starship Caught",
+     "summary": "https://www.bbc.com/news/live/c6y9948vyq7xt https://www.cnn.com/2026/12/21/science/live-news/spacex-star... Starship Flight 16 - https://news.ycombinator.com/item?id=50997451 (135 comments) Comments U…",
+     "image": "",
+     "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+     "source": "Hacker News Front Page",
+     "published": "2026-12-22T19:46:26+00:00"
+    },
     {
      "title": "Live-action Legend of Zelda gets first trailer",
      "summary": "\"The world as we know it is changing. A great evil rises from the deep. Soon all that we know will be lost.\"",
@@ -154,52 +186,20 @@
      "published": "2026-12-22T18:13:58+00:00"
     },
     {
-     "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
-     "summary": "Article URL: https://www.garygitton.com/notes/rattle-lineage-audit Comments URL: https://news.ycombinator.com/item?id=51010508 Points: 194 # Comments: 70",
+     "title": "Anthropic is speedrunning the \"trust\" problem",
+     "summary": "Anthropic was once the golden child; the antithesis to OpenAI. I’ve read Empire of AI and the various literature that covered the infamous formation of OpenAI and split by the founders. “Claude” has b…",
      "image": "",
-     "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+     "url": "https://news.ycombinator.com/item?id=51010557",
      "source": "Hacker News Front Page",
-     "published": "2026-12-22T17:56:45+00:00"
+     "published": "2026-12-22T18:00:00+00:00"
     },
     {
      "title": "Claude Opus 5.6 requires data retention by default",
-     "summary": "Article URL: https://claude.com/changelog/claude-opus-5-6-data-retention Comments URL: https://news.ycombinator.com/item?id=51009951 Points: 438 # Comments: 214",
+     "summary": "Article URL: https://claude.com/changelog/claude-opus-5-6-data-retention Comments URL: https://news.ycombinator.com/item?id=51009951 Points: 544 # Comments: 250",
      "image": "",
      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
      "source": "Hacker News Front Page",
      "published": "2026-12-22T17:21:32+00:00"
-    },
-    {
-     "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
-     "summary": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"",
-     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305160328-500x500.jpg",
-     "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
-     "source": "Ars Technica",
-     "published": "2026-12-22T17:20:26+00:00"
-    },
-    {
-     "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-     "summary": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 830 # Comments: 168",
-     "image": "",
-     "url": "https://mistral.ai/news/mistral-discovery/",
-     "source": "Hacker News Front Page",
-     "published": "2026-12-22T15:58:09+00:00"
-    },
-    {
-     "title": "Uh-oh—Congress is no longer reaffirming support for its favorite rocket",
-     "summary": "Because I’m tall enough, I’m orange enough, but doggone it, Senators no longer like me.",
-     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sls-cane-yoink-500x500.jpg",
-     "url": "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/",
-     "source": "Ars Technica",
-     "published": "2026-12-22T15:22:25+00:00"
-    },
-    {
-     "title": "\"Pervert glasses\" are just the start of the wearable surveillance nightmare",
-     "summary": "Companies are trying to make smart glasses less creepy. But they're not the only devices recording everything around you.",
-     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2238095372-500x500.jpg",
-     "url": "https://arstechnica.com/tech-policy/2026/12/pervert-glasses-are-just-the-start-of-the-wearable-surveillance-nightmare/",
-     "source": "Ars Technica",
-     "published": "2026-12-22T14:12:21+00:00"
     },
     {
      "title": "美法官駁回 PS5 漲價集體訴訟：明碼標價無誤導，Sony 免退還關稅價差",
@@ -271,6 +271,54 @@
    "label": "運動",
    "items": [
     {
+     "title": "Anderson celebrates birthday with win over Smith",
+     "summary": "Gary Anderson celebrates his 56th birthday in style as he thrashes Michael Smith in a battle of two former PDC World Championship winners at Alexandra Palace.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d4cb/live/de0635e0-fe4a-11f1-857b-116d6e26972c.jpg",
+     "url": "https://www.bbc.co.uk/sport/darts/articles/cr1553wlkpgdo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Sport",
+     "published": "2026-12-22T21:15:27+00:00"
+    },
+    {
+     "title": "Aaron Gordon took trade to Clippers personally: 'I will be looking to kill Denver every time'",
+     "summary": "Aaron Gordon made his debut with the Clippers on Monday night in a matchup against his former team.",
+     "image": "",
+     "url": "https://sports.yahoo.com/nba/breaking-news/article/aaron-gordon-took-trade-to-clippers-personally-i-will-be-looking-to-kill-denver-every-time-204200953.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-22T20:42:00+00:00"
+    },
+    {
+     "title": "Aaron Gordon on trade to Clippers: 'This is something that you take personally'",
+     "summary": "The NBA is a business, but Aaron Gordon doesn't have to like it.",
+     "image": "",
+     "url": "https://sports.yahoo.com/nba/articles/aaron-gordon-trade-clippers-something-203937326.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-22T20:39:37+00:00"
+    },
+    {
+     "title": "NBA Hater Report: Going full Grinch with everything I despise about the league I cover",
+     "summary": "Just in time for the holidays, Brad Botkin is as cuddly as a cactus",
+     "image": "https://sportshub.cbsistatic.com/i/2026/12/22/c6265306-387f-4091-b950-0e6f70410cde/curry-getty-1.png",
+     "url": "https://www.cbssports.com/nba/news/nba-hater-report-full-grinch/",
+     "source": "CBS Sports NBA",
+     "published": "2026-12-22T20:34:06+00:00"
+    },
+    {
+     "title": "Today's top games to watch, best bets, odds: Mavericks vs. Warriors, Cure Bowl and more",
+     "summary": "Find best bets and props for the biggest games in sports on Tuesday from the SportsLine Projection Model and top CBS Sports experts",
+     "image": "https://sportshub.cbsistatic.com/i/2026/12/14/f034b388-9357-4abb-82c7-0f5891ef6faa/cooper-flagg-dallas-mavericks-imagn-images.jpg",
+     "url": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-mavericks-vs-warriors-cure-bowl-and-more/",
+     "source": "CBS Sports NBA",
+     "published": "2026-12-22T20:05:54+00:00"
+    },
+    {
+     "title": "LeBron James compares Luka Doncic to Celtics legend ahead of Christmas showdown",
+     "summary": "LeBron James is no longer teammates with Luka Doncic, but that doesn’t mean he’s not admiring him from afar. “You can’t guard the guy,” James said on his ‘Mind the...",
+     "image": "https://media.zenfs.com/en/ny_post_sports_articles_389/5d9c50f3b5b32d737566857c1012176f.jpg",
+     "url": "https://sports.yahoo.com/nba/articles/lebron-james-compares-luka-doncic-195355832.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-22T19:53:55+00:00"
+    },
+    {
      "title": "What's wrong with the Knicks? Why the champs may be open to shaking things up",
      "summary": "New York is in the midst of a major slump with an NBA Finals rematch against the Spurs coming up on Christmas.",
      "image": "",
@@ -279,36 +327,12 @@
      "published": "2026-12-22T19:48:49+00:00"
     },
     {
-     "title": "Josh Hart warns teammates that 'trades are going to happen' if Knicks can't rebound after tough start",
-     "summary": "Josh Hart issued a dire warning to his teammates after Monday's loss.",
-     "image": "",
-     "url": "https://sports.yahoo.com/nba/article/josh-hart-warns-teammates-that-trades-are-going-to-happen-if-knicks-cant-rebound-after-tough-start-193248619.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-22T19:32:48+00:00"
-    },
-    {
-     "title": "Kerr to rejoin Chelsea - just six months after leaving",
-     "summary": "Chelsea re-sign Australia striker Sam Kerr from Gotham FC on a three-and-a-half year deal - just six months after she left the club.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f3db/live/46767eb0-fe22-11f1-8a12-ff4890b186c7.jpg",
-     "url": "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo?at_medium=RSS&at_campaign=rss",
+     "title": "Man Utd consider move for England striker Toney",
+     "summary": "England striker Ivan Toney is one of the forwards Manchester United are looking at as they decide how to strengthen their squad in the January transfer window.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df5d/live/d65ac890-fe3d-11f1-956f-bf3173795f07.jpg",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o?at_medium=RSS&at_campaign=rss",
      "source": "BBC Sport",
-     "published": "2026-12-22T19:28:20+00:00"
-    },
-    {
-     "title": "Christmas Day preview + Los Angeles Sparks offseason outlook, Aces check-in",
-     "summary": "Nekias Duncan and Steve Jones break down this year’s Christmas Day slate and preview the Los Angeles Sparks' offseason.",
-     "image": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/tds-yahoo-122226png_9979.jpg",
-     "url": "https://sports.yahoo.com/nba/article/christmas-day-preview--los-angeles-sparks-offseason-outlook-aces-check-in-185834546.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-22T18:58:34+00:00"
-    },
-    {
-     "title": "Luka Doncic’s joke after the Lakers’ win was very revealing",
-     "summary": "There are many sides to Luka Doncic. There’s the trash-talker, who feeds off of disparaging words as though they were manna from the heavens, using them as fuel for his...",
-     "image": "https://media.zenfs.com/en/ny_post_sports_articles_389/cb99ddaee814a28fcd6ede977474a804.jpg",
-     "url": "https://sports.yahoo.com/nba/articles/luka-doncic-joke-lakers-win-184618424.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-22T18:46:18+00:00"
+     "published": "2026-12-22T19:46:42+00:00"
     },
     {
      "title": "Brook to come out of retirement to face Eubank in Manchester",
@@ -327,14 +351,6 @@
      "published": "2026-12-22T18:14:38+00:00"
     },
     {
-     "title": "Six members of Maradona's medical team guilty of contributing to his death",
-     "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg",
-     "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Sport",
-     "published": "2026-12-22T17:58:06+00:00"
-    },
-    {
      "title": "Kevin Durant loses lifetime Nike deal over investment in youth basketball league, per report",
      "summary": "Nike parted ways with Durant on Monday, just three years into a lifetime contract signed in 2023",
      "image": "https://sportshub.cbsistatic.com/i/2026/12/21/edd98602-065b-45f6-ad21-cdc115a047e3/durant-getty.png",
@@ -351,28 +367,12 @@
      "published": "2026-12-22T17:33:16+00:00"
     },
     {
-     "title": "LeBron James to back away from youth basketball league after Kevin Durant Nike drama, per report",
-     "summary": "Paolo Banchero will reportedly also end his involvement with the Futures Basketball League, a direct competitor to Nike's Elite Youth Basketball League",
-     "image": "https://sportshub.cbsistatic.com/i/2026/12/22/0d83da6f-75e0-4648-959d-70b6cd4272b9/lebron-getty.png",
-     "url": "https://www.cbssports.com/nba/news/lebron-james-nike-futures-basketball-league-kevin-durant-paolo-banchero/",
-     "source": "CBS Sports NBA",
-     "published": "2026-12-22T17:01:40+00:00"
-    },
-    {
      "title": "Sam Kerr rejoins Chelsea from Gotham FC in shock transfer deal",
      "summary": "‘I made the best memories of my career here,’ striker says Australia forward signs three-and-a-half-year contract Chelsea have re-signed Sam Kerr from Gotham FC on a three-and-a-half-year contract aft…",
      "image": "https://i.guim.co.uk/img/media/4c64ba8ada7d6d9095e3976c6edd982ed4980d3c/210_34_1615_1292/master/1615.jpg?width=140&quality=85&auto=format&fit=max&s=59fa7adb21836dd385382e1b09e95c08",
      "url": "https://www.theguardian.com/football/2026/dec/22/sam-kerr-rejoins-chelsea-from-gotham-fc-in-shock-transfer-deal",
      "source": "Guardian Sport",
      "published": "2026-12-22T16:32:04+00:00"
-    },
-    {
-     "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Arizona State-Washington, Pistons-Thunder on Tuesday",
-     "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Tuesday's top games",
-     "image": "https://sportshub.cbsistatic.com/i/2026/09/29/a90f0e22-5b54-4b88-8257-901a4e7cd93f/kalshi-promo-code-cbssports55.jpg",
-     "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-arizona-state-washington-pistons-thunder-tuesday/",
-     "source": "CBS Sports NBA",
-     "published": "2026-12-22T15:36:46+00:00"
     },
     {
      "title": "It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?",
