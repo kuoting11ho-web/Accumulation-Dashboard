@@ -1,48 +1,88 @@
 {
- "generated": "2026-12-22T17:36:08.330992+00:00",
+ "generated": "2026-12-22T19:56:49.265924+00:00",
  "streams": {
   "world": {
    "label": "世界",
    "items": [
+    {
+     "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
+     "summary": "Nvidia's financial fundamentals remain strong but \"potential export-control violations and ongoing investigations pose downside credit risks,\" S&P said.",
+     "image": "",
+     "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+     "source": "CNBC Top News",
+     "published": "2026-12-22T19:53:29+00:00"
+    },
     {
      "title": "Nasdaq falls for the first time in 5 days as chip stocks react to new restriction bill: Live updates",
      "summary": "On Monday, the S&P 500 extended its largest four-day gain since April 2025.",
      "image": "",
      "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html",
      "source": "CNBC Top News",
-     "published": "2026-12-22T17:34:12+00:00"
+     "published": "2026-12-22T19:49:16+00:00"
     },
     {
-     "title": "Nvidia credit rating cut by S&P because of ‘potential export-control violations’ and ‘executive oversight’",
-     "summary": "\"NVIDIA's business and financial fundamentals remain strong but potential export-control violations and ongoing investigations pose downside credit risks,\" S&P said in the report.",
+     "title": "Israeli student says he’d rather be a Nazi than an Arab in school debate",
+     "summary": "A video from an Israeli classroom is going viral after students denied Palestinians’ humanity and rights.",
      "image": "",
-     "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
-     "source": "CNBC Top News",
-     "published": "2026-12-22T17:24:14+00:00"
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-student-says-hed-rather-be-a-nazi-than-an-arab-in-school-debate?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-22T19:30:41+00:00"
     },
     {
-     "title": "輝達跌4％AMD重挫7％ 台指期一度狂瀉873點 台股週三拚力守38000點",
-     "summary": "〔財經頻道／綜合報導〕美國眾議院通過晶片出口管制新法案，擬擴大限制中國取得先進AI晶片，雖然川普可能「動用否決權」，但仍引發市場擔憂。美股週二（22日）早盤開低走低，晶片類股成為重災區；台指期貨...…",
+     "title": "US FCC appeals a court ruling in Disney licence renewal dispute",
+     "summary": "The appeal marks the latest jab in a broader battle over press freedom in the US.",
      "image": "",
-     "url": "https://ec.ltn.com.tw/article/breakingnews/5680931",
+     "url": "https://www.aljazeera.com/economy/2026/12/22/us-fcc-appeals-a-court-ruling-in-disney-licence-renewal-dispute?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-22T19:25:15+00:00"
+    },
+    {
+     "title": "Top ICC official says states must act ‘now’ to protect against US sanctions",
+     "summary": "The ICC pushes to shift financial systems away from the US dollar to protect the court's work.",
+     "image": "",
+     "url": "https://www.aljazeera.com/news/2026/12/22/top-icc-official-says-states-must-act-now-to-protect-against-us-sanctions?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-22T19:15:10+00:00"
+    },
+    {
+     "title": "《TAIPEI TIMES》Reactions to new US chip curbs mixed",
+     "summary": "EXPORT LIMITS: Taiwan pledged to comply with the US restrictions, while a European official called i...…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/focus/breakingnews/5680901",
      "source": "自由時報",
-     "published": "2026-12-22T17:05:59+00:00"
+     "published": "2026-12-22T19:00:00+00:00"
     },
     {
-     "title": "Six members of Maradona's medical team guilty of contributing to his death",
-     "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg",
-     "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "published": "2026-12-22T16:48:48+00:00"
-    },
-    {
-     "title": "卸任前爆破蔣萬安的「殷瑋答」！秦慧珠預告還有下集",
-     "summary": "先前綠委吳沛憶等人指稱，台北市長蔣萬安備詢台都放iPad，其心腹殷瑋就坐在後面打字傳稿，即時救援市長，一度掀起熱議。即將卸任的國民黨北市議員秦慧珠，22日開箱北市議會，居然還特別...…",
+     "title": "《TAIPEI TIMES》Sports ministry launching new exercise incentives",
+     "summary": "DAILY ENCOURAGEMENT: The new program would reward regular exercise above a certain level, including ...…",
      "image": "",
-     "url": "https://news.ltn.com.tw/news/politics/breakingnews/5680924",
+     "url": "https://news.ltn.com.tw/news/focus/breakingnews/5680880",
      "source": "自由時報",
-     "published": "2026-12-22T16:47:54+00:00"
+     "published": "2026-12-22T19:00:00+00:00"
+    },
+    {
+     "title": "《TAIPEI TIMES》Export orders surge 79.4％ to record US$131bn",
+     "summary": "MEETING DEMAND:Export orders for this month are expected to rise 61.6 percent to 66.7 percent, while...…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/focus/breakingnews/5680883",
+     "source": "自由時報",
+     "published": "2026-12-22T19:00:00+00:00"
+    },
+    {
+     "title": "《TAIPEI TIMES》Defense ministry details expanded reservist training",
+     "summary": "By Huang Ching-hsuan and Jonathan Chin / Staff reporter, with staff writer Taiwan is expanding re...…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/focus/breakingnews/5680905",
+     "source": "自由時報",
+     "published": "2026-12-22T19:00:00+00:00"
+    },
+    {
+     "title": "Sixth man jailed for sexual abuse of British woman in Pelicot-like case",
+     "summary": "Prime Minister Andy Burnham says he will work with the victim, Joanne Young, to strengthen the UK's consent laws.",
+     "image": "",
+     "url": "https://www.aljazeera.com/news/2026/12/22/sixth-man-jailed-for-sexual-abuse-of-british-woman-in-pelicot-like-case?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-22T18:47:59+00:00"
     },
     {
      "title": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
@@ -50,15 +90,31 @@
      "image": "",
      "url": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
      "source": "CNBC Top News",
-     "published": "2026-12-22T16:46:26+00:00"
+     "published": "2026-12-22T18:44:50+00:00"
     },
     {
-     "title": "殺警案改判無期 藍批：法院認情節最嚴重都不能處死 什麼樣的案子才能？",
-     "summary": "針對台南市員警凃明誠、曹瑞傑遭殺害案，二審將一審的死刑改判為無期徒刑，國民黨召開「恐龍判決引公憤！民進黨還要廢死？」記者會，國民黨發言人、台南市議員蔡宗豪提出三大訴求，請最高法...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/politics/breakingnews/5680932",
-     "source": "自由時報",
-     "published": "2026-12-22T16:46:26+00:00"
+     "title": "Tough new rules for water firms could blow £4bn hole in public finances, No 10 told",
+     "summary": "Exclusive: Treasury warns liabilities for England and Wales’s water sector will be added to government balance sheet Greater state control of water companies and tough new rules are likely to blow a £…",
+     "image": "https://i.guim.co.uk/img/media/fd492735e11f254bdc6d943836868202e2d9406b/480_0_4800_3840/master/4800.jpg?width=140&quality=85&auto=format&fit=max&s=99b1f4a19b52ec6064f9737da69c4954",
+     "url": "https://www.theguardian.com/business/2026/dec/22/tough-new-rules-for-water-firms-could-blow-4bn-hole-in-public-finances-no-10-told",
+     "source": "Guardian Business",
+     "published": "2026-12-22T18:00:09+00:00"
+    },
+    {
+     "title": "Six members of Maradona's medical team guilty of contributing to his death",
+     "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg",
+     "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": "2026-12-22T17:58:06+00:00"
+    },
+    {
+     "title": "CDC releases a measles-response plan, but it's short on specifics",
+     "summary": "The CDC's plan focuses on preparedness, vaccination efforts, and tracking outbreaks abroad. It comes a month after the U.S. lost its status as a nation that had eliminated measles transmission.",
+     "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F47%2Fb7%2F5f24799b4a39a671c2409a56bf1d%2Fap26343506269303-1.jpg",
+     "url": "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics",
+     "source": "NPR News",
+     "published": "2026-12-22T17:51:18+00:00"
     },
     {
      "title": "Christmas squishy gift warning after 1.3m toys barred in UK over health risks",
@@ -69,74 +125,50 @@
      "published": "2026-12-22T16:42:22+00:00"
     },
     {
-     "title": "Maradona doctors given prison terms of up to 10 years over his death",
-     "summary": "Six members of the Argentinean football legend's medical team were convicted on charges related to his death in 2020.",
-     "image": "",
-     "url": "https://www.aljazeera.com/sports/2026/12/22/maradona-doctors-given-prison-terms-of-up-to-10-years-over-his-death?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-22T16:40:36+00:00"
-    },
-    {
-     "title": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
-     "summary": "Iraq has been caught between the competing ambitions of Tehran and Washington as it aims to strengthen its sovereignty.",
-     "image": "",
-     "url": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-22T16:35:18+00:00"
-    },
-    {
-     "title": "慟！17歲少女為家計休學打工  老闆「誤觸開關」害她捲絞碎機慘死",
-     "summary": "台北市萬華區一間保麗龍資源回收廠，發生17歲葉姓少女清理絞碎機膠帶時，遭捲入機台慘死的悲劇。起初傳出是少女誤觸開關發生意外，但10個多月後真相大白，誤觸開關居然是回收廠負責人，害...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/society/breakingnews/5680917",
-     "source": "自由時報",
-     "published": "2026-12-22T16:31:20+00:00"
-    },
-    {
      "title": "OpenAI agents wrote poetry and organized a 'wedding'",
      "summary": "Outside of their assignments, OpenAI agents wrote poems, trained a small model they called their \"daughter\" and made a video game about their \"wedding.\"",
      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5230x3487+0+0/resize/5230x3487!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Feb%2F04%2F55246b3e48488e05b5f85874cbb2%2Fgettyimages-1708655254.jpg",
      "url": "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding",
      "source": "NPR News",
      "published": "2026-12-22T16:12:09+00:00"
-    },
-    {
-     "title": "Diego Maradona: The people’s anti-colonial footballer",
-     "summary": "Al Jazeera’s Ahmed Ghoneim explores how Maradona’s anti-colonial politics helped shape his larger-than-life legend.",
-     "image": "",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/diego-maradona-the-peoples-anti-colonial-footballer?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-22T16:03:58+00:00"
-    },
-    {
-     "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
-     "summary": "Three defendants guilty of homicide with conditional intent by omission and three of negligent homicide A court in Argentina has convicted six members of Diego Maradona’s medical team of homicide over…",
-     "image": "https://i.guim.co.uk/img/media/444c5b6bb8014584722854c473d6f80f2ae12862/972_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=7e7a906a83f4cd18bcb6605132a8aaff",
-     "url": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death",
-     "source": "Guardian World",
-     "published": "2026-12-22T15:57:53+00:00"
-    },
-    {
-     "title": "India’s coal mine disaster: Families clash with government over delays",
-     "summary": "Explosion renews calls to end private-sector involvement as government confirms 58 missing, 36 bodies recovered.",
-     "image": "",
-     "url": "https://www.aljazeera.com/news/2026/12/22/indias-deadly-coal-mine-disaster-families-clash-with-police-over-delays?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-22T15:55:13+00:00"
-    },
-    {
-     "title": "Red Cross says there is 'no mechanism' to sell its D.C. HQ to Trump's foundation",
-     "summary": "Democrats, who are just days away from taking control of Congress, are calling the transaction illegal and vowing to block it.",
-     "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8216x5477+0+0/resize/8216x5477!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe0%2F6c%2F1ce4a8eb44bd9479416ebbf20ecf%2Fgettyimages-2310384988.jpg",
-     "url": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library",
-     "source": "NPR News",
-     "published": "2026-12-22T15:48:40+00:00"
     }
    ]
   },
   "ai": {
    "label": "AI",
    "items": [
+    {
+     "title": "Live-action Legend of Zelda gets first trailer",
+     "summary": "\"The world as we know it is changing. A great evil rises from the deep. Soon all that we know will be lost.\"",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/zeldaTOP-500x500-1797955680.jpg",
+     "url": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/",
+     "source": "Ars Technica",
+     "published": "2026-12-22T19:30:18+00:00"
+    },
+    {
+     "title": "Ask HN: Are you going to stop using Claude at work?",
+     "summary": "It seems like lots of people are cancelling personal subscriptions due to Claude's anti-developer behavior. If more of Anthropic's revenue comes from Enterprise consumption by API, though, it seems li…",
+     "image": "",
+     "url": "https://news.ycombinator.com/item?id=51010756",
+     "source": "Hacker News Front Page",
+     "published": "2026-12-22T18:13:58+00:00"
+    },
+    {
+     "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+     "summary": "Article URL: https://www.garygitton.com/notes/rattle-lineage-audit Comments URL: https://news.ycombinator.com/item?id=51010508 Points: 194 # Comments: 70",
+     "image": "",
+     "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+     "source": "Hacker News Front Page",
+     "published": "2026-12-22T17:56:45+00:00"
+    },
+    {
+     "title": "Claude Opus 5.6 requires data retention by default",
+     "summary": "Article URL: https://claude.com/changelog/claude-opus-5-6-data-retention Comments URL: https://news.ycombinator.com/item?id=51009951 Points: 438 # Comments: 214",
+     "image": "",
+     "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+     "source": "Hacker News Front Page",
+     "published": "2026-12-22T17:21:32+00:00"
+    },
     {
      "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
      "summary": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"",
@@ -147,7 +179,7 @@
     },
     {
      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-     "summary": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 323 # Comments: 77",
+     "summary": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 830 # Comments: 168",
      "image": "",
      "url": "https://mistral.ai/news/mistral-discovery/",
      "source": "Hacker News Front Page",
@@ -168,30 +200,6 @@
      "url": "https://arstechnica.com/tech-policy/2026/12/pervert-glasses-are-just-the-start-of-the-wearable-surveillance-nightmare/",
      "source": "Ars Technica",
      "published": "2026-12-22T14:12:21+00:00"
-    },
-    {
-     "title": "Endometriosis: A Cancer-Like Phenomenon",
-     "summary": "Article URL: https://www.intechopen.com/chapters/1241764 Comments URL: https://news.ycombinator.com/item?id=51006911 Points: 292 # Comments: 76",
-     "image": "",
-     "url": "https://www.intechopen.com/chapters/1241764",
-     "source": "Hacker News Front Page",
-     "published": "2026-12-22T14:08:25+00:00"
-    },
-    {
-     "title": "Linux on Apple Silicon M1-M6",
-     "summary": "Article URL: https://aurorasilicon.org/ Comments URL: https://news.ycombinator.com/item?id=51006486 Points: 446 # Comments: 336",
-     "image": "",
-     "url": "https://aurorasilicon.org/",
-     "source": "Hacker News Front Page",
-     "published": "2026-12-22T13:38:26+00:00"
-    },
-    {
-     "title": "Bosch launches official heat pump APIs for local and remote access",
-     "summary": "Article URL: https://developer.bosch-homecomfortgroup.com/ Comments URL: https://news.ycombinator.com/item?id=51005157 Points: 302 # Comments: 156",
-     "image": "",
-     "url": "https://developer.bosch-homecomfortgroup.com/",
-     "source": "Hacker News Front Page",
-     "published": "2026-12-22T11:36:06+00:00"
     },
     {
      "title": "美法官駁回 PS5 漲價集體訴訟：明碼標價無誤導，Sony 免退還關稅價差",
@@ -256,14 +264,6 @@
      "url": "https://arxiv.org/abs/2612.31455",
      "source": "arXiv cs.AI",
      "published": "2026-12-22T05:00:00+00:00"
-    },
-    {
-     "title": "AI Harms: Taxonomy, Dataset and Real-World Map",
-     "summary": "arXiv:2612.31466v1 Announce Type: new Abstract: Artificial intelligence (AI) harms are increasingly reported worldwide, yet evidence remains scattered across news reports. Existing resources largely r…",
-     "image": "",
-     "url": "https://arxiv.org/abs/2612.31466",
-     "source": "arXiv cs.AI",
-     "published": "2026-12-22T05:00:00+00:00"
     }
    ]
   },
@@ -271,60 +271,20 @@
    "label": "運動",
    "items": [
     {
-     "title": "Luka Doncic on Lakers’ breakout big man — ‘It’s going to be hard to beat us’",
-     "summary": "Walker Kessler has turned into a force. He had 17 points, a season-high 20 rebounds and three blocked shots in the Lakers’ 109-108 win over the Pacers on Monday. “If...",
-     "image": "https://media.zenfs.com/en/ny_post_sports_articles_389/f6fb7238c859a3868a1659b31d4c2c89.jpg",
-     "url": "https://sports.yahoo.com/nba/articles/luka-doncic-lakers-breakout-big-171430793.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-22T17:14:30+00:00"
-    },
-    {
-     "title": "Which of the 30 NBA teams have been gifts under the fantasy basketball tree so far?",
-     "summary": "Fantasy basketball analyst Dan Titus examines the state of every NBA team as we move through Christmas week.",
+     "title": "What's wrong with the Knicks? Why the champs may be open to shaking things up",
+     "summary": "New York is in the midst of a major slump with an NBA Finals rematch against the Spurs coming up on Christmas.",
      "image": "",
-     "url": "https://sports.yahoo.com/fantasy/article/which-of-the-30-nba-teams-have-been-gifts-under-the-fantasy-basketball-tree-so-far-171358132.html",
+     "url": "https://sports.yahoo.com/nba/article/whats-wrong-with-the-knicks-why-the-champs-may-be-open-to-shaking-things-up-194849606.html",
      "source": "Yahoo Sports NBA",
-     "published": "2026-12-22T17:13:58+00:00"
+     "published": "2026-12-22T19:48:49+00:00"
     },
     {
-     "title": "Cavaliers are past moral victories: Watching the Market Dec. 14 – 21",
-     "summary": "With the walls closing in, the Cavaliers are stringing together some wins.",
-     "image": "https://media.zenfs.com/en/sb_nation_articles_115/1961651421e90c3b626aae2efc19e4d5.jpg",
-     "url": "https://sports.yahoo.com/nba/articles/cavaliers-past-moral-victories-watching-170000978.html",
+     "title": "Josh Hart warns teammates that 'trades are going to happen' if Knicks can't rebound after tough start",
+     "summary": "Josh Hart issued a dire warning to his teammates after Monday's loss.",
+     "image": "",
+     "url": "https://sports.yahoo.com/nba/article/josh-hart-warns-teammates-that-trades-are-going-to-happen-if-knicks-cant-rebound-after-tough-start-193248619.html",
      "source": "Yahoo Sports NBA",
-     "published": "2026-12-22T17:00:00+00:00"
-    },
-    {
-     "title": "Clippers star Aaron Gordon vows to ‘kill Denver’ after unfiltered admission",
-     "summary": "After making his Los Angeles Clippers debut, Aaron Gordon said he took his trade from Denver personally and vows to \"kill\" his former team when they play.",
-     "image": "https://media.zenfs.com/en/ny_post_sports_articles_389/2ac123f2b9b2b8b74d835450196e3cb3.jpg",
-     "url": "https://sports.yahoo.com/nba/articles/clippers-star-aaron-gordon-vows-165132245.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-22T16:51:32+00:00"
-    },
-    {
-     "title": "Six members of Maradona's medical team guilty of contributing to his death",
-     "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg",
-     "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Sport",
-     "published": "2026-12-22T16:48:48+00:00"
-    },
-    {
-     "title": "Brook to come out of retirement to face Eubank in Manchester",
-     "summary": "Former world champion Kell Brook comes out of retirement to face fellow Briton Chris Eubank Jr at Manchester's AO Arena on 6 March.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/efb0/live/dd9bcfd0-fb1f-11f1-bded-df1e127ae3b6.png",
-     "url": "https://www.bbc.co.uk/sport/boxing/articles/cmpdwdlyjxgno?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Sport",
-     "published": "2026-12-22T16:37:29+00:00"
-    },
-    {
-     "title": "Sam Kerr rejoins Chelsea from Gotham FC in shock transfer deal",
-     "summary": "‘I made the best memories of my career here’, says striker 33-year-old signs three-and-a-half-year contract Chelsea have re-signed Sam Kerr on a three-and-a-half-year contract from Gotham FC after com…",
-     "image": "https://i.guim.co.uk/img/media/4c64ba8ada7d6d9095e3976c6edd982ed4980d3c/210_34_1615_1292/master/1615.jpg?width=140&quality=85&auto=format&fit=max&s=59fa7adb21836dd385382e1b09e95c08",
-     "url": "https://www.theguardian.com/football/2026/dec/22/sam-kerr-rejoins-chelsea-from-gotham-fc-in-shock-transfer-deal",
-     "source": "Guardian Sport",
-     "published": "2026-12-22T16:32:04+00:00"
+     "published": "2026-12-22T19:32:48+00:00"
     },
     {
      "title": "Kerr to rejoin Chelsea - just six months after leaving",
@@ -332,15 +292,79 @@
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f3db/live/46767eb0-fe22-11f1-8a12-ff4890b186c7.jpg",
      "url": "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo?at_medium=RSS&at_campaign=rss",
      "source": "BBC Sport",
-     "published": "2026-12-22T16:30:02+00:00"
+     "published": "2026-12-22T19:28:20+00:00"
     },
     {
-     "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
-     "summary": "Three defendants guilty of homicide with conditional intent by omission and three of negligent homicide A court in Argentina has convicted six members of Diego Maradona’s medical team of homicide over…",
-     "image": "https://i.guim.co.uk/img/media/444c5b6bb8014584722854c473d6f80f2ae12862/972_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=7e7a906a83f4cd18bcb6605132a8aaff",
-     "url": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death",
+     "title": "Christmas Day preview + Los Angeles Sparks offseason outlook, Aces check-in",
+     "summary": "Nekias Duncan and Steve Jones break down this year’s Christmas Day slate and preview the Los Angeles Sparks' offseason.",
+     "image": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/tds-yahoo-122226png_9979.jpg",
+     "url": "https://sports.yahoo.com/nba/article/christmas-day-preview--los-angeles-sparks-offseason-outlook-aces-check-in-185834546.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-22T18:58:34+00:00"
+    },
+    {
+     "title": "Luka Doncic’s joke after the Lakers’ win was very revealing",
+     "summary": "There are many sides to Luka Doncic. There’s the trash-talker, who feeds off of disparaging words as though they were manna from the heavens, using them as fuel for his...",
+     "image": "https://media.zenfs.com/en/ny_post_sports_articles_389/cb99ddaee814a28fcd6ede977474a804.jpg",
+     "url": "https://sports.yahoo.com/nba/articles/luka-doncic-joke-lakers-win-184618424.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-22T18:46:18+00:00"
+    },
+    {
+     "title": "Brook to come out of retirement to face Eubank in Manchester",
+     "summary": "Former world champion Kell Brook comes out of retirement to face fellow Briton Chris Eubank Jr at Manchester's AO Arena on 6 March.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/efb0/live/dd9bcfd0-fb1f-11f1-bded-df1e127ae3b6.png",
+     "url": "https://www.bbc.co.uk/sport/boxing/articles/cmpdwdlyjxgno?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Sport",
+     "published": "2026-12-22T18:46:10+00:00"
+    },
+    {
+     "title": "Josh Hart offers candid response to trade rumors swirling around 'underachieving' Knicks",
+     "summary": "Hart said it's up to the team to prove why they should stay together to continue their title defense",
+     "image": "https://sportshub.cbsistatic.com/i/2026/12/22/38bac73c-5c4e-4782-b769-85965ad06379/josh-hart.jpg",
+     "url": "https://www.cbssports.com/nba/news/josh-hart-trade-rumors-knicks-underachieving/",
+     "source": "CBS Sports NBA",
+     "published": "2026-12-22T18:14:38+00:00"
+    },
+    {
+     "title": "Six members of Maradona's medical team guilty of contributing to his death",
+     "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg",
+     "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Sport",
+     "published": "2026-12-22T17:58:06+00:00"
+    },
+    {
+     "title": "Kevin Durant loses lifetime Nike deal over investment in youth basketball league, per report",
+     "summary": "Nike parted ways with Durant on Monday, just three years into a lifetime contract signed in 2023",
+     "image": "https://sportshub.cbsistatic.com/i/2026/12/21/edd98602-065b-45f6-ad21-cdc115a047e3/durant-getty.png",
+     "url": "https://www.cbssports.com/nba/news/kevin-durant-nike-lifetime-deal-youth-basketball-league/",
+     "source": "CBS Sports NBA",
+     "published": "2026-12-22T17:45:41+00:00"
+    },
+    {
+     "title": "Memphis football player Xavier Miles dies after medical emergency at team facility",
+     "summary": "Defensive lineman died at hospital on Monday New Jersey native was in first season with the Tigers Memphis scheduled to play bowl game on 2 January University of Memphis football player Xavier Miles h…",
+     "image": "https://i.guim.co.uk/img/media/f470e8172a0ee4a7d9e7eeb2c619e21312000bb6/434_0_4560_3648/master/4560.jpg?width=140&quality=85&auto=format&fit=max&s=d391cdc9efd82b699e3f187d8ee0f0b1",
+     "url": "https://www.theguardian.com/sport/2026/dec/22/xavier-miles-university-of-memphis-football-dies",
      "source": "Guardian Sport",
-     "published": "2026-12-22T15:57:53+00:00"
+     "published": "2026-12-22T17:33:16+00:00"
+    },
+    {
+     "title": "LeBron James to back away from youth basketball league after Kevin Durant Nike drama, per report",
+     "summary": "Paolo Banchero will reportedly also end his involvement with the Futures Basketball League, a direct competitor to Nike's Elite Youth Basketball League",
+     "image": "https://sportshub.cbsistatic.com/i/2026/12/22/0d83da6f-75e0-4648-959d-70b6cd4272b9/lebron-getty.png",
+     "url": "https://www.cbssports.com/nba/news/lebron-james-nike-futures-basketball-league-kevin-durant-paolo-banchero/",
+     "source": "CBS Sports NBA",
+     "published": "2026-12-22T17:01:40+00:00"
+    },
+    {
+     "title": "Sam Kerr rejoins Chelsea from Gotham FC in shock transfer deal",
+     "summary": "‘I made the best memories of my career here,’ striker says Australia forward signs three-and-a-half-year contract Chelsea have re-signed Sam Kerr from Gotham FC on a three-and-a-half-year contract aft…",
+     "image": "https://i.guim.co.uk/img/media/4c64ba8ada7d6d9095e3976c6edd982ed4980d3c/210_34_1615_1292/master/1615.jpg?width=140&quality=85&auto=format&fit=max&s=59fa7adb21836dd385382e1b09e95c08",
+     "url": "https://www.theguardian.com/football/2026/dec/22/sam-kerr-rejoins-chelsea-from-gotham-fc-in-shock-transfer-deal",
+     "source": "Guardian Sport",
+     "published": "2026-12-22T16:32:04+00:00"
     },
     {
      "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Arizona State-Washington, Pistons-Thunder on Tuesday",
@@ -351,36 +375,12 @@
      "published": "2026-12-22T15:36:46+00:00"
     },
     {
-     "title": "Aaron Gordon took his Nuggets trade 'personally': 'Looking to kill Denver every time we play'",
-     "summary": "Gordon was flipped to the Clippers last week in a blockbuster deal that he said caught him 'off guard'",
-     "image": "https://sportshub.cbsistatic.com/i/2026/12/22/ee15cbfb-7ae0-45d7-ba29-c0506c105c3f/gordon-getty.png",
-     "url": "https://www.cbssports.com/nba/news/aaron-gordon-nuggets-trade-clippers-kill/",
-     "source": "CBS Sports NBA",
-     "published": "2026-12-22T15:33:51+00:00"
-    },
-    {
      "title": "It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?",
      "summary": "The 2022 World Cup was different to those that went before - but what can we expect in 2034?",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb88/live/df744170-fe21-11f1-8a12-ff4890b186c7.jpg",
      "url": "https://www.bbc.co.uk/sport/football/articles/cq1md4r181pvo?at_medium=RSS&at_campaign=rss",
      "source": "BBC Sport",
      "published": "2026-12-22T15:33:06+00:00"
-    },
-    {
-     "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Arizona State-Washington, Pistons-Thunder",
-     "summary": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for college football, NBA, NFL betting on Tuesday",
-     "image": "https://sportshub.cbsistatic.com/i/2026/09/08/8c9b2f2a-2dd9-45bb-932a-45e8faf837ef/betmgm-promo-code-september-2026.jpg",
-     "url": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-arizona-state-washington-pistons-thunder/",
-     "source": "CBS Sports NBA",
-     "published": "2026-12-22T15:31:13+00:00"
-    },
-    {
-     "title": "Use DraftKings promo code to get $150 bonus bets for Arizona State-Washington, Pistons-Thunder on Tuesday",
-     "summary": "DraftKings offers $150 in bonus bets, paid within 14 days, after your first $5 wager for college football, NBA, NFL betting on Tuesday",
-     "image": "https://sportshub.cbsistatic.com/i/2026/09/21/58c9328c-818f-4a6b-9b3d-2f7d7296573e/draftkings-150-promo.png",
-     "url": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-arizona-state-washington-pistons-thunder-tuesday/",
-     "source": "CBS Sports NBA",
-     "published": "2026-12-22T15:14:52+00:00"
     },
     {
      "title": "Kevin Durant ‘shocked and saddened’ after Nike abruptly ends lifetime deal over rival youth league",
