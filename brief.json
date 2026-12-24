@@ -1,136 +1,136 @@
 {
- "generated": "2026-12-23T21:23:38.269456+00:00",
+ "generated": "2026-12-24T17:20:36.015909+00:00",
  "streams": {
   "world": {
    "label": "世界",
    "items": [
     {
-     "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
-     "summary": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
-     "image": "",
-     "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
-     "source": "CNBC Top News",
-     "published": "2026-12-23T21:17:19+00:00"
-    },
-    {
-     "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-     "summary": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
-     "image": "",
-     "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
-     "source": "CNBC Top News",
-     "published": "2026-12-23T21:15:48+00:00"
-    },
-    {
-     "title": "Dow closes above 50,000 as year-end rally gains steam, U.S.-China trade truce extended: Live updates",
-     "summary": "The S&P 500 rose on Wednesday as the year-end rally resumed, with investors looking past data showing a three-year high in core inflation.",
-     "image": "",
-     "url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html",
-     "source": "CNBC Top News",
-     "published": "2026-12-23T21:09:26+00:00"
-    },
-    {
-     "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
-     "summary": "Boston judge temporarily halts move until January while he considers legal challenge brought by advocacy groups A US federal ⁠judge has temporarily blocked the Trump administration from ⁠making more t…",
-     "image": "https://i.guim.co.uk/img/media/1c8d8e8a167f874b2bfc0b461e5ff9d4e62268f5/750_743_3572_2857/master/3572.jpg?width=140&quality=85&auto=format&fit=max&s=44921c6b589a8d55907b6db0daa68679",
-     "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
-     "source": "Guardian World",
-     "published": "2026-12-23T20:55:41+00:00"
-    },
-    {
-     "title": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
-     "summary": "Russia launched a series of ballistic missiles into Ukraine ahead of the 48-hour Christmas ceasefire",
-     "image": "",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-23T20:45:07+00:00"
-    },
-    {
-     "title": "Russian strikes kill at least 7 in Kyiv hours before Christmas ceasefire",
-     "summary": "Canada summons Moscow's ambassador to Ottawa after Russian drone hit a Canadian diplomatic residential building.",
-     "image": "",
-     "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-23T20:42:49+00:00"
-    },
-    {
-     "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
-     "summary": "A 7% limited partner stake in the Golden State Group, which owns the NBA's Warriors and the WNBA's Valkyries, is being sold for roughly $700 million.",
-     "image": "",
-     "url": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
-     "source": "CNBC Top News",
-     "published": "2026-12-23T20:36:29+00:00"
-    },
-    {
-     "title": "Is Iran’s influence in the Middle East waning?",
-     "summary": "Drone strike near Baghdad kills commander of an Iran-aligned Iraqi armed group.",
-     "image": "",
-     "url": "https://www.aljazeera.com/video/inside-story/2026/12/23/is-irans-influence-in-the-middle-east-waning?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-23T20:29:35+00:00"
-    },
-    {
-     "title": "俄軍耶誕停火前發動攻擊　紅十字會基輔總部陷火海",
-     "summary": "烏克蘭外交部長西比哈（Andriy Sybiga）表示，在俄烏耶誕停火預定生效前數小時，俄羅斯於今天晚間發動攻擊，導致紅十字國際委員會（ICRC）基輔總部起火。 法新社記者在基輔目擊，紅十...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/world/breakingnews/5682142",
-     "source": "自由時報",
-     "published": "2026-12-23T20:12:02+00:00"
-    },
-    {
-     "title": "‘Toyflation’ hits Christmas gift prices in US",
-     "summary": "Toy prices in the US have risen 13% since the war on Iran began, driven by tariffs and higher shipping costs.",
-     "image": "",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/toyflation-hits-christmas-gift-prices-in-us?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-23T20:01:07+00:00"
-    },
-    {
-     "title": "簽或不簽？川普批AI晶片新法傷產業 參院休會期開短會防「口袋否決」",
-     "summary": "在人工智慧（AI）晶片龍頭輝達（Nvidia）爆出醜聞、促使美國國會全面翻修出口管制後，美國盟友、對手與投資人正密切關注，美國總統川普是否會批准這項嚴厲打擊中國取得美國先進電...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/world/breakingnews/5682141",
-     "source": "自由時報",
-     "published": "2026-12-23T19:48:01+00:00"
-    },
-    {
-     "title": "英媒：中俄聯手監控英國國會政要　鎖定批評中國者",
-     "summary": "英國「每日電訊報」（Daily Telegraph）披露，中國與俄羅斯一名情報頭子聯手，涉嫌企圖駭入英國資深國會議員的電腦系統，其情報行動鎖定9名批評中國的知名人士。 「每日電訊報」取得的...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/world/breakingnews/5682140",
-     "source": "自由時報",
-     "published": "2026-12-23T19:27:03+00:00"
-    },
-    {
-     "title": "報復美晶片設備新法 傳中國擬擴大稀土出口管制 不排除全面禁運",
-     "summary": "路透23日引述兩名知情人士獨家報導，中國正考慮實施廣泛的新一波稀土出口管制，甚至不排除全面禁運，藉此報復美國國會針對中國取得先進人工智慧（AI）晶片與製造設備通過的全面性法案...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/world/breakingnews/5682137",
-     "source": "自由時報",
-     "published": "2026-12-23T19:16:45+00:00"
-    },
-    {
-     "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-     "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0cfd/live/29ff7320-feec-11f1-83aa-1be806eb3ef7.jpg",
-     "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+     "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+     "summary": "Russian President Vladimir Putin said there were \"some minor violations, but they are of no significant consequence\".",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1971/live/d78ccb80-ff93-11f1-b462-6bbda1ac84cb.jpg",
+     "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
-     "published": "2026-12-23T18:43:15+00:00"
+     "published": "2026-12-24T17:14:35+00:00"
     },
     {
-     "title": "Six people arrested in Panama over deaths of two American women",
-     "summary": "Lyn Bishop and Desiree Wells were found shot dead on 14 November in suspected ‘femicide’ on Bishop’s cacao farm Six people were arrested in Panama in connection to the deaths of two American women who…",
-     "image": "https://i.guim.co.uk/img/media/38e76ea3f3602842143e366675fb7a32a80a54b2/0_0_1000_800/master/1000.jpg?width=140&quality=85&auto=format&fit=max&s=65405b9ce0969aba0000979226da2ae7",
-     "url": "https://www.theguardian.com/world/2026/dec/23/six-arrests-american-deaths-panama",
+     "title": "Stocks rise as investors bet on Santa Claus rally in shortened session: Live updates",
+     "summary": "U.S. equities were higher on Thursday as investors bet a year-end comeback will continue during the few days known for a seasonal 'Santa Claus' rally.",
+     "image": "",
+     "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
+     "source": "CNBC Top News",
+     "published": "2026-12-24T17:11:22+00:00"
+    },
+    {
+     "title": "Belgium's king uses Christmas message to call for end to political crisis",
+     "summary": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1155/live/9e1df120-ffb2-11f1-8339-b1ccc0a8b0b9.jpg",
+     "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": "2026-12-24T16:58:08+00:00"
+    },
+    {
+     "title": "26 miners rescued from flooded gold mine in northern Bolivia",
+     "summary": "26 miners were rescued in northern Bolivia after being trapped since Monday night in a flooded gold mine.",
+     "image": "",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_26-bolivian-miners-rescued-from-flooded-gold-mine-241226?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-24T16:36:17+00:00"
+    },
+    {
+     "title": "2027元旦接第一波財氣！ 白瑜點名3星座好日子要來了",
+     "summary": "〔娛樂頻道／綜合報導〕2027跨年倒數6天！受夠了當「過路財神」？「最仙占星師」白瑜提醒，關鍵就在於事先洞察風險與界線，緊抓機會。 她根據星盤點名2027財運最旺星座有3個，其中一個更是延續...…",
+     "image": "",
+     "url": "https://ent.ltn.com.tw/news/breakingnews/5683236",
+     "source": "自由時報",
+     "published": "2026-12-24T16:36:00+00:00"
+    },
+    {
+     "title": "陳亭妃以市府為家 就職首日在臨時辦公室簽第1份公文",
+     "summary": "台南市長陳亭妃25日正式就職，由於原市長辦公室尚待整理，市府先將市長辦公室旁的貴賓室與相鄰的原副秘書長辦公室打通，整理為臨時辦公室，陳亭妃就職典禮後，將在臨時辦公室簽署上任後第...…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/politics/breakingnews/5683254",
+     "source": "自由時報",
+     "published": "2026-12-24T16:35:45+00:00"
+    },
+    {
+     "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+     "summary": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
+     "image": "",
+     "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+     "source": "CNBC Top News",
+     "published": "2026-12-24T16:34:28+00:00"
+    },
+    {
+     "title": "行政院不副署11次 張亞中痛罵國民黨：究竟做了什麼？",
+     "summary": "中華民國制憲80週年，孫文學校總校長張亞中在立法院舉行「守護憲法、捍衛憲法尊嚴」記者會，他說，憲法正面臨前所未有的危機。截至本月，行政院長已第11次對立法院三讀通過的法案不予副...…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/politics/breakingnews/5683248",
+     "source": "自由時報",
+     "published": "2026-12-24T16:11:21+00:00"
+    },
+    {
+     "title": "Business is booming in the year-round Christmas town",
+     "summary": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.",
+     "image": "",
+     "url": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
+     "source": "CNBC Top News",
+     "published": "2026-12-24T16:08:01+00:00"
+    },
+    {
+     "title": "獨家》高雄角頭PO早安圖下午遭狙殺亡 外籍軍團照扯出境外槍手疑雲",
+     "summary": "「12月20日運動完畢！」綽號「細漢達達」的高雄林姓角頭，20日遇害當天中午還照常傳送健身照給中部好友，沒想到下午就遭槍手當街狙殺身亡，巧合的是，昔日死對頭「大漢達達」李男當天...…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/society/breakingnews/5683249",
+     "source": "自由時報",
+     "published": "2026-12-24T16:07:01+00:00"
+    },
+    {
+     "title": "Two Indian crew missing after tankers struck off Oman coast",
+     "summary": "Iran's military officials say at least three tankers struck naval mines in the Strait of Hormuz on Thursday.",
+     "image": "",
+     "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-24T16:04:11+00:00"
+    },
+    {
+     "title": "Jerusalem Cardinal delivers peace message on Christmas Eve",
+     "summary": "Jerusalem's Latin Patriarch Cardinal Pierbattista Pizzaballa called for peace ahead of Christmas celebrations.",
+     "image": "",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-cardinal-delivers-peace-message-on-christmas-eve?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-24T15:55:10+00:00"
+    },
+    {
+     "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+     "summary": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/772b/live/26495bd0-ffa3-11f1-857b-116d6e26972c.jpg",
+     "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": "2026-12-24T15:31:12+00:00"
+    },
+    {
+     "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
+     "summary": "One miner died but others were helped out by military divers after river flooded goldmine and exit was blocked One miner died and 26 others have been rescued from a goldmine in Bolivia after spending…",
+     "image": "https://i.guim.co.uk/img/media/dc4e671bdeb5f5711cc9716eef924b246f3f435a/684_0_4159_3327/master/4159.jpg?width=140&quality=85&auto=format&fit=max&s=3cd8bd02086da99a809e1977ff9e7640",
+     "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
      "source": "Guardian World",
-     "published": "2026-12-23T18:40:47+00:00"
+     "published": "2026-12-24T15:23:55+00:00"
     },
     {
-     "title": "Snow and heavy rains are making a mess of Christmas holiday travel",
-     "summary": "Severe weather is complicating holiday travel, with blizzard conditions in the Midwest, a deadly tornado in Texas and heavy rain expected along the East Coast.",
-     "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8381x5587+0+0/resize/8381x5587!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb0%2F5a%2Ffcabaefc475b8eb6ecebf52a4b75%2Fap26357482051614.jpg",
-     "url": "https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel",
+     "title": "Three killed, seven injured in car explosion in Syria’s Damascus",
+     "summary": "Syria's Internal Security Forces say blast took place 'in a taxi' in the Mezzeh district.",
+     "image": "",
+     "url": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-24T15:00:34+00:00"
+    },
+    {
+     "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+     "summary": "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year's and Orthodox Christmas.",
+     "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F12%2F87%2F6271b4094a57ab9f840861349890%2Fap26357481254003.jpg",
+     "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
      "source": "NPR News",
-     "published": "2026-12-23T17:19:49+00:00"
+     "published": "2026-12-24T14:40:34+00:00"
     }
    ]
   },
@@ -138,132 +138,132 @@
    "label": "AI",
    "items": [
     {
-     "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
-     "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
-     "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/11/spacex-starshield-500x500-1763068267.jpg",
-     "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
-     "source": "Ars Technica",
-     "published": "2026-12-23T21:00:50+00:00"
-    },
-    {
-     "title": "One of the most intricate planetary missions ever stung by its own complexity",
-     "summary": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return.",
-     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Sunshield_integration-1-500x500.jpg",
-     "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
-     "source": "Ars Technica",
-     "published": "2026-12-23T19:00:10+00:00"
-    },
-    {
-     "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-     "summary": "Without good prompts, AI writes too many words too quickly.",
-     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2307262680-500x500-1798048689.jpg",
-     "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-     "source": "Ars Technica",
-     "published": "2026-12-23T18:30:32+00:00"
-    },
-    {
-     "title": "Hundreds of papers include randomly generated data",
-     "summary": "Only a subset of cases present the random data as genuine, though.",
-     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2243365827-500x500.jpg",
-     "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
-     "source": "Ars Technica",
-     "published": "2026-12-23T17:50:51+00:00"
-    },
-    {
-     "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-     "summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 213 # Comments: 98",
+     "title": "哈伯太空望遠鏡 20 年觀測揭開妊神星內部結構，岩石核心外裹約 160 公里厚冰層",
+     "summary": "天文學家利用 NASA 哈伯太空望遠鏡長達 20 年的觀測資料，透過分析妊神星（Haumea）及其衛星的軌道變 […]",
      "image": "",
-     "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+     "url": "https://technews.tw/2026/12/25/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/",
+     "source": "科技新報 TechNews",
+     "published": "2026-12-24T16:00:16+00:00"
+    },
+    {
+     "title": "Merry Christmas!",
+     "summary": "Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes' Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=…",
+     "image": "",
+     "url": "https://news.ycombinator.com/item?id=51039205",
      "source": "Hacker News Front Page",
-     "published": "2026-12-23T17:46:50+00:00"
+     "published": "2026-12-24T15:58:26+00:00"
     },
     {
-     "title": "Shellvetica",
-     "summary": "Article URL: https://eieio.games/shellvetica/ Comments URL: https://news.ycombinator.com/item?id=51025885 Points: 635 # Comments: 104",
+     "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+     "summary": "Watching Earth from spacecraft to understand what living planets look like.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/splash-2-jpg.webp-500x500.jpeg",
+     "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+     "source": "Ars Technica",
+     "published": "2026-12-24T15:00:23+00:00"
+    },
+    {
+     "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+     "summary": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/FM-1_Kindle_Surface_EOY_Feature-500x500.jpg",
+     "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
+     "source": "Ars Technica",
+     "published": "2026-12-24T13:00:41+00:00"
+    },
+    {
+     "title": "OpenAI has banned composing music in Codex",
+     "summary": "Article URL: https://www.reddit.com/r/codex/s/Tgrc4tzo4a Comments URL: https://news.ycombinator.com/item?id=51036911 Points: 282 # Comments: 148",
      "image": "",
-     "url": "https://eieio.games/shellvetica/",
+     "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
      "source": "Hacker News Front Page",
-     "published": "2026-12-23T17:13:48+00:00"
+     "published": "2026-12-24T12:47:51+00:00"
     },
     {
-     "title": "See the data behind our investigation of deaths at the border",
-     "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review…",
+     "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
+     "summary": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/art2_sm_sep_1-500x500.jpg",
+     "url": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
+     "source": "Ars Technica",
+     "published": "2026-12-24T12:00:10+00:00"
+    },
+    {
+     "title": "Meta Glasses Banned in the Netherlands",
+     "summary": "Article URL: https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602 Comments URL: https://news.ycombinator.com/item?id=51036267 Points: 551 # Comments: 96",
      "image": "",
-     "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+     "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
+     "source": "Hacker News Front Page",
+     "published": "2026-12-24T11:45:46+00:00"
+    },
+    {
+     "title": "Judge bans Meta glasses in the Netherlands",
+     "summary": "Article URL: https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct Comments URL: https://news.ycombinator.com/item?id=51036197 Point…",
+     "image": "",
+     "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+     "source": "Hacker News Front Page",
+     "published": "2026-12-24T11:35:41+00:00"
+    },
+    {
+     "title": "009836 爆 IPO 責任額爭議上市首日遭大賣，金管會要求調查",
+     "summary": "華南永昌投信發行的全球娛樂科技優選 ETF（009836）爆出 IPO 責任額爭議，甚至昨天上市首日即遭自家華 […]",
+     "image": "",
+     "url": "https://finance.technews.tw/2026/12/24/009836-ipo-case/",
+     "source": "科技新報 TechNews",
+     "published": "2026-12-24T10:30:00+00:00"
+    },
+    {
+     "title": "好奇號突破機會號值勤天數，成目前服役時間最長火星車",
+     "summary": "12 月 23 日，NASA 好奇號值勤天數正式超越機會號，成為目前在火星表面運作時間最久的火星車，好奇號也為 […]",
+     "image": "",
+     "url": "https://technews.tw/2026/12/24/curiosity-rover-valle-grande-nasa-mars/",
+     "source": "科技新報 TechNews",
+     "published": "2026-12-24T10:01:44+00:00"
+    },
+    {
+     "title": "中國瘋傳不明病毒醫院滿床，羅一鈞澄清流感居多",
+     "summary": "網傳中國多地醫院爆滿，引發民眾對不明病毒及新疆 MERS 疫情恐慌。疾管署長羅一鈞今天闢謠，中國正值冬季呼吸道 […]",
+     "image": "",
+     "url": "https://technews.tw/2026/12/24/china-viral-outbreak-hospitals-full-flu-clarification/",
+     "source": "科技新報 TechNews",
+     "published": "2026-12-24T10:00:03+00:00"
+    },
+    {
+     "title": "AI is giving people an extreme case of future shock",
+     "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropi…",
+     "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/books.doctorow.jpg?w=840",
+     "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
      "source": "MIT Tech Review AI",
-     "published": "2026-12-23T17:00:00+00:00"
+     "published": "2026-12-24T10:00:00+00:00"
     },
     {
-     "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-     "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez kne…",
-     "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/IMG_8306.jpg?w=840",
-     "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-     "source": "MIT Tech Review AI",
-     "published": "2026-12-23T17:00:00+00:00"
-    },
-    {
-     "title": "Beating optimized CUDA with ordinary Rust",
-     "summary": "Article URL: https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/ Comments URL: https://news.ycombinator.com/item?id=51025260 Points: 224 # Comments: 92",
+     "title": "(Why) Are AI Models Dishonest?",
+     "summary": "arXiv:2612.37768v1 Announce Type: new Abstract: Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to do so. Prior work attributes model dishon…",
      "image": "",
-     "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-     "source": "Hacker News Front Page",
-     "published": "2026-12-23T16:29:20+00:00"
-    },
-    {
-     "title": "火星「乳酪地形」驚現神祕圓洞，科學家揭開極地冰層塌陷之謎",
-     "summary": "在火星南極終年冰封的荒原上，布滿著一層層淺淺的凹陷，看起來宛如一片巨大的乳酪。然而，在 2017 年美國太空總 […]",
-     "image": "",
-     "url": "https://technews.tw/2026/12/23/nasa-images-reveal-perfect-circular-hole-mars-ice/",
-     "source": "科技新報 TechNews",
-     "published": "2026-12-23T14:03:47+00:00"
-    },
-    {
-     "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
-     "summary": "Article URL: https://yle.fi/a/74-20263893 Comments URL: https://news.ycombinator.com/item?id=51023153 Points: 241 # Comments: 220",
-     "image": "",
-     "url": "https://yle.fi/a/74-20263893",
-     "source": "Hacker News Front Page",
-     "published": "2026-12-23T14:00:19+00:00"
-    },
-    {
-     "title": "Claude Code 之父宣告邁入軟體奇點，團隊以目標取代長期產品藍圖",
-     "summary": "被稱為 Claude Code 之父的 Boris Cherny 撰文主張，AI 把想法變成軟體的速度已快過人 […]",
-     "image": "",
-     "url": "https://technews.tw/2026/12/23/entering-the-software-singularity/",
-     "source": "科技新報 TechNews",
-     "published": "2026-12-23T11:09:02+00:00"
-    },
-    {
-     "title": "國發會：台美關稅談判翻轉危機，傳產借力 AI、非紅供應鏈升級",
-     "summary": "台美關稅談判逐步取得進展，國發會主委葉俊顯今天表示，從現階段談判成果來看，台灣翻轉關稅危機，不僅改善產業競爭條 […]",
-     "image": "",
-     "url": "https://finance.technews.tw/2026/12/23/ndc-taiwan-us-tariff-talks-traditional-industries-ai-non-red-supply-chain/",
-     "source": "科技新報 TechNews",
-     "published": "2026-12-23T10:10:52+00:00"
-    },
-    {
-     "title": "ChatGPT 付費方案台灣時間 24 日凌晨起停用 GPT-5.6 Sol，既有對話去向仍未明",
-     "summary": "OpenAI 的版本說明寫明，GPT-5.6 Sol 的退役時間「目標為 12 月 23 日」（太平洋時間上午 […]",
-     "image": "",
-     "url": "https://technews.tw/2026/12/23/chatgpt-paid-plans-discontinue-gpt-5-6-sol-december-23/",
-     "source": "科技新報 TechNews",
-     "published": "2026-12-23T10:00:43+00:00"
-    },
-    {
-     "title": "Artificial Intelligence in Wargaming and the Future of Operational Planning",
-     "summary": "arXiv:2612.35591v1 Announce Type: new Abstract: The automation of course of action development is well advanced. The automation of the wargame that tests those options against a thinking enemy is less…",
-     "image": "",
-     "url": "https://arxiv.org/abs/2612.35591",
+     "url": "https://arxiv.org/abs/2612.37768",
      "source": "arXiv cs.AI",
-     "published": "2026-12-23T05:00:00+00:00"
+     "published": "2026-12-24T05:00:00+00:00"
     },
     {
-     "title": "CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents",
-     "summary": "arXiv:2612.35695v1 Announce Type: new Abstract: Running dozens or hundreds of stateful AI agents alongside a local open-weights LLM on a single tight-RAM Linux host exposes three concrete bottlenecks…",
+     "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+     "summary": "arXiv:2612.37838v1 Announce Type: new Abstract: AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still grade them with fixed tests in frozen en…",
      "image": "",
-     "url": "https://arxiv.org/abs/2612.35695",
+     "url": "https://arxiv.org/abs/2612.37838",
      "source": "arXiv cs.AI",
-     "published": "2026-12-23T05:00:00+00:00"
+     "published": "2026-12-24T05:00:00+00:00"
+    },
+    {
+     "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+     "summary": "arXiv:2612.37840v1 Announce Type: new Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such clai…",
+     "image": "",
+     "url": "https://arxiv.org/abs/2612.37840",
+     "source": "arXiv cs.AI",
+     "published": "2026-12-24T05:00:00+00:00"
+    },
+    {
+     "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
+     "summary": "arXiv:2612.37875v1 Announce Type: new Abstract: Most mathematical-reasoning benchmarks pair a static question with one reference answer. Computer-aided assessment encodes more: randomized parameters g…",
+     "image": "",
+     "url": "https://arxiv.org/abs/2612.37875",
+     "source": "arXiv cs.AI",
+     "published": "2026-12-24T05:00:00+00:00"
     }
    ]
   },
@@ -271,116 +271,124 @@
    "label": "運動",
    "items": [
     {
-     "title": "Lakers fans better show appreciation for LeBron James: Anything else would be pathetic",
-     "summary": "There has been a lot of chatter about how LeBron James will be received when he returns to Los Angeles to play the Lakers on Christmas Day. Did fans ever...",
-     "image": "https://media.zenfs.com/en/ny_post_sports_articles_389/c88a6a836bd1f1de6dfc781963702b34.jpg",
-     "url": "https://sports.yahoo.com/nba/articles/lakers-fans-better-show-appreciation-204907353.html",
+     "title": "'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal",
+     "summary": "Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to £10m on 1 January.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6da/live/4520d770-fd2a-11f1-92be-130b135e015a.jpg",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Sport",
+     "published": "2026-12-24T16:25:39+00:00"
+    },
+    {
+     "title": "Draymond Green’s profanity-laced tirade at Clippers fan caught on hot mic",
+     "summary": "Draymond Green has never been shy to engage in trash talk with opposing players and their fans, and during the Warriors’ 114-109 loss on Wednesday night, he did just that....",
+     "image": "https://media.zenfs.com/en/ny_post_sports_articles_389/0219677fc8f660d5aa09e9aa171976f2.jpg",
+     "url": "https://sports.yahoo.com/nba/articles/draymond-green-profanity-laced-tirade-161302721.html",
      "source": "Yahoo Sports NBA",
-     "published": "2026-12-23T20:49:07+00:00"
+     "published": "2026-12-24T16:13:02+00:00"
     },
     {
-     "title": "Adam Silver explains why the NBA approved Vegas' expansion before Seattle, 'confident' Sonics deal gets done",
-     "summary": "Silver detailed the league's expansion process and why they needed to get Las Vegas taken care of before Seattle",
-     "image": "https://sportshub.cbsistatic.com/i/2026/12/23/d07ad9d3-d7b0-4bda-8ee9-3d3a1425a137/adam-silver-getty.png",
-     "url": "https://www.cbssports.com/nba/news/adam-silver-explains-nba-vegas-expansion-before-seattle/",
-     "source": "CBS Sports NBA",
-     "published": "2026-12-23T20:13:33+00:00"
-    },
-    {
-     "title": "NBA Week 10 Injury Report: Joel Embiid to miss time with ankle sprain, bone bruise",
-     "summary": "Joel Embiid is one of a few stars that will miss time with injuries.",
+     "title": "DeMar DeRozan reportedly removed himself from blowout win over Lakers, future with team now in doubt",
+     "summary": "The longtime NBA veteran has been limited to a bench role with the Nuggets this season for the first time in his career.",
      "image": "",
-     "url": "https://sports.yahoo.com/fantasy/articles/nba-week-10-injury-report-190321554.html",
+     "url": "https://sports.yahoo.com/nba/breaking-news/article/demar-derozan-reportedly-removed-himself-from-blowout-win-over-lakers-future-with-team-now-in-doubt-161517679.html",
      "source": "Yahoo Sports NBA",
-     "published": "2026-12-23T19:03:21+00:00"
+     "published": "2026-12-24T16:09:44+00:00"
     },
     {
-     "title": "The inevitable week-by-week nature of the NBA is hitting the Suns in a good light right now",
-     "summary": "From struggling to on fire: the narrative on the Suns’ has shifted quickly.",
-     "image": "https://media.zenfs.com/en/sb_nation_articles_115/2f9599865e5c17fc24289db2aa39264a.jpg",
-     "url": "https://sports.yahoo.com/nba/articles/inevitable-week-week-nature-nba-190000280.html",
+     "title": "Lakers’ Austin Reaves will snap NBA’s longest streak against LeBron James, 76ers",
+     "summary": "Lakers star guard Austin Reaves is the answer to a great NBA trivia question.",
+     "image": "https://media.zenfs.com/en/ny_post_sports_articles_389/80e482dd13e6fda0099938763c798602.jpg",
+     "url": "https://sports.yahoo.com/nba/articles/lakers-austin-reaves-snap-nba-155329276.html",
      "source": "Yahoo Sports NBA",
-     "published": "2026-12-23T19:00:00+00:00"
+     "published": "2026-12-24T15:53:29+00:00"
     },
     {
-     "title": "Raptors look to get back on track against Grizzlies",
-     "summary": "The Raptors will have little time to dwell on Tuesday’s loss as they face Memphis on the second night of a back-to-back.",
-     "image": "https://media.zenfs.com/en/sb_nation_articles_115/186de32aec4e82dfb0cc695d1fb8b78d.jpg",
-     "url": "https://sports.yahoo.com/nba/articles/raptors-look-back-track-against-190000888.html",
+     "title": "Is Barrett the biggest signing in Prem history?",
+     "summary": "BBC Sport analyses Beauden Barrett's move to Bristol - and you can have your say on the biggest signings down the years.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/207f/live/4aee2110-fa25-11f1-91c1-c7d81c9d339a.jpg",
+     "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cvx2x3x2pkyro?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Sport",
+     "published": "2026-12-24T15:50:15+00:00"
+    },
+    {
+     "title": "Steve Kerr gives trade deadline update Warriors fans don’t want to hear",
+     "summary": "Jimmy Butler and Moses Moody's impending returns from injuries are \"where we're going to make upgrades,\" Steve Kerr said.",
+     "image": "https://media.zenfs.com/en/ny_post_sports_articles_389/09d9ed95b056250142b7203246846566.jpg",
+     "url": "https://sports.yahoo.com/nba/articles/steve-kerr-gives-trade-deadline-154738554.html",
      "source": "Yahoo Sports NBA",
-     "published": "2026-12-23T19:00:00+00:00"
+     "published": "2026-12-24T15:47:38+00:00"
     },
     {
-     "title": "Doumbe charges Paul at chaotic weigh-in",
-     "summary": "Cedric Doumbe charges Jake Paul during a heated weigh-in before their cruiserweight fight in Dubai.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ed03/live/6992b160-fef5-11f1-b2da-2b3f653cd9b4.jpg",
-     "url": "https://www.bbc.co.uk/sport/boxing/articles/c8933y353ygxo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Sport",
-     "published": "2026-12-23T17:53:47+00:00"
-    },
-    {
-     "title": "Who is in Ballon d'Or contention at halfway point?",
-     "summary": "We are only halfway through the season but some are wondering who might be in the running for the 2027 Ballon d'Or. BBC Sport looks at the contenders.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bfc/live/3093cc20-feee-11f1-9d10-b1d652b84ce0.jpg",
-     "url": "https://www.bbc.co.uk/sport/football/articles/c6x2w93xw0lro?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Sport",
-     "published": "2026-12-23T17:45:27+00:00"
-    },
-    {
-     "title": "Firefighter & guide-dog raiser Soutar battles through",
-     "summary": "Scotland's Alan Soutar wins a gruelling five-set match against Australia's Raymond Smith to reach the PDC World Championship third round.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1b11/live/aa650050-fef3-11f1-b2da-2b3f653cd9b4.jpg",
-     "url": "https://www.bbc.co.uk/sport/darts/articles/c6wyyevvn0weo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Sport",
-     "published": "2026-12-23T17:24:29+00:00"
-    },
-    {
-     "title": "Jaden McDaniels talks Wolves success without Anthony Edwards, more as Minnesota hosts its first Christmas game",
-     "summary": "The Timberwolves forward spoke with CBS Sports about his development, winning without Ant and more",
-     "image": "https://sportshub.cbsistatic.com/i/2026/12/23/4a66fd05-a363-45c0-9fde-03c6863a86da/mcdaniels-getty.png",
-     "url": "https://www.cbssports.com/nba/news/jaden-mcdaniels-timberwolves-christmas-anthony-edwards/",
-     "source": "CBS Sports NBA",
-     "published": "2026-12-23T16:01:22+00:00"
-    },
-    {
-     "title": "Arsenal must 'minimise risk' to Saka - Arteta",
-     "summary": "Mikel Arteta says Arsenal have to \"minimise every risk\" as Bukayo Saka gets closer to a return to first team action.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/29d7/live/8f8b24b0-fee6-11f1-9f6b-0f12987c0a22.jpg",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Sport",
-     "published": "2026-12-23T15:59:43+00:00"
-    },
-    {
-     "title": "New York Cosmos to cease operations amid unpaid wages and ownership breakdown",
-     "summary": "Club was latest successor to Pelé’s NASL home Seven clubs in USL have ceased operations this offseason For the third time in a half-century, a club carrying the name of the New York Cosmos is dead – f…",
-     "image": "https://i.guim.co.uk/img/media/c2397363c1a879a83eae414a2656ec6f99115430/703_0_4679_3744/master/4679.jpg?width=140&quality=85&auto=format&fit=max&s=15f680d822eb1818ffa4e951c988b299",
-     "url": "https://www.theguardian.com/football/2026/dec/23/new-york-cosmos-usl-cease-operations",
+     "title": "‘I wish he hadn’t made the list’: our football team on Ronaldo, Raphinha and the 100 best footballers of 2026 – as it happened",
+     "summary": "Marcus Christenson and Suzanne Wrack answered your questions on who was too high, who was too low and who just missed out. The top 100 male players for 2026 The top 100 female players for 2026 Andy wr…",
+     "image": "https://i.guim.co.uk/img/media/e2a6a4eebf8bc0e0e7d5df3ba77c6057a2b80884/0_0_2000_1600/master/2000.jpg?width=140&quality=85&auto=format&fit=max&s=c748f6947a4ee196acedd5c09b308571",
+     "url": "https://www.theguardian.com/football/live/2026/dec/23/100-best-footballers-2026-ask-guardian-football-team",
      "source": "Guardian Sport",
-     "published": "2026-12-23T15:51:03+00:00"
+     "published": "2026-12-24T15:39:45+00:00"
     },
     {
-     "title": "2026 NBA betting promos: Get almost $4,000 in bonuses for top online betting apps, sportsbooks on December 23",
-     "summary": "Top NBA betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
-     "image": "https://sportshub.cbsistatic.com/i/2026/10/23/871a2028-75e9-47e7-9231-f98a971cf6b2/luka-doncic-cbs.jpg",
-     "url": "https://www.cbssports.com/betting/news/2026-nba-betting-promos-get-almost-4000-in-bonuses-for-top-online-betting-apps-sportsbooks-on-december-23/",
+     "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Eagles vs. Texans on Thursday Night Football",
+     "summary": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for Texans vs. Eagles betting on Thursday Night Football on Christmas Eve",
+     "image": "https://sportshub.cbsistatic.com/i/2026/09/08/8c9b2f2a-2dd9-45bb-932a-45e8faf837ef/betmgm-promo-code-september-2026.jpg",
+     "url": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-eagles-texans-thursday-night-football/",
      "source": "CBS Sports NBA",
-     "published": "2026-12-23T15:43:17+00:00"
+     "published": "2026-12-24T14:43:58+00:00"
     },
     {
-     "title": "Use DraftKings promo code to get $150 bonus bets for Liberty-New Mexico, 76ers-Rockets, college football bowls",
-     "summary": "DraftKings offers $150 in bonus bets, paid within 14 days, after your first $5 wager for college football, NBA, NFL betting on Wednesday",
-     "image": "https://sportshub.cbsistatic.com/i/2026/09/21/58c9328c-818f-4a6b-9b3d-2f7d7296573e/draftkings-150-promo.png",
-     "url": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-liberty-new-mexico-76ers-rockets-college-football-bowls/",
+     "title": "NFL expert picks for 49ers-Chiefs, loaded Week 16; Christmas wish lists for NBA, MLB teams",
+     "summary": "Plus, Tom Fornelli knows who's been naughty or nice in the sports world",
+     "image": "https://sportshub.cbsistatic.com/i/2026/12/17/b1343c93-d385-42b5-8d03-e7f6b2025c54/getty-brock-purdy-49ers.jpg",
+     "url": "https://www.cbssports.com/nfl/news/nfl-expert-picks-for-49ers-chiefs-loaded-week-16-christmas-wish-lists-for-nba-mlb-teams/",
      "source": "CBS Sports NBA",
-     "published": "2026-12-23T14:36:20+00:00"
+     "published": "2026-12-24T14:13:22+00:00"
     },
     {
-     "title": "Manchester United’s Senne Lammens says Forest game is ‘most important of our lives’",
-     "summary": "United bottom of the Premier League at Christmas Pochettino’s side have two home games coming up Senne Lammens says bottom-placed Manchester United must approach the Nottingham Forest game on Sunday a…",
-     "image": "https://i.guim.co.uk/img/media/61068f9f4df73adc798b8e111d660a0be4235e35/386_0_3581_2865/master/3581.jpg?width=140&quality=85&auto=format&fit=max&s=2875bcefbb2fb5c4e50203ab8e85a24b",
-     "url": "https://www.theguardian.com/football/2026/dec/23/manchester-united-nottingham-forest-game-most-important-of-our-lives-senne-lammens-pochettino",
+     "title": "LeBron James backs away from youth basketball league after Kevin Durant Nike drama",
+     "summary": "Paolo Banchero will reportedly also end his involvement with the Futures Basketball League, a direct competitor to Nike's Elite Youth Basketball League",
+     "image": "https://sportshub.cbsistatic.com/i/2026/12/22/0d83da6f-75e0-4648-959d-70b6cd4272b9/lebron-getty.png",
+     "url": "https://www.cbssports.com/nba/news/lebron-james-nike-futures-basketball-league-kevin-durant-paolo-banchero/",
+     "source": "CBS Sports NBA",
+     "published": "2026-12-24T13:42:05+00:00"
+    },
+    {
+     "title": "A holiday gift idea for every NBA team: Blockbuster trades, better health, a little luck and more",
+     "summary": "With Christmas on the horizon, here's what all 30 teams should be asking for from Santa this year",
+     "image": "https://sportshub.cbsistatic.com/i/2026/12/20/5360f5ba-65b5-4e8f-8d55-0ba427952ae8/christmas-getty.png",
+     "url": "https://www.cbssports.com/nba/news/nba-christmas-wish-list-2026/",
+     "source": "CBS Sports NBA",
+     "published": "2026-12-24T13:30:16+00:00"
+    },
+    {
+     "title": "How England might reshuffle with Tribe 'in isolation' after illness",
+     "summary": "Asa Tribe misses England training on Thursday and is a doubt to play in the second Test against South Africa, beginning on Boxing Day.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f4f/live/56d68fd0-ff98-11f1-9dfe-497ae87e6995.jpg",
+     "url": "https://www.bbc.co.uk/sport/cricket/articles/ck0eenxq137jo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Sport",
+     "published": "2026-12-24T13:26:21+00:00"
+    },
+    {
+     "title": "Barry to remain with England as Ipswich move off",
+     "summary": "Anthony Barry will remain as England assistant manager after talks for him to become the new Ipswich Town head coach were ended.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d2a0/live/0fb5d940-ff92-11f1-9dfe-497ae87e6995.jpg",
+     "url": "https://www.bbc.co.uk/sport/football/articles/c674480gm220o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Sport",
+     "published": "2026-12-24T12:59:24+00:00"
+    },
+    {
+     "title": "How an injury plague laid low the Oklahoma City Thunder’s would-be NBA dynasty",
+     "summary": "Oklahoma City looked poised to dominate the NBA for years. Their spectacular run of bad luck is a sobering reminder of the physical cost of today’s game The scariest thing about the play in which the…",
+     "image": "https://i.guim.co.uk/img/media/31f223660d92260acdecc294a9a235c63dd6269d/700_0_7000_5600/master/7000.jpg?width=140&quality=85&auto=format&fit=max&s=8260e76221a4dc7f06690b0c065ed1c7",
+     "url": "https://www.theguardian.com/sport/2026/dec/24/oklahoma-city-thunder-injury-crisis-nba-shai-gilgeous-alexander",
      "source": "Guardian Sport",
-     "published": "2026-12-23T12:13:29+00:00"
+     "published": "2026-12-24T10:00:06+00:00"
+    },
+    {
+     "title": "USWNT star Sophia Wilson to leave Portland Thorns after seven NWSL seasons",
+     "summary": "Forward leaves as club’s second-highest goalscorer Olympic champion won league title and MVP in 2022 San Diego, Angel City, Denver among possible moves United States international forward Sophia Wilso…",
+     "image": "https://i.guim.co.uk/img/media/30e21d513d489b0cd2c366a1e90131fef7f9f56c/0_0_6160_4928/master/6160.jpg?width=140&quality=85&auto=format&fit=max&s=9288a3c7a8c90d899079fc7c82b80959",
+     "url": "https://www.theguardian.com/football/2026/dec/23/sophia-wilson-portland-thorns-departure-nwsl-uswnt",
+     "source": "Guardian Sport",
+     "published": "2026-12-24T03:18:04+00:00"
     },
     {
      "title": "Baseball wants to be the NFL. It should be careful what it wishes for | Howard Bryant",
@@ -389,14 +397,6 @@
      "url": "https://www.theguardian.com/sport/2026/dec/23/mlb-lockout-salary-cap-baseball-owners-nfl-labor",
      "source": "Guardian Sport",
      "published": "2026-12-23T09:00:31+00:00"
-    },
-    {
-     "title": "Penisgate, Clicky Ponting and Man City: the year cheating rows consumed sport",
-     "summary": "Finding fresh ways to circumvent the rules is becoming its own sport but, amid the rows and reckonings, there are still reasons for optimism Towards the end of a year that featured a cornucopia of che…",
-     "image": "https://i.guim.co.uk/img/media/b648e39ad21dc576c1d030ba0d51c34195c261fb/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=aad5f285450226eb560107da99454181",
-     "url": "https://www.theguardian.com/sport/2026/dec/23/penisgate-clicky-ponting-and-man-city-the-year-cheating-rows-consumed-sport",
-     "source": "Guardian Sport",
-     "published": "2026-12-23T06:00:24+00:00"
     }
    ]
   }
