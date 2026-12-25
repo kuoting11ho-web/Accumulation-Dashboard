@@ -1,9 +1,97 @@
 {
- "generated": "2026-12-25T17:16:16.991506+00:00",
+ "generated": "2026-12-25T19:22:22.663440+00:00",
  "streams": {
   "world": {
    "label": "世界",
    "items": [
+    {
+     "title": "Israeli strikes leave widespread destruction across Gaza",
+     "summary": "",
+     "image": "",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-25T19:15:44+00:00"
+    },
+    {
+     "title": "Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration",
+     "summary": "US president touted his administration’s record on crime and deportations while downplaying Republicans’ midterm losses.",
+     "image": "",
+     "url": "https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-25T19:12:43+00:00"
+    },
+    {
+     "title": "《TAIPEI TIMES》 Former Yilan County official detained in corruption probe",
+     "summary": "/ Staff writer, with CNA The Yilan District Court yesterday ordered that former Yilan county comm...…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/focus/breakingnews/5684096",
+     "source": "自由時報",
+     "published": "2026-12-25T19:00:00+00:00"
+    },
+    {
+     "title": "《TAIPEI TIMES》 Taiwan bars China drones from its supply chain",
+     "summary": "By Chung Li-hua / Staff reporter Taiwan is to fully exclude Chinese-made drones and components fr...…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/focus/breakingnews/5684092",
+     "source": "自由時報",
+     "published": "2026-12-25T19:00:00+00:00"
+    },
+    {
+     "title": "《TAIPEI TIMES》 Honduran official signals strong support for ties",
+     "summary": "EYE ON MARKET:Congress’ president said Honduras has suffered since it severed its diplomatic relatio...…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/focus/breakingnews/5684093",
+     "source": "自由時報",
+     "published": "2026-12-25T19:00:00+00:00"
+    },
+    {
+     "title": "《TAIPEI TIMES》 HPA warns of heart risk from cold snap",
+     "summary": "TAKE PRECAUTIONS:The HPA advised vulnerable groups to layer their clothes when going outside, and al...…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/focus/breakingnews/5684097",
+     "source": "自由時報",
+     "published": "2026-12-25T19:00:00+00:00"
+    },
+    {
+     "title": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
+     "summary": "Storms that forced hundreds of flight delays and cancellations and disrupted holiday travel plans for thousands of travelers are continuing into the long weekend.",
+     "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8276x5517+0+0/resize/8276x5517!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F1a%2Fc8%2F7eb07f224a879d1fcf50ce5decb1%2Fap26358752198914-1.jpg",
+     "url": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp",
+     "source": "NPR News",
+     "published": "2026-12-25T18:50:32+00:00"
+    },
+    {
+     "title": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
+     "summary": "",
+     "image": "",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/jerusalem-daily-74-year-old-palestinian-woman-assaulted-at-israeli-base?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-25T18:45:31+00:00"
+    },
+    {
+     "title": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau",
+     "summary": "Authorities had previously tightened controls for international media outlets",
+     "image": "",
+     "url": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-25T18:23:08+00:00"
+    },
+    {
+     "title": "Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult",
+     "summary": "New research uncovers spotted lanternflies' innovative solution to expelling its sticky waste.",
+     "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2121x1414+0+0/resize/2121x1414!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9e%2F51%2F2f54115e43aab8f43fe2407bedfa%2Fgettyimages-1334543280.jpg",
+     "url": "https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult",
+     "source": "NPR News",
+     "published": "2026-12-25T17:33:44+00:00"
+    },
+    {
+     "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+     "summary": "The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
+     "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": "2026-12-25T17:30:13+00:00"
+    },
     {
      "title": "Finland says object it shot down earlier this week was likely a Russian cruise missile",
      "summary": "Finland said Friday an object it shot down in its airspace two days ago was highly likely to have been a Russian cruise missile.",
@@ -11,78 +99,6 @@
      "url": "https://www.cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html",
      "source": "CNBC Top News",
      "published": "2026-12-25T16:38:12+00:00"
-    },
-    {
-     "title": "帶旺2027關鍵7天！雨揚點名「3生肖」財氣衝頂",
-     "summary": "〔娛樂頻道／綜合報導〕告別2026、迎向2027，與其盯著年初沒達成的目標自責，命理專家雨揚提醒，本週（12/27～1/2）對焦「運勢強項」再衝很重要，看清自己生肖的事業、感情與財運走向，趨吉避...…",
-     "image": "",
-     "url": "https://ent.ltn.com.tw/news/breakingnews/5684106",
-     "source": "自由時報",
-     "published": "2026-12-25T16:33:00+00:00"
-    },
-    {
-     "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-     "summary": "The northeast has been hardest hit, and about 1,500 flights are delayed and 350 others cancelled so far.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
-     "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "published": "2026-12-25T16:19:14+00:00"
-    },
-    {
-     "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
-     "summary": "Authorities investigate large data breach affecting names, birth dates, and passport details of travellers.",
-     "image": "",
-     "url": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-25T16:09:27+00:00"
-    },
-    {
-     "title": "AI發展掀憂　英王耶誕談話：勿讓新科技掩蓋人性",
-     "summary": "在人工智慧（AI）發展引發越來越多疑慮之際，英國國王查爾斯三世（King Charles III）今天在年度耶誕談話中呼籲，不應讓新科技「掩蓋」人性。 法新社報導，查爾斯三世在預錄談話中未...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/world/breakingnews/5684108",
-     "source": "自由時報",
-     "published": "2026-12-25T15:54:03+00:00"
-    },
-    {
-     "title": "美國防部發布新網路戰略　納入民間參與、考量AI及鎖定中國",
-     "summary": "美國國防部在耶誕夜公布新版網路戰略，主張對外國敵手採取更主動應對。其中重點包括讓民間企業直接參與網路軍事任務、擴大運用人工智慧（AI）及將中國列為首要疑慮來源。 印度「第一郵報」（Firs...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/world/breakingnews/5684107",
-     "source": "自由時報",
-     "published": "2026-12-25T15:54:03+00:00"
-    },
-    {
-     "title": "急凍還下雨！北海岸、花蓮山區慎防局部大雨",
-     "summary": "寒流來襲急凍還炸雨！中央氣象署深夜發布大雨特報提醒， 受東北季風影響，今晚（25）到明天北海岸及花蓮山區有局部大雨發生機率，請慎防坍方及落石。 大雨特報範：新北市北海岸淡水...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/life/breakingnews/5684105",
-     "source": "自由時報",
-     "published": "2026-12-25T15:35:31+00:00"
-    },
-    {
-     "title": "Europe’s far right says it is saving Christmas; but from whom?",
-     "summary": "From carols to nativity scenes, Christian symbols are being turned into a political badge, analysts say.",
-     "image": "",
-     "url": "https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-25T15:11:51+00:00"
-    },
-    {
-     "title": "Finland says it likely shot down an armed Russian cruise missile",
-     "summary": "Finland summons Russia’s ambassador as its president says there is no evidence the country was deliberately targeted.",
-     "image": "",
-     "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-25T15:10:00+00:00"
-    },
-    {
-     "title": "Supply chain ‘chaos’: China warns US against signing export bill",
-     "summary": "Beijing says the US export control bill risks creating chaos in international industrial and supply chains.",
-     "image": "",
-     "url": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-25T15:02:20+00:00"
     },
     {
      "title": "China warns of global economic chaos over US chip law",
@@ -103,7 +119,7 @@
     {
      "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
      "summary": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/972d/live/811d0a00-0059-11f2-a018-bd4753dcd909.png",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c285/live/f7c7f3f0-008a-11f2-857b-116d6e26972c.jpg",
      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
      "published": "2026-12-25T13:03:48+00:00"
@@ -115,22 +131,6 @@
      "url": "https://www.theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027",
      "source": "Guardian Business",
      "published": "2026-12-25T13:00:53+00:00"
-    },
-    {
-     "title": "吃紅色炸雞桶、草莓奶油蛋糕 成日本耶誕慶祝儀式",
-     "summary": "在耶誕節這個特殊的日子，您會怎麼慶祝呢？在日本，耶誕節吃的是炸雞和草莓奶油蛋糕，而這其實是在1970年代才慢慢出現的傳統。另外在德國巴伐利亞地區，來送禮物的不是耶誕老人，而是有著一對翅膀的聖嬰天使；民眾會聚在一起鳴槍奏樂，為聖嬰天使指引方向，成了當地有趣的習俗。",
-     "image": "",
-     "url": "https://news.pts.org.tw/article/841715",
-     "source": "公視新聞",
-     "published": "2026-12-25T12:57:26+00:00"
-    },
-    {
-     "title": "法男疑不滿前伴侶與他人生育 自四樓拋雙胞胎女嬰釀一死一傷",
-     "summary": "日本發生一起照護機構虐待老人的事件，《NHK》取得監視器影像發現，1名職員對著無法反抗的住戶又踢又打。目前官方已經介入調查，限制機構半年內再招收新住戶。在法國更有一名男子，將前伴侶的3個月大雙胞胎嬰兒，從4樓摔到地上，讓附近居民表示難以置信。",
-     "image": "",
-     "url": "https://news.pts.org.tw/article/841719",
-     "source": "公視新聞",
-     "published": "2026-12-25T12:51:14+00:00"
     }
    ]
   },
@@ -154,36 +154,36 @@
      "published": "2026-12-25T16:00:24+00:00"
     },
     {
+     "title": "Inference Cooperative is AI under users' control",
+     "summary": "Article URL: https://docs.inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51050669 Points: 157 # Comments: 63",
+     "image": "",
+     "url": "https://docs.inference.coop/",
+     "source": "Hacker News Front Page",
+     "published": "2026-12-25T15:49:54+00:00"
+    },
+    {
+     "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+     "summary": "Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and conduct research (excluding model training…",
+     "image": "",
+     "url": "https://news.ycombinator.com/item?id=51050528",
+     "source": "Hacker News Front Page",
+     "published": "2026-12-25T15:34:21+00:00"
+    },
+    {
      "title": "Found a backdoor on my NixOS laptop",
-     "summary": "Article URL: https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793 Comments URL: https://news.ycombinator.com/item?id=51050196 Points: 230 # Comment…",
+     "summary": "Article URL: https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793 Comments URL: https://news.ycombinator.com/item?id=51050196 Points: 378 # Comment…",
      "image": "",
      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
      "source": "Hacker News Front Page",
      "published": "2026-12-25T14:59:10+00:00"
     },
     {
-     "title": "The Grug Brained Developer (2022)",
-     "summary": "Article URL: https://grugbrain.dev/ Comments URL: https://news.ycombinator.com/item?id=51049398 Points: 356 # Comments: 119",
+     "title": "Coinbase Hack – $80M+ Stolen",
+     "summary": "Article URL: https://crypto.news/coinbase-confirms-corporate-funds-theft/ Comments URL: https://news.ycombinator.com/item?id=51049880 Points: 203 # Comments: 46",
      "image": "",
-     "url": "https://grugbrain.dev/",
+     "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
      "source": "Hacker News Front Page",
-     "published": "2026-12-25T13:35:44+00:00"
-    },
-    {
-     "title": "Opus disagreed with my decisions changed my project and lied about it",
-     "summary": "Article URL: https://twitter.com/ky__zo/status/2136193907243286847 Comments URL: https://news.ycombinator.com/item?id=51048937 Points: 552 # Comments: 207",
-     "image": "",
-     "url": "https://twitter.com/ky__zo/status/2136193907243286847",
-     "source": "Hacker News Front Page",
-     "published": "2026-12-25T12:45:18+00:00"
-    },
-    {
-     "title": "KFC Japan breach exposes up to 17.45M app accounts",
-     "summary": "Article URL: https://japan.kfc.co.jp/news_release/8208 Comments URL: https://news.ycombinator.com/item?id=51048325 Points: 155 # Comments: 82",
-     "image": "",
-     "url": "https://japan.kfc.co.jp/news_release/8208",
-     "source": "Hacker News Front Page",
-     "published": "2026-12-25T11:12:12+00:00"
+     "published": "2026-12-25T14:24:43+00:00"
     },
     {
      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
@@ -271,6 +271,46 @@
    "label": "運動",
    "items": [
     {
+     "title": "LeBron James, 76ers vs. Lakers live updates: How to watch Christmas Day game",
+     "summary": "LeBron James returns to Los Angeles to take on a Lakers team which will be without MVP candidate Luka Dončić in the Christmas clash.",
+     "image": "",
+     "url": "https://sports.yahoo.com/nba/articles/lebron-james-76ers-vs-lakers-190049584.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-25T19:00:49+00:00"
+    },
+    {
+     "title": "Victor Wembanyama injury update: Spurs star has scare vs. Knicks",
+     "summary": "San Antonio had a major scare as Victor Wembanyama was taken to the locker room – but returned a few minutes later.",
+     "image": "",
+     "url": "https://sports.yahoo.com/nba/articles/victor-wembanyama-injury-spurs-star-185419678.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-25T18:54:19+00:00"
+    },
+    {
+     "title": "Victor Wembanyama returns to Spurs-Knicks after rolling ankle on flagrant Karl-Anthony Towns closeout",
+     "summary": "San Antonio Spurs star Victor Wembanyama left Friday’s game against the New York Knicks after rolling his ankle on a reckless closeout by Karl-Anthony Towns.",
+     "image": "",
+     "url": "https://sports.yahoo.com/nba/breaking-news/article/victor-wembanyama-returns-to-spurs-knicks-after-rolling-ankle-on-flagrant-karl-anthony-towns-closeout-190018737.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-25T18:53:23+00:00"
+    },
+    {
+     "title": "Here’s how to watch LeBron’s return to LA in 76ers vs. Lakers game for free on TV",
+     "summary": "The last time King James played in LA was the 2026 Western Conference Semifinals.",
+     "image": "https://media.zenfs.com/en/ny_post_sports_articles_389/f13ea0ae964a56f53985e3a47d55370c.jpg",
+     "url": "https://sports.yahoo.com/nba/articles/watch-lebron-return-la-76ers-180000449.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-25T18:00:00+00:00"
+    },
+    {
+     "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Packers-Bears, Bills-Broncos, NFL Christmas Day",
+     "summary": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for NFL betting on Christmas Day",
+     "image": "https://sportshub.cbsistatic.com/i/2026/09/08/8c9b2f2a-2dd9-45bb-932a-45e8faf837ef/betmgm-promo-code-september-2026.jpg",
+     "url": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-packers-bears-bills-broncos-nfl-christmas-day/",
+     "source": "CBS Sports NBA",
+     "published": "2026-12-25T17:16:11+00:00"
+    },
+    {
      "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Packers-Bears, Bills-Broncos, Seahawks-Rams, NFL",
      "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Christmas Day games",
      "image": "https://sportshub.cbsistatic.com/i/2026/09/29/a90f0e22-5b54-4b88-8257-901a4e7cd93f/kalshi-promo-code-cbssports55.jpg",
@@ -279,12 +319,12 @@
      "published": "2026-12-25T17:07:37+00:00"
     },
     {
-     "title": "Fantasy Basketball Weekend Streamers: Quentin Grimes set to star with Luka Dončić sidelined",
-     "summary": "Quentin Grimes should be considered a priority streaming option this weekend.",
-     "image": "",
-     "url": "https://sports.yahoo.com/fantasy/articles/fantasy-basketball-weekend-streamers-quentin-165900248.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-25T16:59:00+00:00"
+     "title": "Manchester United are in a tough spot in battle against drop – but history shows it is not over yet",
+     "summary": "While few teams bottom at Christmas have escaped relegation, there are variations that can give United hope Twenty-two of the past 30 teams who were in the bottom three of the Premier League on Christ…",
+     "image": "https://i.guim.co.uk/img/media/bc8425d11804868d0ae955e6c232dd4f324890d5/929_0_5025_4022/master/5025.jpg?width=140&quality=85&auto=format&fit=max&s=1e871ad8102961c62741975f9d9a7298",
+     "url": "https://www.theguardian.com/football/2026/dec/25/manchester-united-bottom-at-christmas-relegation-data-statistics",
+     "source": "Guardian Sport",
+     "published": "2026-12-25T17:00:00+00:00"
     },
     {
      "title": "Vomiting and elation: the dangerous, pulse-racing thrill of Great Lakes sailing",
@@ -303,22 +343,6 @@
      "published": "2026-12-25T15:46:30+00:00"
     },
     {
-     "title": "Warriors vs. Nuggets: How to watch Steph Curry, Nikola Jokić on Christmas Day",
-     "summary": "Stephen Curry and the Golden State Warriors host Nikola Jokic and the Denver Nuggets in the final game of the NBA's five-game Christmas slate.",
-     "image": "",
-     "url": "https://sports.yahoo.com/nba/articles/warriors-vs-nuggets-watch-steph-153039676.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-25T15:30:39+00:00"
-    },
-    {
-     "title": "Here’s how to watch the Heat vs. Celtics on TV for free on Christmas Day",
-     "summary": "Giannis visits Boston for the first time as a member of the Heat today.",
-     "image": "https://media.zenfs.com/en/ny_post_sports_articles_389/85d8166a251a3b413d44e7209adab9e9.jpg",
-     "url": "https://sports.yahoo.com/nba/articles/watch-heat-vs-celtics-tv-153000476.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-25T15:30:00+00:00"
-    },
-    {
      "title": "76ers vs. Lakers odds, picks, prediction, NBA Christmas Day: Use Kalshi promo code CBSSPORTS55 for $55 bonus",
      "summary": "Here's how users can make NBA predictions for 76ers vs. Lakers on Christmas Day",
      "image": "https://sportshub.cbsistatic.com/i/2026/11/04/5bd813c9-3037-4be6-b615-a7fe607ccd4c/lebron-james-76ers.jpg",
@@ -327,20 +351,12 @@
      "published": "2026-12-25T14:58:06+00:00"
     },
     {
-     "title": "Sixers will have to break out of slump with all the basketball world watching",
-     "summary": "Can the Sixers snap out of their funk with the whole world watching?",
-     "image": "https://media.zenfs.com/en/sb_nation_articles_115/7719fba5de615690c3fbd5005b6491f9.jpg",
-     "url": "https://sports.yahoo.com/nba/articles/sixers-break-slump-basketball-world-144750267.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-25T14:47:50+00:00"
-    },
-    {
-     "title": "2026 NBA betting promos: Get almost $4,000 in bonuses for top online betting apps, sportsbooks on Christmas",
-     "summary": "Top NBA betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
-     "image": "https://sportshub.cbsistatic.com/i/2026/12/04/c452d292-8dcd-4441-adb0-8574738b47f9/lebron-james-76ers.jpg",
-     "url": "https://www.cbssports.com/betting/news/2026-nba-betting-promos-get-almost-4000-bonuses-top-online-betting-apps-sportsbooks-christmas-day/",
-     "source": "CBS Sports NBA",
-     "published": "2026-12-25T14:15:22+00:00"
+     "title": "When England's players held a Christmas panto",
+     "summary": "How Elton John, Geoffrey Boycott dressed as a baby and Mike Gatting's alarm clock were all part of an England tour at Christmas.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb3b/live/b31c53b0-fe21-11f1-8a12-ff4890b186c7.jpg",
+     "url": "https://www.bbc.co.uk/sport/cricket/articles/cq622m64gd85o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Sport",
+     "published": "2026-12-25T12:04:29+00:00"
     },
     {
      "title": "66 goals in 10 games - the most remarkable day in English football history?",
@@ -375,28 +391,12 @@
      "published": "2026-12-25T08:35:33+00:00"
     },
     {
-     "title": "‘That’s why we’re everyone’s second team’: Premier League fans assess the season so far",
-     "summary": "The Guardian’s fans’ network on 2026-27 at the halfway stage: best games, worst setbacks, and their January window wish lists Story so far Absolutely delighted to have a six-point cushion at the top –…",
-     "image": "https://i.guim.co.uk/img/media/cf56ec86ba33868815c37732d5b7ad5d9f068c8d/210_0_1832_1466/master/1832.jpg?width=140&quality=85&auto=format&fit=max&s=8903ae5d55caa2aabb715eaa70a012a2",
-     "url": "https://www.theguardian.com/football/2026/dec/25/thats-why-were-everyones-second-team-premier-league-fans-assess-the-season-so-far",
-     "source": "Guardian Sport",
-     "published": "2026-12-25T08:00:48+00:00"
-    },
-    {
      "title": "Jake Paul’s boxing career at a crossroads after brutal knockout by Cédric Doumbé",
      "summary": "YouTuber-turned-boxer knocked out cold in sixth Anthony Joshua, Yamine Lamal watch from ringside Britain’s Cameron beats Mayer again to retain title In pictures: Jake Paul’s Christmas knockout nightma…",
      "image": "https://i.guim.co.uk/img/media/caad6b4dced876417fc8f0d3f4fde9f7d333721d/333_0_4274_3417/master/4274.jpg?width=140&quality=85&auto=format&fit=max&s=c1c25449ce7b0aaeaea610fece324bf9",
      "url": "https://www.theguardian.com/sport/2026/dec/24/jake-paul-cedric-doumbe-knockout-boxing-dubai-retirement",
      "source": "Guardian Sport",
      "published": "2026-12-24T23:25:20+00:00"
-    },
-    {
-     "title": "Take on BBC Sport's Christmas crossword",
-     "summary": "All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/98f2/live/d707ab70-fd6e-11f1-83aa-1be806eb3ef7.jpg",
-     "url": "https://www.bbc.co.uk/sport/articles/c5y44l9vk09yo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Sport",
-     "published": "2026-12-24T06:27:38+00:00"
     }
    ]
   }
