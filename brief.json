@@ -1,9 +1,105 @@
 {
- "generated": "2026-12-26T16:29:02.247539+00:00",
+ "generated": "2026-12-26T18:11:53.397905+00:00",
  "streams": {
   "world": {
    "label": "世界",
    "items": [
+    {
+     "title": "川普考慮對古巴動武　美媒：美軍10多架空中加油機抵佛羅里達州",
+     "summary": "美國總統川普權衡是否對古巴採取軍事行動之際，美國媒體根據開源航班追蹤資料指出，10多架美國空軍空中加油機於昨天與今天陸續飛抵佛羅里達州。 「邁阿密前鋒報」（Miami Herald）報導，...…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/world/breakingnews/5684734",
+     "source": "自由時報",
+     "published": "2026-12-26T18:00:04+00:00"
+    },
+    {
+     "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+     "summary": "First conflict-related deaths in Riyadh since October come as renewed fighting deepens Yemen’s humanitarian crisis.",
+     "image": "",
+     "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-26T17:54:47+00:00"
+    },
+    {
+     "title": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
+     "summary": "The first of three planned pauses in fighting for the holidays ended at 2101 GMT on Friday, just over an hour before the attack was reported.",
+     "image": "",
+     "url": "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
+     "source": "CNBC Top News",
+     "published": "2026-12-26T17:42:30+00:00"
+    },
+    {
+     "title": "Peruvians fight on Christmas Day to settle disputes",
+     "summary": "Members of Peru’s Chumbivilcas community celebrated Takanakuy on Christmas Day with voluntary fights to settle disputes.",
+     "image": "",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-26T17:24:30+00:00"
+    },
+    {
+     "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+     "summary": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
+     "image": "",
+     "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+     "source": "CNBC Top News",
+     "published": "2026-12-26T17:15:53+00:00"
+    },
+    {
+     "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+     "summary": "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut.",
+     "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F33%2Ff4f9e7fe4f24b9d53570fced2901%2Fap26360445108592.jpg",
+     "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
+     "source": "NPR News",
+     "published": "2026-12-26T17:13:16+00:00"
+    },
+    {
+     "title": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
+     "summary": "",
+     "image": "",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/moment-landslide-crashes-down-an-indonesian-hillside-on-christmas-day?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-26T17:05:04+00:00"
+    },
+    {
+     "title": "奈及利亞耶誕節食物發放再傳踩踏　至少20名婦女喪生",
+     "summary": "奈及利亞東北部包奇州州長與警方今天表示，當地發生踩踏事件，造成至少20名婦女死亡；這是奈國近日發放耶誕節食物期間發生的第2起踩踏意外。 美聯社報導，這起踩踏事件發生在包奇州（Bauchi）...…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/world/breakingnews/5684732",
+     "source": "自由時報",
+     "published": "2026-12-26T17:03:03+00:00"
+    },
+    {
+     "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
+     "summary": "An oil tanker caught fire after hitting a naval mine in the Strait of Hormuz, Iran’s navy said.",
+     "image": "",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-26T16:55:29+00:00"
+    },
+    {
+     "title": "中職》加盟台鋼雄鷹 前日本大賽冠軍強投說話了！",
+     "summary": "台鋼雄鷹今深夜宣布網羅新洋投日籍阿部翔太，他表示：「為了幫助台鋼雄鷹拿下隊史首座總冠軍，我會全力以赴，在場上奮力投球！今後也請大家多多為我加油！」 阿部翔太表示：「我...…",
+     "image": "",
+     "url": "https://sports.ltn.com.tw/news/breakingnews/5684731",
+     "source": "自由時報",
+     "published": "2026-12-26T16:55:00+00:00"
+    },
+    {
+     "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+     "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6630/live/dca7bb10-012e-11f2-b23c-992667df8a33.jpg",
+     "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": "2026-12-26T16:48:08+00:00"
+    },
+    {
+     "title": "中職》罕見深夜補強！台鋼網羅前日本隊國手 來台虐菜洪總讚嘆",
+     "summary": "台鋼雄鷹在2026年末的深夜宣布簽下新洋投日籍阿部翔太，過去在日本職棒效力歐力士猛牛6個球季，曾連兩年拿下20以上中繼點，直到今年都還有超過10場日本職棒一軍登板紀錄。1...…",
+     "image": "",
+     "url": "https://sports.ltn.com.tw/news/breakingnews/5684730",
+     "source": "自由時報",
+     "published": "2026-12-26T16:45:36+00:00"
+    },
     {
      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
      "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
@@ -11,70 +107,6 @@
      "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
      "published": "2026-12-26T16:14:23+00:00"
-    },
-    {
-     "title": "驚險！台中清水號誌桿「攔腰折斷」 楊典忠要求查明原因",
-     "summary": "台中市清水區五權東路昨（26日）晚間，一面交通號誌桿遭攔腰折斷，所幸深夜11時，人車稀少，未釀成交通事故，事發原因有待釐清。 市議員楊典忠指出，昨日深夜11時路過西寧國...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/life/breakingnews/5684724",
-     "source": "自由時報",
-     "published": "2026-12-26T16:07:31+00:00"
-    },
-    {
-     "title": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
-     "summary": "",
-     "image": "",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-26T15:46:05+00:00"
-    },
-    {
-     "title": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
-     "summary": "A crowd surged through a gate at an event in Bauchi state, a day after 19 people are killed in a crush in Calabar.",
-     "image": "",
-     "url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-26T15:43:43+00:00"
-    },
-    {
-     "title": "Hezbollah supporters block Beirut airport road as protests resume",
-     "summary": "Travellers were forced to haul their luggage on foot as Hezbollah supporters blocked roads leading to Beirut’s airport.",
-     "image": "",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-26T15:42:01+00:00"
-    },
-    {
-     "title": "AI助攻駭客！專家警告：2027年網攻速度更快 企業損失更大",
-     "summary": "美國財經媒體CNBC在24日報導，人工智慧（AI）輔助網路犯罪在2026年日益頻繁猖獗，打亂供應鏈、關鍵基礎建設與企業運作；但多名網路安全專家警告，隨著AI進步，2027年的網...…",
-     "image": "",
-     "url": "https://ec.ltn.com.tw/article/breakingnews/5684713",
-     "source": "自由時報",
-     "published": "2026-12-26T15:41:35+00:00"
-    },
-    {
-     "title": "輝達讓AI寫程式重現阿波羅11號登月 3分52秒影片光模型費就近1.5萬美元",
-     "summary": "〔AI頻道／綜合報導〕輝達（NVIDIA）研究團隊讓AI代理分工撰寫程式、建構3D場景、設計運鏡及挑選鏡頭，將1969年阿波羅11號從發射到登月的4天航程，濃縮成一部3分52秒的4K動畫。團隊估算，光...…",
-     "image": "",
-     "url": "https://ai.ltn.com.tw/article/breakingnews/5684716",
-     "source": "自由時報",
-     "published": "2026-12-26T15:35:43+00:00"
-    },
-    {
-     "title": "中國清華大學刷新SHA-512碰撞紀錄 推進至38輪、完整80輪尚未遭破解",
-     "summary": "〔AI頻道／綜合報導〕中國清華大學研究團隊在密碼學領域取得新進展，首度在37輪及38輪的簡化版SHA-512雜湊演算法中，成功讓兩筆內容不同的資料，產生完全相同的「數位指紋」。這種現象在密碼學上稱為「...…",
-     "image": "",
-     "url": "https://ai.ltn.com.tw/article/breakingnews/5684714",
-     "source": "自由時報",
-     "published": "2026-12-26T15:33:18+00:00"
-    },
-    {
-     "title": "Ukrainian war widow joins border guards after husband’s death",
-     "summary": "Mother of two Svitlana Trubacheva buried her husband, a Ukrainian border guard, twice. Now, she also serves as a guard.",
-     "image": "",
-     "url": "https://www.aljazeera.com/features/longform/2026/12/26/ukrainian-war-widow-joins-border-guards-after-husbands-death?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-26T15:27:40+00:00"
     },
     {
      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
@@ -93,50 +125,26 @@
      "published": "2026-12-26T15:15:50+00:00"
     },
     {
-     "title": "The stirring stories behind 12 of our favorite Global South photos from 2026",
+     "title": "From flying docs to studious shepherds: 12 of our favorite Global South photos",
      "summary": "In this age of video, the still photograph still exerts tremendous power. Here are highlights of our 2026 photo coverage from our global health and development team.",
      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2596x1460+0+0/resize/2596x1460!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F92%2Fdb%2F0ec1b11c42f5a73e6752ff29529b%2Fphoto-quad2.jpg",
      "url": "https://www.npr.org/2026/12/26/g-s1-158451/photos-photography-global-ebola-nuns",
      "source": "NPR News",
      "published": "2026-12-26T15:10:21+00:00"
-    },
-    {
-     "title": "Goldman Sachs says these stocks are too attractive to ignore in 2027",
-     "summary": "Goldman Sachs named a host of stocks that it said are compelling in 2027.",
-     "image": "",
-     "url": "https://www.cnbc.com/2026/12/26/goldmans-attractive-stocks-in-2027.html",
-     "source": "CNBC Top News",
-     "published": "2026-12-26T13:56:32+00:00"
-    },
-    {
-     "title": "Buffett's children remain in control at Berkshire... for now",
-     "summary": "The Estate of Warren E. Buffett is now the official owner of Berkshire Hathaway shares representing nearly 30% of the shareholders' voting power.",
-     "image": "",
-     "url": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
-     "source": "CNBC Top News",
-     "published": "2026-12-26T13:52:10+00:00"
-    },
-    {
-     "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-     "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6630/live/dca7bb10-012e-11f2-b23c-992667df8a33.jpg",
-     "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "published": "2026-12-26T13:50:26+00:00"
-    },
-    {
-     "title": "Russia resumes strikes across Ukraine after ceasefire ends",
-     "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg",
-     "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "published": "2026-12-26T13:05:14+00:00"
     }
    ]
   },
   "ai": {
    "label": "AI",
    "items": [
+    {
+     "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+     "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 205 # Comments: 86",
+     "image": "",
+     "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+     "source": "Hacker News Front Page",
+     "published": "2026-12-26T16:19:19+00:00"
+    },
     {
      "title": "韋伯望遠鏡可能首度捕捉宇宙初代恆星，遠古星系 Hebe 藏著「第三星族恆星」",
      "summary": "美國太空總署（NASA）的詹姆斯·韋伯太空望遠鏡（JWST），可能首次捕捉到宇宙最早期形成的恆星，也就是幾乎只 […]",
@@ -162,28 +170,28 @@
      "published": "2026-12-26T16:00:15+00:00"
     },
     {
-     "title": "Simpler, Faster, Alternative to Nix",
-     "summary": "Article URL: https://namios.dev/# Comments URL: https://news.ycombinator.com/item?id=51060641 Points: 171 # Comments: 88",
+     "title": "Using Opus 5.6? Check your projects/skills with another provider immediately",
+     "summary": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/ Comments URL: https://news.ycombinator.com/item?id=51062162 Points: 261 # Comments: 86",
      "image": "",
-     "url": "https://namios.dev/",
+     "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
      "source": "Hacker News Front Page",
-     "published": "2026-12-26T13:08:10+00:00"
+     "published": "2026-12-26T15:33:02+00:00"
     },
     {
-     "title": "Lost our home in Georgia to eminent domain for a data center",
-     "summary": "Article URL: https://twitter.com/Ansleysgarden/status/2135831753877016946 Comments URL: https://news.ycombinator.com/item?id=51060623 Points: 219 # Comments: 202",
+     "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+     "summary": "Article URL: https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna Comments URL: https://news.ycombinator.com/item?id=51062008 Points: 198 # Comments: 92",
      "image": "",
-     "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
+     "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
      "source": "Hacker News Front Page",
-     "published": "2026-12-26T13:05:59+00:00"
+     "published": "2026-12-26T15:20:23+00:00"
     },
     {
-     "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
-     "summary": "Best solution so far for configuring touch screens for Home Assistant - easy and beautiful! Would anyone recommend another solution? Comments URL: https://news.ycombinator.com/item?id=51059526 Points:…",
+     "title": "Everyone is building something and no one is using anything",
+     "summary": "We have a serious supply and demand problem in software right now. There are thousands of amazing non \"fire and forget slop\" projects being released every single day but no one is actually installing…",
      "image": "",
-     "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+     "url": "https://news.ycombinator.com/item?id=51061881",
      "source": "Hacker News Front Page",
-     "published": "2026-12-26T10:26:18+00:00"
+     "published": "2026-12-26T15:10:46+00:00"
     },
     {
      "title": "從 AI 融資破兆到 CCC 級債警訊！PIMCO 用 11 張圖解讀 2027 年信用分化",
@@ -192,14 +200,6 @@
      "url": "https://finance.technews.tw/2026/12/26/pimco-ccc/",
      "source": "科技新報 TechNews",
      "published": "2026-12-26T09:43:59+00:00"
-    },
-    {
-     "title": "End of an Era",
-     "summary": "Article URL: https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era Comments URL: https://news.ycombinator.com/item?id=51054158 Points: 777 # Comments: 657",
-     "image": "",
-     "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
-     "source": "Hacker News Front Page",
-     "published": "2026-12-25T21:29:57+00:00"
     },
     {
      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
@@ -215,12 +215,60 @@
    "label": "運動",
    "items": [
     {
-     "title": "Tottenham v Bournemouth, Everton v Sunderland and more: Boxing Day football – live",
-     "summary": "⚽️ Updates from Premier League, EFL and beyond ⚽️ Live scores | Premier League table | Top scorers ⚽️ Share your festive thoughts with Will via email The Championship early kick-offs are into injury t…",
-     "image": "https://i.guim.co.uk/img/media/dd613a8ec0bc2959c898a96a0cbab9301e28b349/185_0_2707_2166/master/2707.jpg?width=140&quality=85&auto=format&fit=max&s=3ca949d31c326ed37d9c0dd3d2416081",
-     "url": "https://www.theguardian.com/football/live/2026/dec/26/tottenham-bournemouth-everton-sunderland-fulham-brighton-ipswich-brentford-boxing-day-football-live",
+     "title": "Milwaukee Bucks waive Gary Trent Jr., he signs with Portland",
+     "summary": "Trent was at the center of the recent punishments handed down in the Bucks' salary-cap circumvention scandal.",
+     "image": "",
+     "url": "https://sports.yahoo.com/nba/articles/milwaukee-bucks-waive-gary-trent-175821557.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-26T17:58:21+00:00"
+    },
+    {
+     "title": "Hull City v Liverpool: Premier League – live",
+     "summary": "⚽️ Updates from the 5.30pm (GMT) Boxing Day match ⚽️ Live scores | Premier League table | Top scorers “I figured that I’d get in early and say that this game has me very nervous,” writes Cormac Culkee…",
+     "image": "https://i.guim.co.uk/img/media/38b891b81f99065a377a4405f285721d6b8a32f8/318_0_3575_2861/master/3575.jpg?width=140&quality=85&auto=format&fit=max&s=32f6c7aa4131186211ec5b3572dbef97",
+     "url": "https://www.theguardian.com/football/live/2026/dec/26/hull-city-v-liverpool-premier-league-live",
      "source": "Guardian Sport",
-     "published": "2026-12-26T16:12:58+00:00"
+     "published": "2026-12-26T17:57:27+00:00"
+    },
+    {
+     "title": "Six-try Bristol beat Newcastle to go top of Prem",
+     "summary": "Bristol clinch a bonus point 36-14 win over Newcastle Red Bulls to move top of the Prem table.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aeb9/live/bd9f4260-014c-11f2-b31d-41f86b6a9378.jpg",
+     "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cwzr5d5gy838o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Sport",
+     "published": "2026-12-26T17:20:21+00:00"
+    },
+    {
+     "title": "Steve Kerr gets ‘honest’ about stunning Steph Curry stat that explains Warriors’ struggles",
+     "summary": "“I think the fatigue from the last couple weeks showed tonight,” Kerr said. “You could see it with Steph.”",
+     "image": "https://media.zenfs.com/en/ny_post_sports_articles_389/1d9ea2ba21d8a7ccb76653e405101433.jpg",
+     "url": "https://sports.yahoo.com/nba/articles/steve-kerr-gets-honest-stunning-165030884.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-26T16:50:30+00:00"
+    },
+    {
+     "title": "LeBron James defends Lakers’ bubble championship: ‘People forget how great we were’",
+     "summary": "LeBron James led the Lakers to a championship in 2020 during the COVID-19 pandemic, snapping a 10-year title drought.",
+     "image": "https://media.zenfs.com/en/ny_post_sports_articles_389/ca46c336d1a51b188208b0fe84671182.jpg",
+     "url": "https://sports.yahoo.com/nba/articles/lebron-james-defends-lakers-bubble-164621950.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-26T16:46:21+00:00"
+    },
+    {
+     "title": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
+     "summary": "Leeds United's Ilia Gruev scored a calamitous own goal in their defeat at Aston Villa - where does it rank in the list of shocking own goals?",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/36b0/live/ed0442b0-0144-11f2-a84a-8b8cbb0ee789.jpg",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Sport",
+     "published": "2026-12-26T16:28:27+00:00"
+    },
+    {
+     "title": "LeBron James, Bronny make history in first NBA matchup against each other: 'It felt like the backyard'",
+     "summary": "The James duo played alongside one another with the Lakers, but now they're on opposing teams",
+     "image": "https://sportshub.cbsistatic.com/i/2026/12/26/6f59d96f-4300-4aca-835b-08741c483cde/lebron-bronny-imagn.png",
+     "url": "https://www.cbssports.com/nba/news/lebron-james-bronny-first-nba-matchup-lakers-76ers/",
+     "source": "CBS Sports NBA",
+     "published": "2026-12-26T16:27:24+00:00"
     },
     {
      "title": "Bavuma battles before England dismiss South Africa for 247",
@@ -239,12 +287,12 @@
      "published": "2026-12-26T15:59:30+00:00"
     },
     {
-     "title": "Pochettino wants Man Utd players to ignore transfer rumours",
-     "summary": "Manchester United head coach Mauricio Pochettino tells his squad not to listen to transfer rumours, saying his \"office is open 24/7\" if players are concerned about their futures.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/515c/live/efb40b50-0142-11f2-a84a-8b8cbb0ee789.jpg",
-     "url": "https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Sport",
-     "published": "2026-12-26T15:56:53+00:00"
+     "title": "Raptors looking for bounceback in Orlando",
+     "summary": "The shorthanded Raptors could use a win against the equally shorthanded Magic",
+     "image": "https://media.zenfs.com/en/sb_nation_articles_115/ecf91563f2bdf330503ac83e82b65941.jpg",
+     "url": "https://sports.yahoo.com/nba/articles/raptors-looking-bounceback-orlando-155525012.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-26T15:55:25+00:00"
     },
     {
      "title": "2026 NBA betting promos: Get almost $4,000 in bonuses for top online betting apps, sportsbooks on December 26",
@@ -255,52 +303,12 @@
      "published": "2026-12-26T15:37:21+00:00"
     },
     {
-     "title": "Nikola Jokić notches 7th triple-double of the season, Jamal Murray scores 27 in Nuggets' Christmas Day win over Warriors",
-     "summary": "With his seven triple-doubles so far this season, Jokić has three more than the Rockets' Alperin Şengün.",
-     "image": "",
-     "url": "https://sports.yahoo.com/nba/article/nikola-jokic-notches-7th-triple-double-of-the-season-jamal-murray-scores-27-in-nuggets-christmas-day-win-over-warriors-145108004.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-26T14:51:08+00:00"
-    },
-    {
      "title": "Winners and losers of NBA's Christmas slate: LeBron James wins in LA return; Nikola Jokić posts triple-double",
      "summary": "We had a packed five-game schedule on Christmas Day and we covered it all",
      "image": "https://sportshub.cbsistatic.com/i/2026/12/26/ae55a316-bbd9-4a89-8282-5c55975a1693/lebron-james-bronny-getty.png",
      "url": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/",
      "source": "CBS Sports NBA",
      "published": "2026-12-26T14:14:36+00:00"
-    },
-    {
-     "title": "What we learned from the Spurs win over the Knicks",
-     "summary": "Sometimes regular season wins feel like they count extra, considering the history with an opponent.",
-     "image": "https://media.zenfs.com/en/sb_nation_articles_115/f2f2896b5282390214d10f64e2b1e654.jpg",
-     "url": "https://sports.yahoo.com/nba/articles/learned-spurs-win-over-knicks-140000104.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-26T14:00:00+00:00"
-    },
-    {
-     "title": "Jared McCain Erupts For OKC On Christmas Day",
-     "summary": "Christmas Day was a great day for Jared McCain",
-     "image": "https://media.zenfs.com/en/sb_nation_articles_115/5d41c59fc74b79e32f0e747dcd4185d2.jpg",
-     "url": "https://sports.yahoo.com/nba/articles/jared-mccain-erupts-okc-christmas-132800045.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-26T13:28:00+00:00"
-    },
-    {
-     "title": "Rockets still sitting pretty in Xmas NBA Power Rankings",
-     "summary": "The Xmas Power Rankings already updates after some losses yesterday.",
-     "image": "https://media.zenfs.com/en/sb_nation_articles_115/9d2876e8e8bc8ee54244b382750518f2.jpg",
-     "url": "https://sports.yahoo.com/nba/articles/rockets-still-sitting-pretty-xmas-130320116.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-26T13:03:20+00:00"
-    },
-    {
-     "title": "'It felt like the backyard' - LeBron and Bronny make father-son history",
-     "summary": "LeBron and Bronny James make history as the first father-son duo to play against each other in an NBA game.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa63/live/a4b5dc00-0106-11f2-83aa-1be806eb3ef7.jpg",
-     "url": "https://www.bbc.co.uk/sport/basketball/articles/c98rrj3zy816o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Sport",
-     "published": "2026-12-26T08:53:15+00:00"
     },
     {
      "title": "Jake Paul vows to fight on after ‘embarrassing’ knockout loss to Doumbé",
@@ -333,14 +341,6 @@
      "url": "https://www.theguardian.com/sport/2026/dec/25/nfl-christmas-day-games-2026-scores-results-roundup",
      "source": "Guardian Sport",
      "published": "2026-12-25T21:34:43+00:00"
-    },
-    {
-     "title": "76ers vs. Lakers picks, odds, prediction, NBA Christmas Day: Use Kalshi promo code CBSSPORTS55 for $55 bonus",
-     "summary": "Here's how users can make NBA predictions for 76ers vs. Lakers on Christmas Day",
-     "image": "https://sportshub.cbsistatic.com/i/2026/10/22/19a6cd59-5bf6-41ec-96a5-40ba26e6b016/lebron-james.jpg",
-     "url": "https://www.cbssports.com/prediction/news/76ers-lakers-picks-odds-prediction-nba-christmas-day-use-kalshi-promo-code-cbssports-for-55-bonus/",
-     "source": "CBS Sports NBA",
-     "published": "2026-12-25T20:27:10+00:00"
     }
    ]
   }
