@@ -1,16 +1,88 @@
 {
- "generated": "2026-12-26T18:11:53.397905+00:00",
+ "generated": "2026-12-26T20:11:58.351519+00:00",
  "streams": {
   "world": {
    "label": "世界",
    "items": [
     {
-     "title": "川普考慮對古巴動武　美媒：美軍10多架空中加油機抵佛羅里達州",
-     "summary": "美國總統川普權衡是否對古巴採取軍事行動之際，美國媒體根據開源航班追蹤資料指出，10多架美國空軍空中加油機於昨天與今天陸續飛抵佛羅里達州。 「邁阿密前鋒報」（Miami Herald）報導，...…",
+     "title": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
+     "summary": "The first of three planned pauses in fighting for the holidays ended at 2101 GMT on Friday, just over an hour before the attack was reported.",
      "image": "",
-     "url": "https://news.ltn.com.tw/news/world/breakingnews/5684734",
+     "url": "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
+     "source": "CNBC Top News",
+     "published": "2026-12-26T20:05:20+00:00"
+    },
+    {
+     "title": "南蘇丹軍用直升機墜毀　機上15人全數罹難",
+     "summary": "3名南蘇丹官員今天表示，一架載運受傷士兵的軍用直升機因技術故障緊急迫降，重新起飛後在半空中爆炸墜毀，機上15人全數罹難。 法新社報導，這些官員指出，這起昨天發生在瓦拉普州（Warrap）的...…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/world/breakingnews/5684741",
      "source": "自由時報",
-     "published": "2026-12-26T18:00:04+00:00"
+     "published": "2026-12-26T19:45:07+00:00"
+    },
+    {
+     "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
+     "summary": "Voluntary evacuation comes as powerful El Nino continues to fuel extreme weather and flooding across Latin America.",
+     "image": "",
+     "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-26T19:31:34+00:00"
+    },
+    {
+     "title": "Can the US block China’s access to AI chips?",
+     "summary": "Trump says he will sign a bill tightening export controls.",
+     "image": "",
+     "url": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-26T19:04:00+00:00"
+    },
+    {
+     "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+     "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eac0/live/bf189e20-015b-11f2-bc13-2bdd798e3731.jpg",
+     "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": "2026-12-26T19:03:59+00:00"
+    },
+    {
+     "title": "真主黨黎巴嫩首都機場外抗議　堆沙堤阻礙旅客進出",
+     "summary": "黎巴嫩軍事與政治組織真主黨（Hezbollah）今天在首都貝魯特機場外發起靜坐抗議，還在道路上堆起沙堤，阻礙旅客進出長達數小時。 路透社報導，伊朗支持的真主黨已持續抗議數週，試圖迫使黎巴嫩...…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/world/breakingnews/5684738",
+     "source": "自由時報",
+     "published": "2026-12-26T19:00:07+00:00"
+    },
+    {
+     "title": "《TAIPEI TIMES》 Insiders say DPP honing strategy for 2028 vote",
+     "summary": "By Chen Cheng-yu and Jonathan Chin / Staff reporter, with staff writer The Democratic Progressive...…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/focus/breakingnews/5684696",
+     "source": "自由時報",
+     "published": "2026-12-26T19:00:00+00:00"
+    },
+    {
+     "title": "《TAIPEI TIMES》 Lu Shiow-yen reiterates support for KMT-TPP pact",
+     "summary": "By Lu Hsien-Hsiu and Jake Chung / Staff reporter, with staff writer Former Taichung mayor Lu Sh...…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/focus/breakingnews/5684697",
+     "source": "自由時報",
+     "published": "2026-12-26T19:00:00+00:00"
+    },
+    {
+     "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+     "summary": "Zelenskyy warns that Moscow is stockpiling missiles for a new 'massive' strike before the end of the year.",
+     "image": "",
+     "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-26T18:44:12+00:00"
+    },
+    {
+     "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+     "summary": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6073/live/48b2de40-0150-11f2-857b-116d6e26972c.jpg",
+     "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": "2026-12-26T18:27:47+00:00"
     },
     {
      "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
@@ -19,22 +91,6 @@
      "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
      "source": "Al Jazeera",
      "published": "2026-12-26T17:54:47+00:00"
-    },
-    {
-     "title": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
-     "summary": "The first of three planned pauses in fighting for the holidays ended at 2101 GMT on Friday, just over an hour before the attack was reported.",
-     "image": "",
-     "url": "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
-     "source": "CNBC Top News",
-     "published": "2026-12-26T17:42:30+00:00"
-    },
-    {
-     "title": "Peruvians fight on Christmas Day to settle disputes",
-     "summary": "Members of Peru’s Chumbivilcas community celebrated Takanakuy on Christmas Day with voluntary fights to settle disputes.",
-     "image": "",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-26T17:24:30+00:00"
     },
     {
      "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
@@ -53,68 +109,12 @@
      "published": "2026-12-26T17:13:16+00:00"
     },
     {
-     "title": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
-     "summary": "",
-     "image": "",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/moment-landslide-crashes-down-an-indonesian-hillside-on-christmas-day?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-26T17:05:04+00:00"
-    },
-    {
-     "title": "奈及利亞耶誕節食物發放再傳踩踏　至少20名婦女喪生",
-     "summary": "奈及利亞東北部包奇州州長與警方今天表示，當地發生踩踏事件，造成至少20名婦女死亡；這是奈國近日發放耶誕節食物期間發生的第2起踩踏意外。 美聯社報導，這起踩踏事件發生在包奇州（Bauchi）...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/world/breakingnews/5684732",
-     "source": "自由時報",
-     "published": "2026-12-26T17:03:03+00:00"
-    },
-    {
-     "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
-     "summary": "An oil tanker caught fire after hitting a naval mine in the Strait of Hormuz, Iran’s navy said.",
-     "image": "",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-26T16:55:29+00:00"
-    },
-    {
-     "title": "中職》加盟台鋼雄鷹 前日本大賽冠軍強投說話了！",
-     "summary": "台鋼雄鷹今深夜宣布網羅新洋投日籍阿部翔太，他表示：「為了幫助台鋼雄鷹拿下隊史首座總冠軍，我會全力以赴，在場上奮力投球！今後也請大家多多為我加油！」 阿部翔太表示：「我...…",
-     "image": "",
-     "url": "https://sports.ltn.com.tw/news/breakingnews/5684731",
-     "source": "自由時報",
-     "published": "2026-12-26T16:55:00+00:00"
-    },
-    {
      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
      "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6630/live/dca7bb10-012e-11f2-b23c-992667df8a33.jpg",
      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
      "published": "2026-12-26T16:48:08+00:00"
-    },
-    {
-     "title": "中職》罕見深夜補強！台鋼網羅前日本隊國手 來台虐菜洪總讚嘆",
-     "summary": "台鋼雄鷹在2026年末的深夜宣布簽下新洋投日籍阿部翔太，過去在日本職棒效力歐力士猛牛6個球季，曾連兩年拿下20以上中繼點，直到今年都還有超過10場日本職棒一軍登板紀錄。1...…",
-     "image": "",
-     "url": "https://sports.ltn.com.tw/news/breakingnews/5684730",
-     "source": "自由時報",
-     "published": "2026-12-26T16:45:36+00:00"
-    },
-    {
-     "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-     "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7863/live/ff0de870-0136-11f2-a84a-8b8cbb0ee789.jpg",
-     "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "published": "2026-12-26T16:14:23+00:00"
-    },
-    {
-     "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-     "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
-     "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "published": "2026-12-26T15:19:58+00:00"
     },
     {
      "title": "Water upgrade delays holding up 67,000 new homes in England and Wales, survey finds",
@@ -138,8 +138,16 @@
    "label": "AI",
    "items": [
     {
+     "title": "Ask HN: What is with the whole stop reading code posts?",
+     "summary": "TLDR; Code is the most precise behavior specification of a program. Natural language does not offer a precise substitute. Even if we don’t write code, reading code produces the best mental model of wh…",
+     "image": "",
+     "url": "https://news.ycombinator.com/item?id=51063238",
+     "source": "Hacker News Front Page",
+     "published": "2026-12-26T16:42:17+00:00"
+    },
+    {
      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-     "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 205 # Comments: 86",
+     "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 460 # Comments: 179",
      "image": "",
      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
      "source": "Hacker News Front Page",
@@ -170,28 +178,20 @@
      "published": "2026-12-26T16:00:15+00:00"
     },
     {
-     "title": "Using Opus 5.6? Check your projects/skills with another provider immediately",
-     "summary": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/ Comments URL: https://news.ycombinator.com/item?id=51062162 Points: 261 # Comments: 86",
+     "title": "If using Opus 5.6, check your projects and skills with a different provider",
+     "summary": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/ Comments URL: https://news.ycombinator.com/item?id=51062162 Points: 373 # Comments: 162",
      "image": "",
      "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
      "source": "Hacker News Front Page",
      "published": "2026-12-26T15:33:02+00:00"
     },
     {
-     "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
-     "summary": "Article URL: https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna Comments URL: https://news.ycombinator.com/item?id=51062008 Points: 198 # Comments: 92",
+     "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+     "summary": "Article URL: https://github.com/CyberTofue/Superintelligence-1 Comments URL: https://news.ycombinator.com/item?id=51062125 Points: 176 # Comments: 110",
      "image": "",
-     "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+     "url": "https://github.com/CyberTofue/Superintelligence-1",
      "source": "Hacker News Front Page",
-     "published": "2026-12-26T15:20:23+00:00"
-    },
-    {
-     "title": "Everyone is building something and no one is using anything",
-     "summary": "We have a serious supply and demand problem in software right now. There are thousands of amazing non \"fire and forget slop\" projects being released every single day but no one is actually installing…",
-     "image": "",
-     "url": "https://news.ycombinator.com/item?id=51061881",
-     "source": "Hacker News Front Page",
-     "published": "2026-12-26T15:10:46+00:00"
+     "published": "2026-12-26T15:29:30+00:00"
     },
     {
      "title": "從 AI 融資破兆到 CCC 級債警訊！PIMCO 用 11 張圖解讀 2027 年信用分化",
@@ -215,20 +215,76 @@
    "label": "運動",
    "items": [
     {
-     "title": "Milwaukee Bucks waive Gary Trent Jr., he signs with Portland",
-     "summary": "Trent was at the center of the recent punishments handed down in the Bucks' salary-cap circumvention scandal.",
-     "image": "",
-     "url": "https://sports.yahoo.com/nba/articles/milwaukee-bucks-waive-gary-trent-175821557.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-26T17:58:21+00:00"
+     "title": "The NBA will never be able to take back Christmas from the NFL, but here are three ways Adam Silver can try",
+     "summary": "Adam Silver can spice up the NBA on Christmas starting by bringing back the special jerseys",
+     "image": "https://sportshub.cbsistatic.com/i/2026/12/26/21963747-9d92-4745-9b63-3b594774135b/untitled-design-2026-12-26t105012-843.png",
+     "url": "https://www.cbssports.com/nba/news/nba-take-back-christmas-from-nfl-three-ways-adam-silver-can-try/",
+     "source": "CBS Sports NBA",
+     "published": "2026-12-26T19:56:22+00:00"
     },
     {
-     "title": "Hull City v Liverpool: Premier League – live",
-     "summary": "⚽️ Updates from the 5.30pm (GMT) Boxing Day match ⚽️ Live scores | Premier League table | Top scorers “I figured that I’d get in early and say that this game has me very nervous,” writes Cormac Culkee…",
-     "image": "https://i.guim.co.uk/img/media/38b891b81f99065a377a4405f285721d6b8a32f8/318_0_3575_2861/master/3575.jpg?width=140&quality=85&auto=format&fit=max&s=32f6c7aa4131186211ec5b3572dbef97",
+     "title": "Hull City 1-1 Liverpool: Premier League – as it happened",
+     "summary": "John Egan scored a controversial equaliser after Alexis Mac Allister headed Liverpool in front “I figured that I’d get in early and say that this game has me very nervous,” writes Cormac Culkeen . “ N…",
+     "image": "https://i.guim.co.uk/img/media/58408b587de504ff97aa2d4258145fa73da906f9/276_99_2337_1870/master/2337.jpg?width=140&quality=85&auto=format&fit=max&s=b3872f661ae8042adb2bc05e90e49375",
      "url": "https://www.theguardian.com/football/live/2026/dec/26/hull-city-v-liverpool-premier-league-live",
      "source": "Guardian Sport",
-     "published": "2026-12-26T17:57:27+00:00"
+     "published": "2026-12-26T19:46:04+00:00"
+    },
+    {
+     "title": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
+     "summary": "How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dd11/live/547b7f80-015e-11f2-bc13-2bdd798e3731.jpg",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Sport",
+     "published": "2026-12-26T19:34:43+00:00"
+    },
+    {
+     "title": "LeBron James’ dig at Lakers fans goes viral as 76ers dominate on Christmas",
+     "summary": "LeBron James was greeted with a mix of cheers and boos at Crypto.com Arena on Christmas Day. It was the first time James had played on the Lakers’ court since...",
+     "image": "https://media.zenfs.com/en/ny_post_sports_articles_389/cef0f25ab0de9f1ea64106a92acc5989.jpg",
+     "url": "https://sports.yahoo.com/nba/articles/lebron-james-dig-lakers-fans-192255208.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-26T19:22:55+00:00"
+    },
+    {
+     "title": "Rooney says Moyes criticism is unfair, but can he survive latest slump?",
+     "summary": "Boos greeted the final whistle at Everton as they lost to Sunderland, extending their winless run to seven games, but can David Moyes turn things around?",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/39fe/live/c712c580-0159-11f2-bc13-2bdd798e3731.jpg",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Sport",
+     "published": "2026-12-26T19:22:15+00:00"
+    },
+    {
+     "title": "Bulls upgrade rookie Caleb Wilson to probable for Saturday's game vs. Pistons after extended absence with hand injury",
+     "summary": "Wilson has been sidelined for more than six weeks due to hand surgery.",
+     "image": "",
+     "url": "https://sports.yahoo.com/nba/breaking-news/article/bulls-upgrade-rookie-caleb-wilson-to-probable-for-saturdays-game-vs-pistons-after-extended-absence-with-hand-injury-195528609.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-26T19:01:40+00:00"
+    },
+    {
+     "title": "Knicks make it official, sign Karl-Anthony Towns to a big extension",
+     "summary": "The news broke on Christmas Eve. Two days later, the Knicks confirm Karl-Anthony Towns is staying put. Here's what is in the deal.",
+     "image": "",
+     "url": "https://sports.yahoo.com/nba/articles/knicks-official-sign-karl-anthony-185858719.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-26T18:58:58+00:00"
+    },
+    {
+     "title": "DeMar DeRozan not with Nuggets, sides reportedly discussing future",
+     "summary": "DeRozan has seen his role shrink this season with the Nuggets, especially since the Aaron Gordon trade.",
+     "image": "",
+     "url": "https://sports.yahoo.com/nba/articles/demar-derozan-not-nuggets-sides-184453665.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-26T18:44:53+00:00"
+    },
+    {
+     "title": "Knicks, Karl-Anthony Towns agree to four-year, $220 million contract extension: Grading the deal",
+     "summary": "Despite trade rumors amid a disappointing season, this long-term deal looks like a rededication to the Knicks core",
+     "image": "https://sportshub.cbsistatic.com/i/2026/12/24/3f6c5cde-b37d-4cdc-9f5a-3c31c06e4e8b/kat-getty-1.png",
+     "url": "https://www.cbssports.com/nba/news/knicks-karl-anthony-towns-contract-extension/",
+     "source": "CBS Sports NBA",
+     "published": "2026-12-26T18:26:48+00:00"
     },
     {
      "title": "Six-try Bristol beat Newcastle to go top of Prem",
@@ -237,30 +293,6 @@
      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cwzr5d5gy838o?at_medium=RSS&at_campaign=rss",
      "source": "BBC Sport",
      "published": "2026-12-26T17:20:21+00:00"
-    },
-    {
-     "title": "Steve Kerr gets ‘honest’ about stunning Steph Curry stat that explains Warriors’ struggles",
-     "summary": "“I think the fatigue from the last couple weeks showed tonight,” Kerr said. “You could see it with Steph.”",
-     "image": "https://media.zenfs.com/en/ny_post_sports_articles_389/1d9ea2ba21d8a7ccb76653e405101433.jpg",
-     "url": "https://sports.yahoo.com/nba/articles/steve-kerr-gets-honest-stunning-165030884.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-26T16:50:30+00:00"
-    },
-    {
-     "title": "LeBron James defends Lakers’ bubble championship: ‘People forget how great we were’",
-     "summary": "LeBron James led the Lakers to a championship in 2020 during the COVID-19 pandemic, snapping a 10-year title drought.",
-     "image": "https://media.zenfs.com/en/ny_post_sports_articles_389/ca46c336d1a51b188208b0fe84671182.jpg",
-     "url": "https://sports.yahoo.com/nba/articles/lebron-james-defends-lakers-bubble-164621950.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-26T16:46:21+00:00"
-    },
-    {
-     "title": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
-     "summary": "Leeds United's Ilia Gruev scored a calamitous own goal in their defeat at Aston Villa - where does it rank in the list of shocking own goals?",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/36b0/live/ed0442b0-0144-11f2-a84a-8b8cbb0ee789.jpg",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Sport",
-     "published": "2026-12-26T16:28:27+00:00"
     },
     {
      "title": "LeBron James, Bronny make history in first NBA matchup against each other: 'It felt like the backyard'",
@@ -279,36 +311,12 @@
      "published": "2026-12-26T16:04:16+00:00"
     },
     {
-     "title": "Lulamba becomes joint-youngest King George winner",
-     "summary": "Five-year-old Lulamba surges to a spectacular victory to become the youngest horse in 76 years to win the King George VI Chase.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/39b3/live/d87ee1d0-0142-11f2-a84a-8b8cbb0ee789.jpg",
-     "url": "https://www.bbc.co.uk/sport/horse-racing/articles/c94ggjdzrngvo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Sport",
-     "published": "2026-12-26T15:59:30+00:00"
-    },
-    {
-     "title": "Raptors looking for bounceback in Orlando",
-     "summary": "The shorthanded Raptors could use a win against the equally shorthanded Magic",
-     "image": "https://media.zenfs.com/en/sb_nation_articles_115/ecf91563f2bdf330503ac83e82b65941.jpg",
-     "url": "https://sports.yahoo.com/nba/articles/raptors-looking-bounceback-orlando-155525012.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-26T15:55:25+00:00"
-    },
-    {
      "title": "2026 NBA betting promos: Get almost $4,000 in bonuses for top online betting apps, sportsbooks on December 26",
      "summary": "Top NBA betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
      "image": "https://sportshub.cbsistatic.com/i/2026/12/26/96504095-44a8-496b-8e05-bb84bfff3c3a/devin-booker-suns.jpg",
      "url": "https://www.cbssports.com/betting/news/2026-nba-betting-promos-get-almost-4000-bonuses-top-online-betting-apps-sportsbooks-december-26/",
      "source": "CBS Sports NBA",
      "published": "2026-12-26T15:37:21+00:00"
-    },
-    {
-     "title": "Winners and losers of NBA's Christmas slate: LeBron James wins in LA return; Nikola Jokić posts triple-double",
-     "summary": "We had a packed five-game schedule on Christmas Day and we covered it all",
-     "image": "https://sportshub.cbsistatic.com/i/2026/12/26/ae55a316-bbd9-4a89-8282-5c55975a1693/lebron-james-bronny-getty.png",
-     "url": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/",
-     "source": "CBS Sports NBA",
-     "published": "2026-12-26T14:14:36+00:00"
     },
     {
      "title": "Jake Paul vows to fight on after ‘embarrassing’ knockout loss to Doumbé",
@@ -325,14 +333,6 @@
      "url": "https://www.theguardian.com/sport/2026/dec/25/lebron-james-bronny-father-son-nba-christmas-lakers-sixers",
      "source": "Guardian Sport",
      "published": "2026-12-26T01:58:23+00:00"
-    },
-    {
-     "title": "Gary Trent Jr. released by Bucks after NBA punishment, expected to sign with Blazers, per report",
-     "summary": "Trent Jr.'s tenure with the Bucks ends after massive penalties for cap circumvention and he will now reportedly return to Portland",
-     "image": "https://sportshub.cbsistatic.com/i/2026/12/25/cca6f501-0c32-4eba-b3f0-c15fa27f38b7/trent-getty-2.png",
-     "url": "https://www.cbssports.com/nba/news/gary-trent-jr-bucks-release-salary-cap-circumvention-trail-blazers/",
-     "source": "CBS Sports NBA",
-     "published": "2026-12-25T22:26:24+00:00"
     },
     {
      "title": "NFL Christmas roundup: Allen lifts Bills past Denver as Bears clinch playoff spot and Seahawks top Rams",
