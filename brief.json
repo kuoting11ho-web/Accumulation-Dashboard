@@ -1,48 +1,96 @@
 {
- "generated": "2026-12-27T18:30:35.185688+00:00",
+ "generated": "2026-12-27T20:47:09.555124+00:00",
  "streams": {
   "world": {
    "label": "世界",
    "items": [
     {
-     "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-     "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d6d/live/b359e8e0-0206-11f2-83aa-1be806eb3ef7.jpg",
-     "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+     "title": "擔憂政治與AI不確定性　美國民眾增加買槍囤糧",
+     "summary": "美國民眾在期中選舉後出現囤積武器與糧食飲水的現象。槍枝銷售激增反映出美國人對2027年的憂慮，包括對華府政局可能動盪，以及AI進步恐超出人類控制範圍。 Axios新聞網報導，關注槍械新聞與...…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/world/breakingnews/5685382",
+     "source": "自由時報",
+     "published": "2026-12-27T20:21:03+00:00"
+    },
+    {
+     "title": "Polls close in Serbia's election for new president weeks after Vučić ousted",
+     "summary": "The campaign has been overshadowed by a factory explosion earlier this month, in which 20 people were killed and 1,800 were injured.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b88/live/24789bd0-0206-11f2-a9ee-63164e9a10c6.jpg",
+     "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
-     "published": "2026-12-27T18:18:37+00:00"
+     "published": "2026-12-27T20:01:39+00:00"
     },
     {
-     "title": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
-     "summary": "Ethiopia’s Minister Advisor for East African Affairs, denies RSF forces launched attacks from Ethiopian territory.",
+     "title": "Can Iraq’s PM bring armed factions under government control?",
+     "summary": "He has pledged to end their activities within six months.",
      "image": "",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss",
+     "url": "https://www.aljazeera.com/video/inside-story/2026/12/27/can-iraqs-pm-bring-armed-factions-under-government-control?traffic_source=rss",
      "source": "Al Jazeera",
-     "published": "2026-12-27T18:04:36+00:00"
+     "published": "2026-12-27T19:53:49+00:00"
     },
     {
-     "title": "Ebola cases soar to 14,000 in DR Congo",
-     "summary": "A sharp surge from the previous day's numbers and the latest in the country's fastest-growing Ebola outbreak.",
-     "image": "",
-     "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-27T18:01:45+00:00"
+     "title": "Caribbean countries offer to mediate talks between Cuba and the US",
+     "summary": "Caricom regional bloc says it ‘stands ready to engage’ with both governments amid tensions The Caribbean Community (Caricom) on Sunday offered to mediate talks between Cuba and the US, as speculation…",
+     "image": "https://i.guim.co.uk/img/media/f6cd11c813188df8c86aac5f98d3276ec400e2b1/0_0_3573_2858/master/3573.jpg?width=140&quality=85&auto=format&fit=max&s=a37baf0ba073fc35abdb18e775c4c7a1",
+     "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
+     "source": "Guardian World",
+     "published": "2026-12-27T19:52:14+00:00"
     },
     {
-     "title": "Helicopter crash in Nepal kills all four on board",
-     "summary": "The aircraft was carrying workers and construction supplies to a hydroelectric power project.",
+     "title": "Sudan declares Ethiopia an aggressor state over alleged attacks",
+     "summary": "Sudan’s has declared Ethiopia an aggressor state, accusing it of launching attacks from its territory on December 25.",
      "image": "",
-     "url": "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss",
      "source": "Al Jazeera",
-     "published": "2026-12-27T17:59:10+00:00"
+     "published": "2026-12-27T19:27:35+00:00"
     },
     {
-     "title": "Wartime budget leaves Iranian workers facing runaway inflation",
-     "summary": "Salaries are getting big increases, but still fail to keep up with one of the highest inflation rates in the world.",
+     "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
+     "summary": "Caribbean leaders join other governments in calling for restraint as Trump weighs military action against the island.",
      "image": "",
-     "url": "https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation?traffic_source=rss",
+     "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
      "source": "Al Jazeera",
-     "published": "2026-12-27T17:54:48+00:00"
+     "published": "2026-12-27T19:20:39+00:00"
+    },
+    {
+     "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+     "summary": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
+     "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9e%2Fa9%2F6cf2b7404c608b1806c648917e55%2Fap26355333235106.jpg",
+     "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+     "source": "NPR News",
+     "published": "2026-12-27T19:07:38+00:00"
+    },
+    {
+     "title": "Manchester United beat Nottingham Forest 2-0 to move out of relegation zone",
+     "summary": "Youri Tielemans and Marcus Rashford goals help United climb off the bottom of the Premier League; Chelsea beat Coventry.",
+     "image": "",
+     "url": "https://www.aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-27T19:04:23+00:00"
+    },
+    {
+     "title": "《TAIPEI TIMES》 All Chinese navigation devices removed, NSB says",
+     "summary": "SUSPICION: The manufacturer of the equipment claimed to be registered in the US and Singapore, but i...…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/focus/breakingnews/5685338",
+     "source": "自由時報",
+     "published": "2026-12-27T19:00:00+00:00"
+    },
+    {
+     "title": "《TAIPEI TIMES》 Temperatures could drop below 10°C today",
+     "summary": "/ Staff writer, with CNA Low-temperature alerts are to remain in effect through this morning, w...…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/focus/breakingnews/5685342",
+     "source": "自由時報",
+     "published": "2026-12-27T19:00:00+00:00"
+    },
+    {
+     "title": "《TAIPEI TIMES》 Councilor-elect, aide face China charges",
+     "summary": "WIN IN QUESTION: Weng allegedly organized a six-day trip to China, offered to participants at a redu...…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/focus/breakingnews/5685341",
+     "source": "自由時報",
+     "published": "2026-12-27T19:00:00+00:00"
     },
     {
      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
@@ -53,44 +101,12 @@
      "published": "2026-12-27T17:51:10+00:00"
     },
     {
-     "title": "憂美對古巴動武　加勒比海共同體表態願斡旋",
-     "summary": "隨外界日益擔心華府恐採軍事行動推翻古巴的共黨政府，加勒比海共同體（CARICOM）今天提出願居中斡旋古巴與美國的談判。 法新社報導，由區域內23個國家地區組成的加勒比海共同體表示，他們「隨...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/world/breakingnews/5685371",
-     "source": "自由時報",
-     "published": "2026-12-27T17:30:07+00:00"
-    },
-    {
-     "title": "紐時：美軍機密報告揭伊朗戰爭失誤　不改恐難贏中國",
-     "summary": "美國空軍委外的一項機密研究指出，美軍於伊朗戰爭初期在作戰規劃、目標鎖定及通聯方面有連串嚴重失誤，直言若不解決這些問題，在面對中國等實力更強大對手時恐陷極度劣勢。 紐約時報引述知情人士透露，...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/world/breakingnews/5685368",
-     "source": "自由時報",
-     "published": "2026-12-27T17:03:03+00:00"
-    },
-    {
      "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
      "summary": "Thousands tried to pass through small entrances at venue in Yaoundé At ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a concert ‌b…",
      "image": "https://i.guim.co.uk/img/media/a1a0ef587e5d6c37e99eb525b123a41093768d8f/158_0_1737_1390/master/1737.jpg?width=140&quality=85&auto=format&fit=max&s=49b2c939720415c1cbf4187efc2e7d96",
      "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
      "source": "Guardian World",
      "published": "2026-12-27T16:48:23+00:00"
-    },
-    {
-     "title": "財運比2027跨年煙火還閃！4星座開局大吉 4運齊飛",
-     "summary": "〔娛樂頻道／綜合報導〕2026年最後一週藏著大反轉！占星專家安德魯報喜，只要撐過週三和週四「這兩天」鳥事，元旦過後準備迎來神救援！其中有4個星座更是強勢開掛，宛如提前收到新年大紅包，過去幫人收的...…",
-     "image": "",
-     "url": "https://ent.ltn.com.tw/news/breakingnews/5685360",
-     "source": "自由時報",
-     "published": "2026-12-27T16:36:00+00:00"
-    },
-    {
-     "title": "小粉紅稱海參崴自古屬中國被俄制裁 矢板明夫：戰狼變小綿羊",
-     "summary": "近日傳出一名中國男子到俄羅斯符拉迪沃斯托克（Vladivostok，中國稱海參崴）旅遊期間，在微信發布影片稱該地區是「歷史上的中國領土」，結果被俄國法辦，罰款並驅逐出境。事發至今...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/world/breakingnews/5685351",
-     "source": "自由時報",
-     "published": "2026-12-27T16:35:46+00:00"
     },
     {
      "title": "Rail passengers urged to avoid Sunday travel across northern England and to Scotland",
@@ -115,22 +131,6 @@
      "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
      "source": "NPR News",
      "published": "2026-12-27T14:56:47+00:00"
-    },
-    {
-     "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
-     "summary": "The head of the Atomic Energy Organization of Iran said his country has no plans on allowing in international inspectors.",
-     "image": "",
-     "url": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html",
-     "source": "CNBC Top News",
-     "published": "2026-12-27T13:42:06+00:00"
-    },
-    {
-     "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
-     "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/780b/live/dab3a470-01f8-11f2-857b-116d6e26972c.jpg",
-     "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "published": "2026-12-27T13:34:38+00:00"
     }
    ]
   },
@@ -138,8 +138,24 @@
    "label": "AI",
    "items": [
     {
+     "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+     "summary": "Article URL: http://chunkofcoal.com/posts/gpu-json/ Comments URL: https://news.ycombinator.com/item?id=51075712 Points: 295 # Comments: 58",
+     "image": "",
+     "url": "http://chunkofcoal.com/posts/gpu-json/",
+     "source": "Hacker News Front Page",
+     "published": "2026-12-27T16:51:00+00:00"
+    },
+    {
+     "title": "Model_Citizens: 40th Chaos Communication Congress",
+     "summary": "Article URL: https://events.ccc.de/congress/2026/infos/startpage.html Comments URL: https://news.ycombinator.com/item?id=51074580 Points: 150 # Comments: 76",
+     "image": "",
+     "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+     "source": "Hacker News Front Page",
+     "published": "2026-12-27T15:05:27+00:00"
+    },
+    {
      "title": "Pulling Up the Ladder, Locking Down the Future",
-     "summary": "Article URL: https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/ Comments URL: https://news.ycombinator.com/item?id=51074546 Points: 163 # Comments: 68",
+     "summary": "Article URL: https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/ Comments URL: https://news.ycombinator.com/item?id=51074546 Points: 430 # Comments: 185",
      "image": "",
      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
      "source": "Hacker News Front Page",
@@ -147,27 +163,11 @@
     },
     {
      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-     "summary": "Article URL: https://tinyapps.org/ Comments URL: https://news.ycombinator.com/item?id=51073734 Points: 182 # Comments: 23",
+     "summary": "Article URL: https://tinyapps.org/ Comments URL: https://news.ycombinator.com/item?id=51073734 Points: 247 # Comments: 39",
      "image": "",
      "url": "https://tinyapps.org/",
      "source": "Hacker News Front Page",
      "published": "2026-12-27T13:45:12+00:00"
-    },
-    {
-     "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-     "summary": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 206 # Comments: 134",
-     "image": "",
-     "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-     "source": "Hacker News Front Page",
-     "published": "2026-12-27T13:29:24+00:00"
-    },
-    {
-     "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
-     "summary": "Intro: Every once in a while, you encounter an explanation that fundamentally changes how you see something. A seemingly complicated phenomenon suddenly makes sense, several unrelated observations fal…",
-     "image": "",
-     "url": "https://news.ycombinator.com/item?id=51073273",
-     "source": "Hacker News Front Page",
-     "published": "2026-12-27T12:48:39+00:00"
     },
     {
      "title": "慢性病患者「久病成良醫」，自己開發穿戴裝置 Juno Band 用語音記錄症狀",
@@ -207,20 +207,60 @@
    "label": "運動",
    "items": [
     {
-     "title": "Manchester United v Nottingham Forest: Premier League – live",
-     "summary": "⚽️ Premier League updates from 4.30pm GMT kick-off ⚽️ Premier League table | Top scorers | Email Tim The mailbag is warming up. “With so many Clint Eastwood movies on here (in USA USA USA) over Christ…",
-     "image": "https://i.guim.co.uk/img/media/ed74be8ec0f6ee3b797b76644642af93778a0dfe/423_0_3043_2434/master/3043.jpg?width=140&quality=85&auto=format&fit=max&s=fd4f4baa713b319c71417b3704a2a621",
-     "url": "https://www.theguardian.com/football/live/2026/dec/27/manchester-united-v-nottingham-forest-premier-league-live",
-     "source": "Guardian Sport",
-     "published": "2026-12-27T18:17:51+00:00"
-    },
-    {
      "title": "NFL week 16 live: Browns v Ravens, Panthers v Steelers, Patriots v Jets and more – live",
      "summary": "Updates from Sunday’s matches from 6pm GMT Denver Post casts doubt on Bryant fumble v Bills You can send thoughts to Graham on email FUMBLE! Panthers 0-0 Steelers 11:47, 1st quarter Worse to much bett…",
-     "image": "https://i.guim.co.uk/img/media/803fe6918c67cbe52e5da487fa8a1d561bae0ad4/1072_0_5908_4727/master/5908.jpg?width=140&quality=85&auto=format&fit=max&s=879353e066a39de79e18610339df9954",
+     "image": "https://i.guim.co.uk/img/media/bed62220d8f0445d327ecbce4fe0f26978e03aea/1273_0_6365_5092/master/6365.jpg?width=140&quality=85&auto=format&fit=max&s=055815a6e7d2dc97be52533229b56b8a",
      "url": "https://www.theguardian.com/sport/live/2026/dec/27/nfl-week-16-live-browns-v-ravens-panthers-v-steelers-patriots-v-jets-and-more-live",
      "source": "Guardian Sport",
-     "published": "2026-12-27T18:16:45+00:00"
+     "published": "2026-12-27T20:32:33+00:00"
+    },
+    {
+     "title": "Crystal Palace v Arsenal: Premier League – live",
+     "summary": "⚽️ Premier League updates from 7pm GMT kick-off ⚽️ Premier League table | Top scorers | Email Scott The teams are out! After a brief pyro party at Selhurst, the players emerge from the tunnel. Palace…",
+     "image": "https://i.guim.co.uk/img/media/f23cbd0618974c45e3423a57d2b91014374cb1c6/96_0_1914_1532/master/1914.jpg?width=140&quality=85&auto=format&fit=max&s=2e7d4343fa6799af20fda3b2ad531fac",
+     "url": "https://www.theguardian.com/football/live/2026/dec/27/crystal-palace-v-arsenal-premier-league-live",
+     "source": "Guardian Sport",
+     "published": "2026-12-27T20:32:11+00:00"
+    },
+    {
+     "title": "Week 10 Fantasy Basketball Week Ahead: Wemby dominates on Christmas, Lakers lose Dončić",
+     "summary": "The final week of 2026 is here, and we may already have a clear favorite for league MVP honors.",
+     "image": "https://media.zenfs.com/en/nbcsports.com/3507e1e3aa7eb2b2f85da5b06ee58706.jpg",
+     "url": "https://sports.yahoo.com/fantasy/articles/week-10-fantasy-basketball-week-203000642.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-27T20:30:00+00:00"
+    },
+    {
+     "title": "Tigers ransack Bath to storm back to top of Prem",
+     "summary": "Leicester blow Bath away with four tries before the break to return to the top of the Prem with a superb victory at The Rec.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc58/live/fd3fff00-0222-11f2-95a2-991ff9b98ab0.jpg",
+     "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c6x2e9emj5deo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Sport",
+     "published": "2026-12-27T20:27:08+00:00"
+    },
+    {
+     "title": "Is Victor Wembanyama playing tonight? Latest on Spurs star's injury",
+     "summary": "Victor Wembanyama will miss San Antonio's home game against Atlanta with a sprained ankle. Here's who could replace him and when he could be back.",
+     "image": "",
+     "url": "https://sports.yahoo.com/nba/articles/victor-wembanyama-playing-tonight-latest-200604651.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-27T20:06:04+00:00"
+    },
+    {
+     "title": "LSU to ‘I do’: Livvy Dunne and MLB star Paul Skenes announce engagement",
+     "summary": "24-year-olds were engaged in New York last week Pitcher is Cy Young winner with Pittsburgh Pirates Gymnast was highest-paid female college athlete in US This will be a holiday season to remember for f…",
+     "image": "https://i.guim.co.uk/img/media/71c75d24872b6de85a1ad28960c11df8fe65e09a/0_0_3333_2665/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=a257d5f5b0e032d1a77bfc1eb2d66285",
+     "url": "https://www.theguardian.com/sport/2026/dec/27/livvy-dunne-paul-skenes-engagement",
+     "source": "Guardian Sport",
+     "published": "2026-12-27T19:31:43+00:00"
+    },
+    {
+     "title": "A rare win - but who rated highest for Man Utd against Nottm Forest?",
+     "summary": "Youri Tielemans and Marcus Rashford scored in Manchester United's win against Nottingham Forest - here's how the players rated at Old Trafford.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d183/live/4975cf50-0230-11f2-857b-116d6e26972c.jpg",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Sport",
+     "published": "2026-12-27T18:24:04+00:00"
     },
     {
      "title": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
@@ -231,12 +271,20 @@
      "published": "2026-12-27T18:07:23+00:00"
     },
     {
-     "title": "Dekker stuns Doets to set up potential Littler tie",
-     "summary": "Norway's Cor Dekker produces a brilliant display to shock 17th seed Kevin Doets and reach the last 16 of the World Darts Championship.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8469/live/1f2039b0-020e-11f2-b462-6bbda1ac84cb.jpg",
-     "url": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Sport",
-     "published": "2026-12-27T16:48:58+00:00"
+     "title": "The mystery behind Luke Kennard’s disappearing three-point accuracy",
+     "summary": "When three-point shooting is your primary contribution, an extended shooting slump becomes increasingly problematic.",
+     "image": "https://media.zenfs.com/en/sb_nation_articles_115/4e81cdbd401af2ff1882ffd4d31da290.jpg",
+     "url": "https://sports.yahoo.com/nba/articles/mystery-behind-luke-kennard-disappearing-180000226.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-27T18:00:00+00:00"
+    },
+    {
+     "title": "Knicks Bulletin: ‘I don’t care what the score is at the end of the game’",
+     "summary": "If the Knicks don’t win today, nothing will make sense. No, seriously. New York might have lost four straight and 10 of their last 13 games, but the Knicks have beaten the Nets 15 consecutive games. W…",
+     "image": "https://media.zenfs.com/en/sb_nation_articles_115/768e5af4e63161f4b05bb4b909287e7a.jpg",
+     "url": "https://sports.yahoo.com/nba/articles/knicks-bulletin-don-t-care-174500761.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-27T17:45:00+00:00"
     },
     {
      "title": "Captain's dream Atkinson a true all-rounder - Agnew",
@@ -247,60 +295,12 @@
      "published": "2026-12-27T16:40:12+00:00"
     },
     {
-     "title": "Hearts find a way amid derby bedlam as Hibs' troubles laid bare",
-     "summary": "An X-factor moment from Jordi Altena highlights the gulf between Hearts and Hibernian in the Edinburgh derby, writes Tom English.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ffbc/live/4b9963b0-0211-11f2-8da9-0d258fad57f6.jpg",
-     "url": "https://www.bbc.co.uk/sport/football/articles/crpddx49058zo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Sport",
-     "published": "2026-12-27T16:20:12+00:00"
-    },
-    {
-     "title": "Sixers with golden opportunity to stay in win column facing Clippers",
-     "summary": "The Sixers west coast trip continues on Sunday with an opportunity to stay in the win column against the struggling Clippers.",
-     "image": "https://media.zenfs.com/en/sb_nation_articles_115/a0e35e07c694ae7f8d195ada59de9fd8.jpg",
-     "url": "https://sports.yahoo.com/nba/articles/sixers-golden-opportunity-stay-win-153523998.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-27T15:35:23+00:00"
-    },
-    {
      "title": "2026 NBA betting promos: Get almost $4,000 in bonuses for top online betting apps, sportsbooks on December 27",
      "summary": "Top NBA betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
      "image": "https://sportshub.cbsistatic.com/i/2026/12/27/0cf14e66-2b77-430c-8a24-f8d085701fd4/lamelo-ball.jpg",
      "url": "https://www.cbssports.com/betting/news/2026-nba-betting-promos-get-almost-4000-bonuses-top-online-betting-apps-sportsbooks-december-27/",
      "source": "CBS Sports NBA",
      "published": "2026-12-27T15:12:06+00:00"
-    },
-    {
-     "title": "Game Preview: Knicks vs. Nets, December 27, 2026",
-     "summary": "Two streaks are at stake when the neighbors visit the Garden.",
-     "image": "https://media.zenfs.com/en/sb_nation_articles_115/505df42aa4b7c195da40a70717057ebb.jpg",
-     "url": "https://sports.yahoo.com/nba/articles/game-preview-knicks-vs-nets-133003212.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-27T13:30:03+00:00"
-    },
-    {
-     "title": "Cooper Flagg Is Now In The Discussion For NBA MVP",
-     "summary": "Cooper Flagg has made the move from highly promising to elite in a few short months.",
-     "image": "https://media.zenfs.com/en/sb_nation_articles_115/e578ba5c890f75c6881a03bae3b847b6.jpg",
-     "url": "https://sports.yahoo.com/nba/articles/cooper-flagg-now-discussion-nba-132900209.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-27T13:29:00+00:00"
-    },
-    {
-     "title": "Milwaukee Bucks vs. Orlando Magic Preview & Game Thread: Snapping the streak",
-     "summary": "The Bucks aim to end their nine-game losing streak when they face the Magic tonight in Orlando.﻿",
-     "image": "https://media.zenfs.com/en/sb_nation_articles_115/b404f0192218ebbb7ca9063d65a8f75d.jpg",
-     "url": "https://sports.yahoo.com/nba/articles/milwaukee-bucks-vs-orlando-magic-130000828.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-27T13:00:00+00:00"
-    },
-    {
-     "title": "Bill Belichick spared five-gallon mayonnaise bath as Illinois rout UNC in Mayo Bowl",
-     "summary": "Illinois reel off 35 unanswered points in 35-14 win Belichick falls to 10-15 in two seasons at North Carolina Bielema and family share traditional post-game bath Illinois coach Bret Bielema thought he…",
-     "image": "https://i.guim.co.uk/img/media/40bd855fd1b080d6590e749d4f388a67929c27d7/0_0_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=257277c5356150a5e16426527e43db4f",
-     "url": "https://www.theguardian.com/sport/2026/dec/27/bill-belichick-north-carolina-illinois-dukes-mayo-bowl-college-football",
-     "source": "Guardian Sport",
-     "published": "2026-12-27T05:22:11+00:00"
     },
     {
      "title": "Denver Post photo casts doubt on Pat Bryant fumble that sank Broncos against Bills",
