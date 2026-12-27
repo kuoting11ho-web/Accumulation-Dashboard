@@ -1,24 +1,80 @@
 {
- "generated": "2026-12-27T16:59:59.895366+00:00",
+ "generated": "2026-12-27T18:30:35.185688+00:00",
  "streams": {
   "world": {
    "label": "世界",
    "items": [
     {
-     "title": "At least 21 killed in stadium crush before French rapper’s Cameroon show",
-     "summary": "Thousands tried to pass through small entrances at venue for Tiakola concert At ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a c…",
+     "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+     "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d6d/live/b359e8e0-0206-11f2-83aa-1be806eb3ef7.jpg",
+     "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": "2026-12-27T18:18:37+00:00"
+    },
+    {
+     "title": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
+     "summary": "Ethiopia’s Minister Advisor for East African Affairs, denies RSF forces launched attacks from Ethiopian territory.",
+     "image": "",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-27T18:04:36+00:00"
+    },
+    {
+     "title": "Ebola cases soar to 14,000 in DR Congo",
+     "summary": "A sharp surge from the previous day's numbers and the latest in the country's fastest-growing Ebola outbreak.",
+     "image": "",
+     "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-27T18:01:45+00:00"
+    },
+    {
+     "title": "Helicopter crash in Nepal kills all four on board",
+     "summary": "The aircraft was carrying workers and construction supplies to a hydroelectric power project.",
+     "image": "",
+     "url": "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-27T17:59:10+00:00"
+    },
+    {
+     "title": "Wartime budget leaves Iranian workers facing runaway inflation",
+     "summary": "Salaries are getting big increases, but still fail to keep up with one of the highest inflation rates in the world.",
+     "image": "",
+     "url": "https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-27T17:54:48+00:00"
+    },
+    {
+     "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+     "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg",
+     "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": "2026-12-27T17:51:10+00:00"
+    },
+    {
+     "title": "憂美對古巴動武　加勒比海共同體表態願斡旋",
+     "summary": "隨外界日益擔心華府恐採軍事行動推翻古巴的共黨政府，加勒比海共同體（CARICOM）今天提出願居中斡旋古巴與美國的談判。 法新社報導，由區域內23個國家地區組成的加勒比海共同體表示，他們「隨...…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/world/breakingnews/5685371",
+     "source": "自由時報",
+     "published": "2026-12-27T17:30:07+00:00"
+    },
+    {
+     "title": "紐時：美軍機密報告揭伊朗戰爭失誤　不改恐難贏中國",
+     "summary": "美國空軍委外的一項機密研究指出，美軍於伊朗戰爭初期在作戰規劃、目標鎖定及通聯方面有連串嚴重失誤，直言若不解決這些問題，在面對中國等實力更強大對手時恐陷極度劣勢。 紐約時報引述知情人士透露，...…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/world/breakingnews/5685368",
+     "source": "自由時報",
+     "published": "2026-12-27T17:03:03+00:00"
+    },
+    {
+     "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+     "summary": "Thousands tried to pass through small entrances at venue in Yaoundé At ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a concert ‌b…",
      "image": "https://i.guim.co.uk/img/media/a1a0ef587e5d6c37e99eb525b123a41093768d8f/158_0_1737_1390/master/1737.jpg?width=140&quality=85&auto=format&fit=max&s=49b2c939720415c1cbf4187efc2e7d96",
      "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
      "source": "Guardian World",
      "published": "2026-12-27T16:48:23+00:00"
-    },
-    {
-     "title": "Anti-drone netting installed on Kharkiv’s outdoor ice rink",
-     "summary": "An anti-drone netting aimed at protecting skaters from Russian drone attacks has been installed in Kharkiv.",
-     "image": "",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/anti-drone-netting-installed-on-kharkivs-outdoor-ice-rink?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-27T16:36:01+00:00"
     },
     {
      "title": "財運比2027跨年煙火還閃！4星座開局大吉 4運齊飛",
@@ -37,54 +93,6 @@
      "published": "2026-12-27T16:35:46+00:00"
     },
     {
-     "title": "標準比美軍特種部隊還狠！中國大學引體向上門檻「輾壓海豹」引熱議",
-     "summary": "引體向上10下，足以通過全球最精銳特種部隊之一「美國海軍海豹部隊」（US Navy SEALs）的部分體能篩選標準，但在中國大學只夠男大生在大一、大二勉強及格，大三以上更會被...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/world/breakingnews/5685367",
-     "source": "自由時報",
-     "published": "2026-12-27T16:31:08+00:00"
-    },
-    {
-     "title": "Gaza’s displaced children share their wishes for 2027",
-     "summary": "Displaced Palestinian children in Gaza have written their wishes for 2027, hoping for an end to Israel’s genocidal war.",
-     "image": "",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gazas-displaced-children-share-their-wishes-for-2027?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-27T16:31:03+00:00"
-    },
-    {
-     "title": "Russian attacks kill at least 12 across Ukraine",
-     "summary": "Russia continues drone and aerial bomb attacks as Ukraine says it has struck a Russian missile components factory.",
-     "image": "",
-     "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-27T16:30:35+00:00"
-    },
-    {
-     "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
-     "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg",
-     "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "published": "2026-12-27T16:28:24+00:00"
-    },
-    {
-     "title": "男子在女兒面前對麥當勞店員潑飲料 原因曝光全網氣炸！",
-     "summary": "新北市土城區一間麥當勞週日（27日）下午發生一起誇張事件，一名男子帶著女兒去用餐，只因店員在他們旁邊更換垃圾袋，竟直接失控拿起桌上的飲料往員工身上潑灑。更令人費解的是，店家不譴責...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/life/breakingnews/5685317",
-     "source": "自由時報",
-     "published": "2026-12-27T16:20:22+00:00"
-    },
-    {
-     "title": "Hezbollah holds funeral for commander killed in Israeli strike",
-     "summary": "Hezbollah supporters gathered for the funeral of the military chief of staff killed in an Israeli strike.",
-     "image": "",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-27T16:17:30+00:00"
-    },
-    {
      "title": "Rail passengers urged to avoid Sunday travel across northern England and to Scotland",
      "summary": "Strike action and train crew shortages expected to cause significant disruption, particularly on east coast mainline Rail passengers have been advised to avoid travelling on Sunday across northern Eng…",
      "image": "https://i.guim.co.uk/img/media/c6fc989eba21f3d77168bdf4281c4a09eea56b1a/70_0_4201_3361/master/4201.jpg?width=140&quality=85&auto=format&fit=max&s=af8b27ecf8d088d58b4003d63f9314cd",
@@ -95,7 +103,7 @@
     {
      "title": "Vodafone says ‘limited information about some customers’ accessed in cyber-attack",
      "summary": "Telecoms firm is latest UK company to be hit but says fewer than 25,000 customers affected by 22 December breach Cybercriminals stepped up their attacks on major British businesses through the festive…",
-     "image": "https://i.guim.co.uk/img/media/893bd39eadb939f26880456f38c7d1be9f33be96/479_30_2834_2269/master/2834.jpg?width=140&quality=85&auto=format&fit=max&s=f8662254a5ffa9cf9797c34d484f3ade",
+     "image": "https://i.guim.co.uk/img/media/226b55bd09ada7567f518c514f893ec0bf561438/508_76_4072_3258/master/4072.jpg?width=140&quality=85&auto=format&fit=max&s=fcf1922d1a574ce0c6db341596bd93fc",
      "url": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack",
      "source": "Guardian Business",
      "published": "2026-12-27T15:18:24+00:00"
@@ -123,20 +131,44 @@
      "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
      "published": "2026-12-27T13:34:38+00:00"
-    },
-    {
-     "title": "Boxing Day shopper numbers down almost 10% in UK compared with 2025",
-     "summary": "Squeezed budgets and poor weather deterred people at all retail destinations, with high streets down 13% Almost 10% fewer people hit the shops on Boxing Day than last year, as UK household budgets rem…",
-     "image": "https://i.guim.co.uk/img/media/5d3a273b65fd498d7dc03fbda98dc3fc33f2aede/434_0_4454_3566/master/4454.jpg?width=140&quality=85&auto=format&fit=max&s=ec81067ca9400d61c92188918941c020",
-     "url": "https://www.theguardian.com/business/2026/dec/27/fewer-shoppers-uk-high-streets-boxing-day-budgets-weather",
-     "source": "Guardian Business",
-     "published": "2026-12-27T13:21:26+00:00"
     }
    ]
   },
   "ai": {
    "label": "AI",
    "items": [
+    {
+     "title": "Pulling Up the Ladder, Locking Down the Future",
+     "summary": "Article URL: https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/ Comments URL: https://news.ycombinator.com/item?id=51074546 Points: 163 # Comments: 68",
+     "image": "",
+     "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+     "source": "Hacker News Front Page",
+     "published": "2026-12-27T15:02:38+00:00"
+    },
+    {
+     "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+     "summary": "Article URL: https://tinyapps.org/ Comments URL: https://news.ycombinator.com/item?id=51073734 Points: 182 # Comments: 23",
+     "image": "",
+     "url": "https://tinyapps.org/",
+     "source": "Hacker News Front Page",
+     "published": "2026-12-27T13:45:12+00:00"
+    },
+    {
+     "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+     "summary": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 206 # Comments: 134",
+     "image": "",
+     "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+     "source": "Hacker News Front Page",
+     "published": "2026-12-27T13:29:24+00:00"
+    },
+    {
+     "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
+     "summary": "Intro: Every once in a while, you encounter an explanation that fundamentally changes how you see something. A seemingly complicated phenomenon suddenly makes sense, several unrelated observations fal…",
+     "image": "",
+     "url": "https://news.ycombinator.com/item?id=51073273",
+     "source": "Hacker News Front Page",
+     "published": "2026-12-27T12:48:39+00:00"
+    },
     {
      "title": "慢性病患者「久病成良醫」，自己開發穿戴裝置 Juno Band 用語音記錄症狀",
      "summary": "牛津大學基因體醫學背景的 Marshall Gould 罹患慢性疲勞症候群後，與夥伴打造 AI 健康助理 Ju […]",
@@ -175,20 +207,36 @@
    "label": "運動",
    "items": [
     {
+     "title": "Manchester United v Nottingham Forest: Premier League – live",
+     "summary": "⚽️ Premier League updates from 4.30pm GMT kick-off ⚽️ Premier League table | Top scorers | Email Tim The mailbag is warming up. “With so many Clint Eastwood movies on here (in USA USA USA) over Christ…",
+     "image": "https://i.guim.co.uk/img/media/ed74be8ec0f6ee3b797b76644642af93778a0dfe/423_0_3043_2434/master/3043.jpg?width=140&quality=85&auto=format&fit=max&s=fd4f4baa713b319c71417b3704a2a621",
+     "url": "https://www.theguardian.com/football/live/2026/dec/27/manchester-united-v-nottingham-forest-premier-league-live",
+     "source": "Guardian Sport",
+     "published": "2026-12-27T18:17:51+00:00"
+    },
+    {
+     "title": "NFL week 16 live: Browns v Ravens, Panthers v Steelers, Patriots v Jets and more – live",
+     "summary": "Updates from Sunday’s matches from 6pm GMT Denver Post casts doubt on Bryant fumble v Bills You can send thoughts to Graham on email FUMBLE! Panthers 0-0 Steelers 11:47, 1st quarter Worse to much bett…",
+     "image": "https://i.guim.co.uk/img/media/803fe6918c67cbe52e5da487fa8a1d561bae0ad4/1072_0_5908_4727/master/5908.jpg?width=140&quality=85&auto=format&fit=max&s=879353e066a39de79e18610339df9954",
+     "url": "https://www.theguardian.com/sport/live/2026/dec/27/nfl-week-16-live-browns-v-ravens-panthers-v-steelers-patriots-v-jets-and-more-live",
+     "source": "Guardian Sport",
+     "published": "2026-12-27T18:16:45+00:00"
+    },
+    {
+     "title": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
+     "summary": "Joao Pedro marked his Chelsea return after two months out with a goal.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2dc1/live/fce56440-0214-11f2-bd56-651598cca0c5.jpg",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Sport",
+     "published": "2026-12-27T18:07:23+00:00"
+    },
+    {
      "title": "Dekker stuns Doets to set up potential Littler tie",
      "summary": "Norway's Cor Dekker produces a brilliant display to shock 17th seed Kevin Doets and reach the last 16 of the World Darts Championship.",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8469/live/1f2039b0-020e-11f2-b462-6bbda1ac84cb.jpg",
      "url": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss",
      "source": "BBC Sport",
      "published": "2026-12-27T16:48:58+00:00"
-    },
-    {
-     "title": "Manchester United v Nottingham Forest: Premier League – live",
-     "summary": "⚽️ Premier League updates from 4.30pm GMT kick-off ⚽️ Premier League table | Top scorers | Email Tim The mailbag is warming up. “With so many Clint Eastwood movies on here (in USA USA USA) over Christ…",
-     "image": "https://i.guim.co.uk/img/media/44c9f4d253080ba744d92cb404b2c477a8f9a81a/366_0_2962_2371/master/2962.jpg?width=140&quality=85&auto=format&fit=max&s=287cf17f5e3a8f35ca3cc3206f78d133",
-     "url": "https://www.theguardian.com/football/live/2026/dec/27/manchester-united-v-nottingham-forest-premier-league-live",
-     "source": "Guardian Sport",
-     "published": "2026-12-27T16:46:36+00:00"
     },
     {
      "title": "Captain's dream Atkinson a true all-rounder - Agnew",
@@ -205,6 +253,14 @@
      "url": "https://www.bbc.co.uk/sport/football/articles/crpddx49058zo?at_medium=RSS&at_campaign=rss",
      "source": "BBC Sport",
      "published": "2026-12-27T16:20:12+00:00"
+    },
+    {
+     "title": "Sixers with golden opportunity to stay in win column facing Clippers",
+     "summary": "The Sixers west coast trip continues on Sunday with an opportunity to stay in the win column against the struggling Clippers.",
+     "image": "https://media.zenfs.com/en/sb_nation_articles_115/a0e35e07c694ae7f8d195ada59de9fd8.jpg",
+     "url": "https://sports.yahoo.com/nba/articles/sixers-golden-opportunity-stay-win-153523998.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-27T15:35:23+00:00"
     },
     {
      "title": "2026 NBA betting promos: Get almost $4,000 in bonuses for top online betting apps, sportsbooks on December 27",
@@ -239,22 +295,6 @@
      "published": "2026-12-27T13:00:00+00:00"
     },
     {
-     "title": "‘Technical, tactical … knowledge to help me improve’ — What Zaccharie Risacher is getting in Dallas",
-     "summary": "The Mavericks have come to depend on 21-year-old Zaccharie Risacher being a net positive on both ends of the floor.",
-     "image": "https://media.zenfs.com/en/sb_nation_articles_115/dcadd922f81b55908ff42decd24cb8af.jpg",
-     "url": "https://sports.yahoo.com/nba/articles/technical-tactical-knowledge-help-improve-120200896.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-27T12:02:00+00:00"
-    },
-    {
-     "title": "The basketball player who has a whole tribe watching him",
-     "summary": "RaeQuan Battle was the first member of his tribe to play college basketball and, now a pro, is trying to help other Native Americans make the rare move into elite sport.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7436/live/9023f950-fd25-11f1-adc9-23e6e114da34.jpg",
-     "url": "https://www.bbc.co.uk/sport/basketball/articles/cq8e0erdlez2o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Sport",
-     "published": "2026-12-27T06:16:51+00:00"
-    },
-    {
      "title": "Bill Belichick spared five-gallon mayonnaise bath as Illinois rout UNC in Mayo Bowl",
      "summary": "Illinois reel off 35 unanswered points in 35-14 win Belichick falls to 10-15 in two seasons at North Carolina Bielema and family share traditional post-game bath Illinois coach Bret Bielema thought he…",
      "image": "https://i.guim.co.uk/img/media/40bd855fd1b080d6590e749d4f388a67929c27d7/0_0_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=257277c5356150a5e16426527e43db4f",
@@ -263,20 +303,12 @@
      "published": "2026-12-27T05:22:11+00:00"
     },
     {
-     "title": "Burrow throws four TDs in Bengals rout before Commanders rally past Vikings",
-     "summary": "Cincinnati capitalize on five turnovers in 41-23 win Bengals two wins away from clinching AFC North Chaisson’s late interception keeps Washington alive Joe Burrow tossed four touchdowns as the Cincinn…",
-     "image": "https://i.guim.co.uk/img/media/0182e472906b7777c2b7c9c0d6963ea3d5578491/508_0_5013_4014/master/5013.jpg?width=140&quality=85&auto=format&fit=max&s=d4b467ba37e4f56733627f0b1b38dd29",
-     "url": "https://www.theguardian.com/sport/2026/dec/26/nfl-bengals-colts-commanders-vikings-week-16-roundup",
+     "title": "Denver Post photo casts doubt on Pat Bryant fumble that sank Broncos against Bills",
+     "summary": "Denver Post image casts doubt on decisive turnover NFL says no clear and obvious evidence to overturn call Defeat ended Denver’s hopes of AFC’s No 1 seed A photo published by the Denver Post suggests…",
+     "image": "https://i.guim.co.uk/img/media/a204591d4dcc086a661b8dae7248754a37f9eabe/191_0_1912_1530/master/1912.jpg?width=140&quality=85&auto=format&fit=max&s=4178c9ade89df1394c645c24c09a8ed4",
+     "url": "https://www.theguardian.com/sport/2026/dec/26/nfl-broncos-bills-pat-bryant-fumble-photo-controversy",
      "source": "Guardian Sport",
-     "published": "2026-12-27T00:57:54+00:00"
-    },
-    {
-     "title": "Premier League is tighter than ever but Guardiola’s perpetual revolution is missed | Jonathan Wilson",
-     "summary": "A division decided by fine margins is intriguingly competitive but we are still waiting for football’s next great idea There has been an increasingly persistent gripe that no side in the Premier Leagu…",
-     "image": "https://i.guim.co.uk/img/media/1ace3fff0e5aa823270de1bf3c10f87abc9f2ba6/632_182_4302_3442/master/4302.jpg?width=140&quality=85&auto=format&fit=max&s=177ff0fb831e5b13c5b25bd2200be4e1",
-     "url": "https://www.theguardian.com/football/2026/dec/26/premier-league-tighter-than-ever-pep-guardiola-football",
-     "source": "Guardian Sport",
-     "published": "2026-12-26T20:00:30+00:00"
+     "published": "2026-12-27T01:17:19+00:00"
     },
     {
      "title": "The NBA will never be able to take back Christmas from the NFL, but here are three ways Adam Silver can try",
@@ -307,7 +339,6 @@
  },
  "failures": [
   "關鍵評論網: <unknown>:22:6: mismatched tag",
-  "Hacker News Front Page: <urlopen error [Errno 110] Connection timed out>",
   "arXiv cs.AI: 沒有項目"
  ]
 }
