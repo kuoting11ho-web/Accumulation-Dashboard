@@ -1,120 +1,16 @@
 {
- "generated": "2026-12-29T20:51:32.849661+00:00",
+ "generated": "2026-12-29T22:15:54.232414+00:00",
  "streams": {
   "world": {
    "label": "世界",
    "items": [
     {
-     "title": "Stocks falter for a second day as longer-dated Treasury yields rise: Live updates",
-     "summary": "U.S. stocks fell on Tuesday, while Treasury yields moved higher as investors readied to wrap up the final trading week of 2026.",
-     "image": "",
-     "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html",
-     "source": "CNBC Top News",
-     "published": "2026-12-29T20:46:21+00:00"
-    },
-    {
-     "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-     "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e62/live/4c3a4000-03b0-11f2-83aa-1be806eb3ef7.jpg",
-     "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "published": "2026-12-29T20:40:58+00:00"
-    },
-    {
-     "title": "Spacewalk to replace faulty pump on ISS successful",
-     "summary": "Astronauts Joshua Kutryk and Anil Menon have completed a spacewalk — their third in the last week — to repair a cooling system that failed last week on the International Space Station.",
-     "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1280+0+0/resize/1920x1280!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3a%2F0e%2F9f737717425bb77a4d51821e429e%2Fiss075e0330117-large.jpg",
-     "url": "https://www.npr.org/2026/12/29/nx-s1-6095121/spacewalk-to-replace-faulty-pump-on-iss-successful",
+     "title": "Report says New Jersey organ transplant organization's practices put patients at risk",
+     "summary": "According to a new congressional report, an organ procurement organization in New Jersey and a hospital in New York have engaged in unethical actions.",
+     "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6095295",
+     "url": "https://www.npr.org/2026/12/29/nx-s1-6095295/report-says-new-jersey-organ-transplant-organizations-practices-put-patients-at-risk",
      "source": "NPR News",
-     "published": "2026-12-29T20:40:14+00:00"
-    },
-    {
-     "title": "美軍空襲古巴聯合國召開緊急會議　美大使提解除禁運4要求",
-     "summary": "美國對古巴發動打擊後，聯合國安全理事會今天召開緊急會議。美國駐聯合國大使瓦爾茲在會議上為美軍攻擊辯護，並提到古巴當局必須滿足4項條件，包括承諾舉行自由且公正的選舉，才能結束美國長期以來的貿易...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/world/breakingnews/5687414",
-     "source": "自由時報",
-     "published": "2026-12-29T20:30:07+00:00"
-    },
-    {
-     "title": "Hakeem Jeffries and incoming Democrats prepare to press White House over Cuba strikes",
-     "summary": "‘Resolute’ Democrats have several options at their disposal once they take control of both chambers of Congress The Trump administration ’s military strikes on the port of Havana in Cuba have led to a…",
-     "image": "https://i.guim.co.uk/img/media/e0f73c8af45a1d8c850e4c7a468a5b4846b7e4ec/407_0_4169_3334/master/4169.jpg?width=140&quality=85&auto=format&fit=max&s=30639f4b4e92d82680ded082221577ef",
-     "url": "https://www.theguardian.com/us-news/2026/dec/29/democrats-congress-question-white-house-cuba-strike",
-     "source": "Guardian World",
-     "published": "2026-12-29T20:16:21+00:00"
-    },
-    {
-     "title": "國際太空站更換冷卻泵　兩太空人成功完成任務",
-     "summary": "美國國家航空暨太空總署（NASA）表示，兩名執行太空漫步的太空人今天成功完成國際太空站（International Space Station）新冷卻泵的安裝作業。 法新社報導，休士頓任務...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/life/breakingnews/5687411",
-     "source": "自由時報",
-     "published": "2026-12-29T20:12:03+00:00"
-    },
-    {
-     "title": "Argentina raises price of ‘golden passport’ offering investors citizenship",
-     "summary": "Programme increases price from $350,000 to $500,000 and adds new requirements around residency in the country.",
-     "image": "",
-     "url": "https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-29T20:10:37+00:00"
-    },
-    {
-     "title": "‘Hands off Cuba’: Protests continue over US air strikes",
-     "summary": "From Japan to Canada, protesters have rallied against US air strikes on Cuba.",
-     "image": "",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hands-off-cuba-protests-continue-over-us-air-strikes?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-29T20:01:36+00:00"
-    },
-    {
-     "title": "MSF suspends South Sudan clinics after staff attacks",
-     "summary": "MSF suspends operations at two clinics in South Sudan after staff faced armed threats and harassment.",
-     "image": "",
-     "url": "https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-29T20:01:23+00:00"
-    },
-    {
-     "title": "8,000-year-old cave art under threat from mining boom in Turkey",
-     "summary": "Open cast mines are spreading in western Turkey, putting prehistoric cave paintings — and villagers' health — at risk",
-     "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7222x4815+0+0/resize/7222x4815!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa5%2Fab%2Fb21a475049b28e0367785047f46c%2Fec-tr-latmos-45912.jpg",
-     "url": "https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art",
-     "source": "NPR News",
-     "published": "2026-12-29T20:01:21+00:00"
-    },
-    {
-     "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-     "summary": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
-     "image": "",
-     "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
-     "source": "CNBC Top News",
-     "published": "2026-12-29T19:44:35+00:00"
-    },
-    {
-     "title": "SpaceX申請美國核准　部署605枚月球通訊衛星",
-     "summary": "太空探索科技公司（SpaceX）表示，正尋求美國批准部署605枚衛星，以傳遞往返月球的通訊訊號。目前美國與中國都在推動人類重返月球。 路透社報導，根據昨天提交給美國聯邦傳播委員會（Fede...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/life/breakingnews/5687410",
-     "source": "自由時報",
-     "published": "2026-12-29T19:21:03+00:00"
-    },
-    {
-     "title": "UN Security Council members spar over US strike on Cuba, international law",
-     "summary": "China and Russia were among members warning that the US was destabilising the international order with the Cuba attack.",
-     "image": "",
-     "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-29T19:15:05+00:00"
-    },
-    {
-     "title": "US isolated as UN security council members condemn attack on Cuba",
-     "summary": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law US attack on Cuba – latest updates The United States stood diplomatically isolated on Tuesday…",
-     "image": "https://i.guim.co.uk/img/media/00975ea721dd2abb05630c01148a683f76d5c8c3/237_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=eb557a00144c20ed8ec1886c79a8361b",
-     "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
-     "source": "Guardian World",
-     "published": "2026-12-29T19:06:27+00:00"
+     "published": "2026-12-29T22:08:49+00:00"
     },
     {
      "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
@@ -122,15 +18,119 @@
      "image": "",
      "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
      "source": "CNBC Top News",
-     "published": "2026-12-29T19:01:43+00:00"
+     "published": "2026-12-29T21:53:43+00:00"
     },
     {
-     "title": "《TAIPEI TIMES》Lai defends Taiwan after Trump text",
-     "summary": "RECOGNITION:Taiwan’s fate should not be determined by its geographic location, the premier said, urg...…",
+     "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
+     "summary": "After US strikes on Havana, a doctrine that treats every citizen as a defender is back at the centre of Cuban policy.",
      "image": "",
-     "url": "https://news.ltn.com.tw/news/focus/breakingnews/5687338",
+     "url": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-29T21:44:57+00:00"
+    },
+    {
+     "title": "US isolated as UN security council members condemn attack on Cuba",
+     "summary": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law US attack on Cuba – latest updates The United States stood diplomatically isolated on Tuesday…",
+     "image": "https://i.guim.co.uk/img/media/00975ea721dd2abb05630c01148a683f76d5c8c3/237_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=eb557a00144c20ed8ec1886c79a8361b",
+     "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+     "source": "Guardian World",
+     "published": "2026-12-29T21:44:29+00:00"
+    },
+    {
+     "title": "Life goes on in Havana the day after",
+     "summary": "Casablanca, the neighborhood where the naval shipyard is located in Cuba, is a working-class fishing community where people already struggle with shortages of food, electricity, water and other basic…",
+     "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7979x5517+0+0/resize/7979x5517!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe6%2F9e%2F8178fee74c82934d58e7a3847a20%2Fdsc8253-copy.jpg",
+     "url": "https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes",
+     "source": "NPR News",
+     "published": "2026-12-29T21:41:24+00:00"
+    },
+    {
+     "title": "Hezbollah supporters block Beirut roads over push to disarm group",
+     "summary": "Hezbollah supporters blocked Beirut roads with burning tyres as soldiers carrying riot shields deployed nearby.",
+     "image": "",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-29T21:39:58+00:00"
+    },
+    {
+     "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+     "summary": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/47a5/live/194ac520-03d3-11f2-9789-d34d7df2383c.jpg",
+     "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": "2026-12-29T21:34:32+00:00"
+    },
+    {
+     "title": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
+     "summary": "Trump reportedly warned lawmakers over the holidays that a Chinese attack on Taiwan is \"inevitable\" now that an export controls bill has passed.",
+     "image": "",
+     "url": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
+     "source": "CNBC Top News",
+     "published": "2026-12-29T21:31:47+00:00"
+    },
+    {
+     "title": "轟古巴還沒完 川普不排除「全力出擊」",
+     "summary": "放話可能與哈瓦那領導層談判 發展不如所願就「走著瞧」 〔編譯林家宇／綜合報導〕美國廿八日空襲古巴哈瓦那軍港，摧毀古巴無人機和飛彈計畫。美國總統川普表示，此次攻擊不代表對古巴的軍事行動落幕，甚至不排除「全力出擊」，但未說明接下來的行動，也未就古巴政權更迭一事設定期限。古巴則宣布與美國斷交，總統狄亞士…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/world/paper/1784171",
      "source": "自由時報",
-     "published": "2026-12-29T19:00:00+00:00"
+     "published": "2026-12-29T21:30:00+00:00"
+    },
+    {
+     "title": "餐飲業日廚餘量逾30公斤 買廚餘機補助5成／環境部也補貼再利用機構委託處理費每噸2千元 清運成本估從1萬降至近4千",
+     "summary": "〔記者楊媛婷、劉詠韻／台北報導〕為防堵非洲豬瘟，明年元旦起禁止廚餘養豬，餐飲業反映廚餘清運費大漲，廚餘處理雖為地方主責，為減輕餐飲業負擔、平穩物價，環境部將補助每天廚餘量逾卅公斤餐飲團膳旅宿業者五成廚餘機購買費用，也補貼再利用機構委託處理費每噸二千元，估每噸廚餘處理成本從一萬降至近四千，和過去可廚餘…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/life/paper/1784129",
+     "source": "自由時報",
+     "published": "2026-12-29T21:30:00+00:00"
+    },
+    {
+     "title": "自由日日shoot》「八草、港收訂金」露餡 鄭常嘉還赴偷渡現場督陣",
+     "summary": "〔記者鄭淑婷、吳昇儒／綜合報導〕桃園地檢署揪出協助詐團律師游光德棄保潛逃的偷渡集團首腦鄭常嘉，檢警專案小組追查發現，鄭常嘉長期以偷渡為業，行動電話內滿是「集合了、有上他們的車了」、「八草、港收訂金」等偷渡暗號及海上經緯度座標。該集團分工細密且專業，設有監看組及接駁組，偷渡路線多經澎湖外海轉搭中國籍漁…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/society/paper/1784148",
+     "source": "自由時報",
+     "published": "2026-12-29T21:30:00+00:00"
+    },
+    {
+     "title": "職缺薪資揭露門檻 最快明年提高至5萬",
+     "summary": "〔記者李靚慧／台北報導〕二〇一八年修訂的「就業服務法」明定，雇主招募時若職缺經常性薪資未達四萬元，須公開揭示薪資範圍，不得標示「面議」，至今八年未調整。勞動部昨預告修正，將薪資揭露門檻改以主計總處公布本國籍全時受僱員工「全年總薪資中位數」月薪為基準，若明年完成修法，薪資揭露門檻將提高至月薪五萬元。 …",
+     "image": "",
+     "url": "https://ec.ltn.com.tw/article/paper/1784182",
+     "source": "自由時報",
+     "published": "2026-12-29T21:30:00+00:00"
+    },
+    {
+     "title": "S&P 500 books back-to-back losses as long-dated Treasury yields climb",
+     "summary": "U.S. stocks fell on Tuesday, while Treasury yields moved higher as investors readied to wrap up the final trading week of 2026.",
+     "image": "",
+     "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html",
+     "source": "CNBC Top News",
+     "published": "2026-12-29T21:23:49+00:00"
+    },
+    {
+     "title": "Driver rescued alive after four days buried under snow in Kashmir",
+     "summary": "A driver in Indian-administered Drass has been rescued alive after spending four days trapped beneath avalanche debris.",
+     "image": "",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/driver-rescued-alive-after-four-days-buried-under-snow-in-kashmir?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-29T21:17:55+00:00"
+    },
+    {
+     "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+     "summary": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
+     "image": "",
+     "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+     "source": "CNBC Top News",
+     "published": "2026-12-29T21:08:46+00:00"
+    },
+    {
+     "title": "Over 5,700 people died trying to reach Spain this year, aid group says",
+     "summary": "The Atlantic crossing has long stood as one of the world’s most lethal migration corridors.",
+     "image": "",
+     "url": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-29T21:06:31+00:00"
     }
    ]
   },
@@ -138,7 +138,7 @@
    "label": "AI",
    "items": [
     {
-     "title": "RFK Jr. may have exacerbated partisan polarization on antidepressants",
+     "title": "Politics overrules personal experience: partisanship and antidepressants",
      "summary": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2301676134-500x500.jpg",
      "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
@@ -146,8 +146,16 @@
      "published": "2026-12-29T20:41:40+00:00"
     },
     {
-     "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
-     "summary": "Article URL: https://osano.ai/words/anthropic-is-evil Comments URL: https://news.ycombinator.com/item?id=51107845 Points: 320 # Comments: 135",
+     "title": "A 26-year-old glibc bug that gives you root without a password",
+     "summary": "Article URL: https://wakefield.co/research/glibc-local-privilege-escalation Comments URL: https://news.ycombinator.com/item?id=51109070 Points: 344 # Comments: 89",
+     "image": "",
+     "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+     "source": "Hacker News Front Page",
+     "published": "2026-12-29T20:01:30+00:00"
+    },
+    {
+     "title": "Why Anthropic is a bad company",
+     "summary": "Article URL: https://osano.ai/words/anthropic-is-evil Comments URL: https://news.ycombinator.com/item?id=51107845 Points: 545 # Comments: 218",
      "image": "",
      "url": "https://osano.ai/words/anthropic-is-evil",
      "source": "Hacker News Front Page",
@@ -163,27 +171,19 @@
     },
     {
      "title": "Europe's Electricity, Live",
-     "summary": "Article URL: https://380kv.eu/ Comments URL: https://news.ycombinator.com/item?id=51106419 Points: 357 # Comments: 142",
+     "summary": "Article URL: https://380kv.eu/ Comments URL: https://news.ycombinator.com/item?id=51106419 Points: 465 # Comments: 197",
      "image": "",
      "url": "https://380kv.eu/",
      "source": "Hacker News Front Page",
      "published": "2026-12-29T16:56:17+00:00"
     },
     {
-     "title": "Building language models from scratch [video]",
-     "summary": "Article URL: https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch Comments URL: https://news.ycombinator.com/item?id=51106023 Points: 169 # Comments: 17",
+     "title": "Small, quirky, needy: building language models from scratch [video]",
+     "summary": "Article URL: https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch Comments URL: https://news.ycombinator.com/item?id=51106023 Points: 209 # Comments: 21",
      "image": "",
      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
      "source": "Hacker News Front Page",
      "published": "2026-12-29T16:30:26+00:00"
-    },
-    {
-     "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-     "summary": "Article URL: https://github.com/simeronAI/marlin Comments URL: https://news.ycombinator.com/item?id=51105330 Points: 331 # Comments: 89",
-     "image": "",
-     "url": "https://github.com/simeronAI/marlin",
-     "source": "Hacker News Front Page",
-     "published": "2026-12-29T15:45:09+00:00"
     },
     {
      "title": "世界最小聖誕樹只有一個分子，39 個碳原子拼出「聖誕烯」",
@@ -271,36 +271,84 @@
    "label": "運動",
    "items": [
     {
-     "title": "Draymond Green trade ends fantastic 15-year run with Warriors. Where could he land next?",
-     "summary": "Draymond Green's run with the Warriors is officially over ... for now.",
-     "image": "",
-     "url": "https://sports.yahoo.com/nba/article/draymond-green-trade-ends-fantastic-15-year-run-with-warriors-where-could-he-land-next-204617358.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-29T20:46:17+00:00"
-    },
-    {
-     "title": "Anthony Davis traded, Play-In check-in + Seattle Storm offseason outlook",
-     "summary": "On the NBA side, Nekias Duncan and Steve Jones react to the Warriors’ blockbuster trade for Anthony Davis and on the WNBA side the duo continues their Offseason Outlook series with the Seattle Storm.",
-     "image": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/tds-ad-thumb_9982.png",
-     "url": "https://sports.yahoo.com/nba/article/anthony-davis-traded-play-in-check-in--seattle-storm-offseason-outlook-204345496.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-29T20:43:45+00:00"
-    },
-    {
      "title": "Everton v Manchester City: Premier League – live",
      "summary": "⚽️ Premier League updates from 8.15pm GMT kick-off ⚽️ Goals of the year | Table | Top scorers | Email Scott There are two other games already being played in the Premier League tonight. Leeds are winn…",
-     "image": "https://i.guim.co.uk/img/media/713423c2d4ccebc1e2d097901457c48635a17d2a/584_115_3051_2440/master/3051.jpg?width=140&quality=85&auto=format&fit=max&s=65107d8bde71d1111f66444686f39df3",
+     "image": "https://i.guim.co.uk/img/media/ce0b6fae5245429331025656ab9a0296e3dc3b80/2_17_1663_1330/master/1663.jpg?width=140&quality=85&auto=format&fit=max&s=54ff3fe8a94a6def9df09e9fe8d386f5",
      "url": "https://www.theguardian.com/football/live/2026/dec/29/everton-v-manchester-city-premier-league-live",
      "source": "Guardian Sport",
-     "published": "2026-12-29T20:40:12+00:00"
+     "published": "2026-12-29T22:10:50+00:00"
     },
     {
-     "title": "Warriors already have big plans for Anthony Davis after blockbuster trade: reports",
-     "summary": "The Warriors didn’t trade a potentially valuable unprotected first-round pick, a franchise icon and a promising young player for a mere couple of months of Anthony Davis.",
-     "image": "https://media.zenfs.com/en/ny_post_sports_articles_389/ed869c3fd66e4ee94739046eba733c5c.jpg",
-     "url": "https://sports.yahoo.com/nba/articles/warriors-already-big-plans-anthony-202656471.html",
+     "title": "Use FanDuel promo code to get $150 in bonus bets for Oregon-Houston, college football, Spurs-Grizzlies, NBA",
+     "summary": "Sign up to wager on Tuesday's top games with the latest FanDuel promo code to get your bonus bets",
+     "image": "https://sportshub.cbsistatic.com/i/2026/12/19/4c8adda4-8362-4e8f-aed3-0890d0db3758/fanduel-promo-code.jpg",
+     "url": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-bonus-bets-oregon-houston-college-football-spurs-grizzlies-nba/",
+     "source": "CBS Sports NBA",
+     "published": "2026-12-29T22:00:17+00:00"
+    },
+    {
+     "title": "Can Anthony Davis give Steph Curry and the Warriors one last shot at an NBA title?",
+     "summary": "Trading away Draymond Green is the clearest sign yet that Golden State intend to make the most of what remains of Steph Curry’s extraordinary prime What a career Anthony Davis has had. Only a few doze…",
+     "image": "https://i.guim.co.uk/img/media/d1a9f2e634ec77cb8713f7b346ecfdadb1d07cbd/161_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=3dbe3a883554299ca1bf0c1db65808a5",
+     "url": "https://www.theguardian.com/sport/2026/dec/29/anthony-davis-trade-golden-state-warriors-steph-curry-draymond-green-nba-analysis",
+     "source": "Guardian Sport",
+     "published": "2026-12-29T21:59:32+00:00"
+    },
+    {
+     "title": "Victor Wembanyama leads NBA All-Star fan voting for first time",
+     "summary": "Victor Wembanyama leads NBA All-Star fan voting for the first time in the league's initial returns, surging past Giannis Antetokounmpo and Luka Doncic.",
+     "image": "",
+     "url": "https://sports.yahoo.com/nba/articles/victor-wembanyama-leads-nba-star-215159444.html",
      "source": "Yahoo Sports NBA",
-     "published": "2026-12-29T20:26:56+00:00"
+     "published": "2026-12-29T21:51:59+00:00"
+    },
+    {
+     "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Houston-Oregon, Heat-Mavericks, college football",
+     "summary": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for college football, NBA, NFL betting on Tuesday",
+     "image": "https://sportshub.cbsistatic.com/i/2026/09/08/8c9b2f2a-2dd9-45bb-932a-45e8faf837ef/betmgm-promo-code-september-2026.jpg",
+     "url": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-houston-oregon-heat-mavericks-college-football/",
+     "source": "CBS Sports NBA",
+     "published": "2026-12-29T21:50:14+00:00"
+    },
+    {
+     "title": "Draymond Green’s wife shares heartfelt family throwback hours before Warriors trade",
+     "summary": "Draymond Green might not be leaving the Golden State Warriors alone. The 36-year-old will have to decide whether he wants to uproot his family, which includes his wife Hazel Renee...",
+     "image": "https://media.zenfs.com/en/ny_post_sports_articles_389/ad95695f6542bd35d1c03423579b61da.jpg",
+     "url": "https://sports.yahoo.com/nba/articles/draymond-green-wife-shares-heartfelt-214324090.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-29T21:43:24+00:00"
+    },
+    {
+     "title": "In trading Draymond Green,  Warriors lost their soul",
+     "summary": "For the last 15 years Steph Curry has been the face of the Warriors, but Draymond Green has been the team’s soul. He was their defensive specialist. Their igniter. Their...",
+     "image": "https://media.zenfs.com/en/ny_post_sports_articles_389/a7756500cb3a6d0441eee2c6dbaec6c6.jpg",
+     "url": "https://sports.yahoo.com/nba/articles/trading-draymond-green-warriors-lost-213224248.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-29T21:32:24+00:00"
+    },
+    {
+     "title": "Is Victor Wembanyama playing tonight? Latest on Spurs star's ankle injury",
+     "summary": "Victor Wembanyama rolled both ankles on Christmas and sat out the next game. Here is where he stands for Spurs vs. Grizzlies.",
+     "image": "https://media.zenfs.com/en/usa_today_sports_articles_558/e745af6ffffcfe67d5466464b7b59034.jpg",
+     "url": "https://sports.yahoo.com/nba/articles/victor-wembanyama-playing-tonight-latest-212651236.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-29T21:26:51+00:00"
+    },
+    {
+     "title": "Van Gerwen suffers shock early exit against Joyce",
+     "summary": "Michael van Gerwen suffers a shock early exit at the World Darts Championship against Ryan Joyce, while Stephen Bunting beats Raymond van Barneveld.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b5c4/live/31135600-03c8-11f2-9789-d34d7df2383c.jpg",
+     "url": "https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Sport",
+     "published": "2026-12-29T21:04:49+00:00"
+    },
+    {
+     "title": "Today's top games to watch, best bets, odds: Heat vs. Mavericks, Alamo Bowl and more",
+     "summary": "Find best bets and props for the biggest games in sports on Tuesday from the SportsLine Projection Model and top CBS Sports experts",
+     "image": "https://sportshub.cbsistatic.com/i/2026/12/22/d302e6d5-5ab9-4d5a-a576-6564a6cd9108/cooper-flagg.jpg",
+     "url": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-heat-vs-mavericks-alamo-bowl-and-more/",
+     "source": "CBS Sports NBA",
+     "published": "2026-12-29T20:30:16+00:00"
     },
     {
      "title": "Anthony Davis trade grades: Warriors give Stephen Curry one last shot; Wizards back to focusing on the future",
@@ -311,52 +359,12 @@
      "published": "2026-12-29T20:21:09+00:00"
     },
     {
-     "title": "Why Warriors should absolutely pay Anthony Davis",
-     "summary": "Why the Warriors should pay Anthony Davis.",
-     "image": "https://media.zenfs.com/en/ny_post_sports_articles_389/a83fbe4093807cca1f6050f72286548d.jpg",
-     "url": "https://sports.yahoo.com/nba/articles/why-warriors-absolutely-pay-anthony-201728165.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-29T20:17:28+00:00"
-    },
-    {
-     "title": "What's next for Draymond Green after blockbuster trade? Why veteran may not stick around long for the Wizards",
-     "summary": "Green is headed to Washington in the Anthony Davis exchange, but his time in the capital seems likely to be short-lived",
-     "image": "https://sportshub.cbsistatic.com/i/2026/12/29/e62c229e-452b-4324-b661-b4c0ca172a49/draymond-getty-1.png",
-     "url": "https://www.cbssports.com/nba/news/draymond-green-trade-wizards-warriors-whats-next/",
-     "source": "CBS Sports NBA",
-     "published": "2026-12-29T19:39:22+00:00"
-    },
-    {
-     "title": "NBA Power Rankings: Celtics continue to look like geniuses for trading Jaylen Brown",
-     "summary": "Meanwhile, Cooper Flagg has the Mavericks roaring into the top five and the Heat are cooling off",
-     "image": "https://sportshub.cbsistatic.com/i/2026/12/29/64284bf3-fb6e-44c8-a492-36070c4f1629/nba-power-rankings-12292026.png",
-     "url": "https://www.cbssports.com/nba/news/nba-power-rankings-celtics-jaylen-brown-paul-george/",
-     "source": "CBS Sports NBA",
-     "published": "2026-12-29T19:24:47+00:00"
-    },
-    {
      "title": "Fleming is a coach, not a magician - he needs time to fix England's top seven",
      "summary": "There is an inescapable feeling that England’s Test batting is Root, Harry Brook, five other guys and the tail - and Stephen Fleming will need time to rectify it.",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d97/live/a575a060-03b5-11f2-94e4-85c06d6c7043.jpg",
      "url": "https://www.bbc.co.uk/sport/cricket/articles/cmy44l71k8ezo?at_medium=RSS&at_campaign=rss",
      "source": "BBC Sport",
      "published": "2026-12-29T19:13:29+00:00"
-    },
-    {
-     "title": "2027 NBA All-Star Game voting: Victor Wembanyama, Giannis Antetokounmpo lead first round of fan vote",
-     "summary": "Wembanyama is the leading vote-getter while LeBron James is in a battle to start for a 22nd time",
-     "image": "https://sportshub.cbsistatic.com/i/2026/12/29/c97ec9a2-220c-4b39-822c-69000d77d7e3/wemby-getty-1229.png",
-     "url": "https://www.cbssports.com/nba/news/2027-nba-all-star-game-voting-first-round/",
-     "source": "CBS Sports NBA",
-     "published": "2026-12-29T19:06:59+00:00"
-    },
-    {
-     "title": "Warriors reportedly agree to trade Draymond Green to Wizards for Anthony Davis in blockbuster deal",
-     "summary": "Deal ends Green’s 14-year run with Golden State Wizards also land Porziņģis, Moody and first-round pick Davis traded for third time in less than two years The Golden State Warriors have agreed to acqu…",
-     "image": "https://i.guim.co.uk/img/media/caa3aeb9440a1128e51e1976148337576ebedc6b/482_0_3920_3136/master/3920.jpg?width=140&quality=85&auto=format&fit=max&s=0098bf70bfeb338319717bd3c8f2c423",
-     "url": "https://www.theguardian.com/sport/2026/dec/29/warriors-reportedly-agree-to-trade-draymond-green-to-wizards-for-anthony-davis-in-blockbuster-deal",
-     "source": "Guardian Sport",
-     "published": "2026-12-29T18:40:51+00:00"
     },
     {
      "title": "JJ McCarthy to miss time for broken thumb with Giants locked in tight playoff race",
@@ -367,12 +375,12 @@
      "published": "2026-12-29T17:15:56+00:00"
     },
     {
-     "title": "Bunting sends Barney packing as Chisnall wins again",
-     "summary": "Stephen Bunting beats Raymond van Barneveld in the World Darts Championship on Tuesday afternoon while Dave Chisnall's resurgence continues and youth champion Cam Crabtree wins again.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1e2/live/7db0f100-03a2-11f2-9391-51c9875fea60.jpg",
-     "url": "https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo?at_medium=RSS&at_campaign=rss",
+     "title": "Fleming 'learning a lot' from 'different' Brook",
+     "summary": "England head coach Stephen Fleming reflects on Harry Brook's batting approach after the 191-run thrashing in the second Test at Centurion.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0f90/live/8c2313f0-039b-11f2-b297-174bb711ea3b.jpg",
+     "url": "https://www.bbc.co.uk/sport/cricket/articles/cvgll0125xnxo?at_medium=RSS&at_campaign=rss",
      "source": "BBC Sport",
-     "published": "2026-12-29T17:03:54+00:00"
+     "published": "2026-12-29T14:35:57+00:00"
     },
     {
      "title": "Mikaela Shiffrin leads US one-two in Austrian slalom for 111th World Cup victory",
@@ -389,14 +397,6 @@
      "url": "https://www.bbc.co.uk/sport/cricket/articles/cwvgge0d2jvpo?at_medium=RSS&at_campaign=rss",
      "source": "BBC Sport",
      "published": "2026-12-29T13:57:24+00:00"
-    },
-    {
-     "title": "Pogba urges legends to stop 'killing' Man Utd in media",
-     "summary": "Former Manchester United midfielder Paul Pogba urges ex-players to stop \"killing\" the current squad in the media amid the club's struggles this season.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/091c/live/8708be50-0379-11f2-bee4-d9097f1e3b0d.jpg",
-     "url": "https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Sport",
-     "published": "2026-12-29T11:39:58+00:00"
     }
    ]
   }
