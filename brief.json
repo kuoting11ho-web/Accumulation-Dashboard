@@ -1,11 +1,91 @@
 {
- "generated": "2026-12-30T20:18:38.180734+00:00",
+ "generated": "2026-12-30T22:13:29.453567+00:00",
  "streams": {
   "world": {
    "label": "世界",
    "items": [
     {
-     "title": "‘The focus on the family is intentional’: The Castros who could be key to how Cuba crisis plays out",
+     "title": "美股收盤》道瓊跌493點連3黑！ 台積電ADR續挫",
+     "summary": "受主要科技股拖累，且市場關注聯準會升息動向，週三美國股市連3黑，道瓊工業指數下跌493.43點、0.98%，跌破50000點大關，標普500指數下跌0.84%，那斯達克指數下跌0...…",
+     "image": "",
+     "url": "https://ec.ltn.com.tw/article/breakingnews/5688528",
+     "source": "自由時報",
+     "published": "2026-12-30T22:02:11+00:00"
+    },
+    {
+     "title": "川普簽署豪豬法案　加速對台軍售流程",
+     "summary": "白宮今天聲明指出，總統川普已簽署加速對台軍售的「豪豬法案」，台灣未來相關軍售將享有北約+成員的待遇，簡化同意與認證流程。 白宮30日聲明指出，總統川普（Donald Trump）已簽署10...…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/politics/breakingnews/5688526",
+     "source": "自由時報",
+     "published": "2026-12-30T22:00:07+00:00"
+    },
+    {
+     "title": "宜蘭規模4.2地震  最大震度4級",
+     "summary": "根據中央氣象署最新資訊，31日5時41分發生芮氏規模4.2地震，地震深度11公里，震央位於宜蘭縣政府南南東方38.3公里(位於宜蘭縣近海)，最大震度宜蘭縣4級。…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/life/breakingnews/5688525",
+     "source": "自由時報",
+     "published": "2026-12-30T22:00:07+00:00"
+    },
+    {
+     "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’",
+     "summary": "Bruno Rodriguez says US government ‘convened meeting at Mar-a-Lago with sole aim of imposing or buying complicity of certain governments’ Images of alleged Cuban drones leave experts skeptical over th…",
+     "image": "https://i.guim.co.uk/img/media/e10b4fb3f333a8b7f0fe711e6f1740ce154de381/230_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=a20e8b6c8d522b82daf84adf895b1b29",
+     "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+     "source": "Guardian World",
+     "published": "2026-12-30T21:59:37+00:00"
+    },
+    {
+     "title": "Sudan presents UN with evidence of drone attacks from Ethiopia",
+     "summary": "Sudan's foreign minister has accused Ethiopia of allowing its territory to be used for attacks.",
+     "image": "",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-30T21:48:32+00:00"
+    },
+    {
+     "title": "微軟人工智慧主管預測：2027年恐發生嚴重AI失控事件",
+     "summary": "微軟公司（Microsoft）AI部門執行長蘇雷曼預測，2027年可能發生嚴重的AI失控事件，同時醫療領域也將迎來一波重大突破。他呼籲AI實驗室與各國政府將安全置於一切之上。 路透社報導，...…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/life/breakingnews/5688522",
+     "source": "自由時報",
+     "published": "2026-12-30T21:45:10+00:00"
+    },
+    {
+     "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+     "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
+     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": "2026-12-30T21:03:27+00:00"
+    },
+    {
+     "title": "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
+     "summary": "The Democrat's appointment to the Foreign Relations Committee highlights party divisions over Israel and Gaza.",
+     "image": "",
+     "url": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-30T21:02:50+00:00"
+    },
+    {
+     "title": "Will the US strike on Cuba bolster China’s claim on Taiwan?",
+     "summary": "Trump seems to have thrown his weight behind Beijing on the issue.",
+     "image": "",
+     "url": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-30T21:00:10+00:00"
+    },
+    {
+     "title": "Lawmakers call on Israel to release Palestinian US citizen Hatem Mohtaseb",
+     "summary": "Democratic representatives say that Israel must release US citizen detained without charge while visiting family.",
+     "image": "",
+     "url": "https://www.aljazeera.com/news/2026/12/30/lawmakers-call-on-israel-to-release-palestinian-us-citizen-hatem-mohtaseb?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-30T20:55:39+00:00"
+    },
+    {
+     "title": "‘The focus on the family is intentional’: the Castros who could be key to how Cuba crisis plays out",
      "summary": "Former president Raúl is still a powerful figure, while his grandson was phoned by Marco Rubio hours after the attack US attack on Cuba – latest updates In the hours after US fighter jets sent bombs i…",
      "image": "https://i.guim.co.uk/img/media/142025f436ec741a4e09edb4450a777416f31a29/263_0_2714_2172/master/2714.jpg?width=140&quality=85&auto=format&fit=max&s=3c590e5eb664b3a0de22336f949abdcb",
      "url": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
@@ -19,14 +99,6 @@
      "url": "https://www.npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather",
      "source": "NPR News",
      "published": "2026-12-30T19:57:31+00:00"
-    },
-    {
-     "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’",
-     "summary": "Bruno Rodriguez says US government ‘convened meeting at Mar-a-Lago with sole aim of imposing or buying complicity of certain governments’ Images of alleged Cuban drones leave experts skeptical over th…",
-     "image": "https://i.guim.co.uk/img/media/e10b4fb3f333a8b7f0fe711e6f1740ce154de381/230_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=a20e8b6c8d522b82daf84adf895b1b29",
-     "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-     "source": "Guardian World",
-     "published": "2026-12-30T19:55:55+00:00"
     },
     {
      "title": "Global temperatures rise again as record-breaking El Niño wreaks havoc",
@@ -53,90 +125,26 @@
      "published": "2026-12-30T19:43:41+00:00"
     },
     {
-     "title": "Jerusalem Daily: Israel joins UNICEF after killing children in Gaza",
-     "summary": "Israel is set to join UNICEF’s Executive Board despite its military killing more than 20,000 Palestinian children in Gaz",
-     "image": "",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_music-dnrbltn-261230-takieddiner-jerusalem_daily-301226?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-30T19:32:35+00:00"
-    },
-    {
      "title": "Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes",
      "summary": "Miguel Díaz-Canel says attack on Havana was ‘ridiculous’ because his country poses no threat to the US Cuba crisis – latest updates Cuba’s leaders have vowed never to “kneel before the empire” and pou…",
      "image": "https://i.guim.co.uk/img/media/be63be9ac9958aa91fffdf76fff90b396aa7f42d/0_0_6319_5055/master/6319.jpg?width=140&quality=85&auto=format&fit=max&s=a1f4a24412c20f3f67910c74273a4346",
      "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
      "source": "Guardian World",
      "published": "2026-12-30T19:22:49+00:00"
-    },
-    {
-     "title": "Trump’s proposed Somalia remittance ban threatens a vital lifeline",
-     "summary": "Somalia received $3.13 billion in remittances in 2025, supporting families through decades of conflict.",
-     "image": "",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-30T19:21:54+00:00"
-    },
-    {
-     "title": "Snap agrees to pay up to $500m over teen safety and usage limits",
-     "summary": "Snapchat's parent company agrees to multi-million dollar settlement and introduces new safeguards.",
-     "image": "",
-     "url": "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-30T19:21:53+00:00"
-    },
-    {
-     "title": "Netanyahu denies knowledge of Israel intel-sharing on Iran drones in Cuba",
-     "summary": "A report says Israel shared intelligence with Trump in June 2025, indicating that Iran had provided drones to Cuba.",
-     "image": "",
-     "url": "https://www.aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-30T19:08:05+00:00"
-    },
-    {
-     "title": "尼坦雅胡拒搬出總理官邸　以色列新總理艾森科特被迫住飯店",
-     "summary": "以色列媒體報導，艾森科特（Gadi Eisenkot）雖然已取代尼坦雅胡（Benjamin Netanyahu）出任總理，卻尚未能正式入住總理官邸，被迫暫時棲身飯店。 法新社報導，尼坦雅胡...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/world/breakingnews/5688513",
-     "source": "自由時報",
-     "published": "2026-12-30T19:03:03+00:00"
-    },
-    {
-     "title": "川普下令攻擊古巴　華郵民調：近6成美國人反對",
-     "summary": "「華盛頓郵報」最新民調顯示，多數美國民眾反對空襲古巴武器設施，反映出美國選民對伊朗戰爭局勢不滿長達數月後，大多不願再捲入新的海外衝突。 美國「國會山莊報」（The Hill）報導，在美國2...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/world/breakingnews/5688512",
-     "source": "自由時報",
-     "published": "2026-12-30T19:00:04+00:00"
-    },
-    {
-     "title": "《TAIPEI TIMES》 China’s economy weakening: report",
-     "summary": "FINANCIAL WOES: Local budget deficits this year increased the central government’s spending to suppo...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/focus/breakingnews/5688462",
-     "source": "自由時報",
-     "published": "2026-12-30T19:00:00+00:00"
-    },
-    {
-     "title": "《TAIPEI TIMES》 China still set on using force: Pentagon report",
-     "summary": "NO CHANGE:China continued to conduct frequent and large-scale exercises around Taiwan, showing its w...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/focus/breakingnews/5688465",
-     "source": "自由時報",
-     "published": "2026-12-30T19:00:00+00:00"
-    },
-    {
-     "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-     "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6da/live/06b49130-046d-11f2-bf77-69cfcc2b6d8b.jpg",
-     "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "published": "2026-12-30T18:49:24+00:00"
     }
    ]
   },
   "ai": {
    "label": "AI",
    "items": [
+    {
+     "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
+     "summary": "\"Dozens of people spontaneously combust each year; it's just not widely reported.\"",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/spinal1-500x500-1798661420.jpg",
+     "url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
+     "source": "Ars Technica",
+     "published": "2026-12-30T21:07:58+00:00"
+    },
     {
      "title": "The Trump Administration doesn't have a science policy; it has four",
      "summary": "The administration's approach to science is even more confused than it needs to be.",
@@ -146,7 +154,15 @@
      "published": "2026-12-30T20:12:33+00:00"
     },
     {
-     "title": "SpaceX covertly used Anthropic AI to train Grok",
+     "title": "RSS is the best social media network/platform/protocol, here's why",
+     "summary": "Article URL: https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html Comments URL: https://news.ycombinator.com/item?id=51123718 Points: 172 # Comments: 57",
+     "image": "",
+     "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+     "source": "Hacker News Front Page",
+     "published": "2026-12-30T20:12:23+00:00"
+    },
+    {
+     "title": "SpaceX used Anthropic AI to train Grok",
      "summary": "https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert... Comments URL: https://news.ycombinator.com/it…",
      "image": "",
      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
@@ -155,27 +171,19 @@
     },
     {
      "title": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
-     "summary": "Article URL: https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline Comments URL: https://news.ycombinator.com/item?id=51121758 Points: 190 # Comments: 117",
+     "summary": "Article URL: https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline Comments URL: https://news.ycombinator.com/item?id=51121758 Points: 230 # Comments: 174",
      "image": "",
      "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
      "source": "Hacker News Front Page",
      "published": "2026-12-30T17:52:33+00:00"
     },
     {
-     "title": "Down the USB-C rabbit hole",
-     "summary": "Article URL: https://chuck.is/usb-c/ Comments URL: https://news.ycombinator.com/item?id=51121362 Points: 189 # Comments: 97",
+     "title": "Withings' reverses banning GrapheneOS after pressure",
+     "summary": "Article URL: https://support.withings.com/hc/en-us/community/posts/54581480694033 Comments URL: https://news.ycombinator.com/item?id=51121469 Points: 174 # Comments: 51",
      "image": "",
-     "url": "https://chuck.is/usb-c/",
+     "url": "https://support.withings.com/hc/en-us/community/posts/54581480694033",
      "source": "Hacker News Front Page",
-     "published": "2026-12-30T17:21:28+00:00"
-    },
-    {
-     "title": "Ladybird is now available for Windows",
-     "summary": "Article URL: https://ladybird.org/posts/windows-alpha/ Comments URL: https://news.ycombinator.com/item?id=51120999 Points: 548 # Comments: 253",
-     "image": "",
-     "url": "https://ladybird.org/posts/windows-alpha/",
-     "source": "Hacker News Front Page",
-     "published": "2026-12-30T16:50:14+00:00"
+     "published": "2026-12-30T17:30:17+00:00"
     },
     {
      "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
@@ -256,14 +264,6 @@
      "url": "https://arxiv.org/abs/2612.45519",
      "source": "arXiv cs.AI",
      "published": "2026-12-30T05:00:00+00:00"
-    },
-    {
-     "title": "Politics overrules personal experience: partisanship and antidepressants",
-     "summary": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
-     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2301676134-500x500.jpg",
-     "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
-     "source": "Ars Technica",
-     "published": "2026-12-29T20:41:40+00:00"
     }
    ]
   },
@@ -271,36 +271,84 @@
    "label": "運動",
    "items": [
     {
-     "title": "Manchester United v Sunderland, Fulham v Arsenal, and more: Premier League – live",
-     "summary": "⚽️ Premier League match updates | Aston Villa v Liverpool ⚽️ Live scores | Latest table | Top scorers | And mail Barry Thomas Frank believes Crystal Palace’s fighting spirit will be crucial to their c…",
-     "image": "https://i.guim.co.uk/img/media/a9d1725106107563e6f0f908ecacd1f182a47a7f/91_0_2775_2220/master/2775.jpg?width=140&quality=85&auto=format&fit=max&s=f2c08c657d1037751933761cb1c74116",
-     "url": "https://www.theguardian.com/football/live/2026/dec/30/manchester-united-v-sunderland-fulham-v-arsenal-and-more-premier-league-live",
+     "title": "Superb Humphries powers into quarter-finals",
+     "summary": "Luke Humphries maintains his bid for a second PDC World Darts Championship with a commanding victory over Jermaine Wattimena.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5233/live/54a57c00-049b-11f2-bf28-b3a75b3aadb0.jpg",
+     "url": "https://www.bbc.co.uk/sport/darts/articles/cmkggdg16922o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Sport",
+     "published": "2026-12-30T22:00:20+00:00"
+    },
+    {
+     "title": "Packers’ Zaire Franklin avoids suspension, fined $18K for leg pull that injured Bears’ Monangai",
+     "summary": "Green Bay linebacker plans to appeal $17,911 penalty Franklin had denied twisting Chicago running back’s leg Green Bay Packers linebacker Zaire Franklin has been fined $17,911 after he pulled up on Ch…",
+     "image": "https://i.guim.co.uk/img/media/7e888e87c83b4e7bdf9c548905b4152a1bd2acb4/456_0_3193_2554/master/3193.jpg?width=140&quality=85&auto=format&fit=max&s=75d7da22b3f817c0b4ad3430e8d83621",
+     "url": "https://www.theguardian.com/sport/2026/dec/30/packers-zaire-franklin-fine-kyle-monangai-leg-pull",
      "source": "Guardian Sport",
-     "published": "2026-12-30T20:10:51+00:00"
+     "published": "2026-12-30T21:58:12+00:00"
     },
     {
      "title": "Aston Villa v Liverpool: Premier League – live",
      "summary": "⚽️ Premier League updates from Villa Park | Clockwatch ⚽️ Live scores | Latest table | Top scorers | And email Scott Today’s pre-match postbag is bursting at the seams with an email. “The 7-2 was a da…",
-     "image": "https://i.guim.co.uk/img/media/66c09ee857fb5a0e5fd5c351af95c6e917afc861/1477_0_6715_5374/master/6715.jpg?width=140&quality=85&auto=format&fit=max&s=771e48adaec86cf65f0db5fc3fc81fad",
+     "image": "https://i.guim.co.uk/img/media/c70b521087cd371674dee0155e582b565fbda850/0_283_2239_1790/master/2239.jpg?width=140&quality=85&auto=format&fit=max&s=5d3c4f7ffa83be07216c25d94d5e0d38",
      "url": "https://www.theguardian.com/football/live/2026/dec/30/aston-villa-v-liverpool-premier-league-live-score-updates",
      "source": "Guardian Sport",
-     "published": "2026-12-30T20:07:41+00:00"
+     "published": "2026-12-30T21:58:10+00:00"
     },
     {
-     "title": "Draymond Green's Warriors legacy: From second-round pick to one-of-one Hall of Famer",
+     "title": "Manchester United 2-0 Sunderland, Fulham 1-2 Arsenal, and more: Premier League – live",
+     "summary": "⚽️ Coventry 1-3 Brentford, Crystal Palace 0-2 Bournemouth ⚽️ Live scores | Table | Aston Villa v Liverpool | Mail Barry Thomas Frank believes Crystal Palace’s fighting spirit will be crucial to their…",
+     "image": "https://i.guim.co.uk/img/media/c8e3b0016137f0f32a33df2d53a76c381fdf65f4/117_0_1875_1501/master/1875.jpg?width=140&quality=85&auto=format&fit=max&s=3c3aa3ae5d61b32e55ef2d8d4dbb2e1b",
+     "url": "https://www.theguardian.com/football/live/2026/dec/30/manchester-united-v-sunderland-fulham-v-arsenal-and-more-premier-league-live",
+     "source": "Guardian Sport",
+     "published": "2026-12-30T21:57:55+00:00"
+    },
+    {
+     "title": "NBA Week 11 Injury Report: Cooper Flagg exits early with arm injury",
+     "summary": "Cooper Flagg's injury on Tuesday headlines the final injury report of 2026.",
+     "image": "",
+     "url": "https://sports.yahoo.com/nba/articles/nba-week-11-injury-report-215000295.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-30T21:50:00+00:00"
+    },
+    {
+     "title": "Draymond Green rumors: Why a trade or a buyout may not be the only options after Wizards blockbuster deal",
+     "summary": "If the Wizards can't find a team to take Green as a third team, they will reportedly try to convince him to play the year out in Washington",
+     "image": "https://sportshub.cbsistatic.com/i/2026/12/30/206f3b69-7495-43eb-8865-42acae9fa481/green-getty.png",
+     "url": "https://www.cbssports.com/nba/news/draymond-green-rumors-wizards-trade-buyout/",
+     "source": "CBS Sports NBA",
+     "published": "2026-12-30T21:31:59+00:00"
+    },
+    {
+     "title": "Draymond Green’s ‘forever losers’ dig at Warriors fans surfaces after trade",
+     "summary": "A social media video showing Draymond Green’s conversation with a Warriors fan is raising eyebrows after Green was traded on Tuesday. Instagram user @rozay_runtz2 posted the video, which showed a...",
+     "image": "https://media.zenfs.com/en/ny_post_sports_articles_389/6f3c257673a1c1314712710e71192952.jpg",
+     "url": "https://sports.yahoo.com/nba/articles/draymond-green-forever-losers-dig-203134014.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-30T20:31:34+00:00"
+    },
+    {
+     "title": "Today's top games to watch, best bets, odds: Miami vs. Utah CFP Quarterfinal, Knicks vs. Jazz and more",
+     "summary": "Find best bets and props for the biggest games in sports on Wednesday from the SportsLine Projection Model and top CBS Sports experts",
+     "image": "https://sportshub.cbsistatic.com/i/2026/12/04/9e7c487c-61b8-48e0-8a68-b6a7de27d3a3/darian-mensah-miami-hurricanes-imagn-images.jpg",
+     "url": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-miami-vs-utah-cfp-quarterfinal-knicks-vs-jazz-and-more/",
+     "source": "CBS Sports NBA",
+     "published": "2026-12-30T20:19:48+00:00"
+    },
+    {
+     "title": "Top 10 NBA moments of 2026: Knicks win NBA title, LeBron James chooses Philadelphia",
+     "summary": "Also, the Clippers get hammered for salary-cap circumvention, and Bam Adebayo scored 83 points.",
+     "image": "",
+     "url": "https://sports.yahoo.com/nba/articles/top-10-nba-moments-2026-201421520.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-30T20:14:21+00:00"
+    },
+    {
+     "title": "Draymond Green's Warriors legacy: From second-round pick to 1-of-1 Hall of Famer",
      "summary": "With Golden State trading Green, let's take a moment to appreciate how he changed the way basketball is played.",
      "image": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/draymond-gif1-1_9321.gif",
-     "url": "https://sports.yahoo.com/nba/article/draymond-greens-warriors-legacy-from-second-round-pick-to-one-of-one-hall-of-famer-201056594.html",
+     "url": "https://sports.yahoo.com/nba/article/draymond-greens-warriors-legacy-from-second-round-pick-to-1-of-1-hall-of-famer-202547083.html",
      "source": "Yahoo Sports NBA",
      "published": "2026-12-30T20:01:16+00:00"
-    },
-    {
-     "title": "The AD-Steph gamble, a Draymond farewell & 27 NBA questions for 2027",
-     "summary": "Kevin O’Connor breaks down the blockbuster Anthony Davis trade and asks 27 NBA questions he hopes will be answered in 2027.",
-     "image": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/koc-stephad-thumb_8040.png",
-     "url": "https://sports.yahoo.com/nba/article/the-ad-steph-gamble-a-draymond-farewell--27-nba-questions-for-2027-194132181.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-30T19:41:32+00:00"
     },
     {
      "title": "Loughnane breaks McCoy's record for most winners in a year",
@@ -311,36 +359,12 @@
      "published": "2026-12-30T19:30:19+00:00"
     },
     {
-     "title": "Yahoo Perfect 5: Nikola Jokić and Jamal Murray lead my Nuggets-Timberwolves lineup for Thursday",
-     "summary": "Fantasy hoops analyst Dan Titus shares his Perfect 5 lineup for Thursday's Nuggets-Timberwolves matchup.",
-     "image": "",
-     "url": "https://sports.yahoo.com/fantasy/article/yahoo-perfect-5-nikola-jokic-and-jamal-murray-lead-my-nuggets-timberwolves-lineup-for-thursday-192651003.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-30T19:26:51+00:00"
-    },
-    {
-     "title": "Cavs falling behind in 2027 All-Star voting ballots",
-     "summary": "The Cavs are on the outside looking in at the All-Star Game.",
-     "image": "https://media.zenfs.com/en/sb_nation_articles_115/942c4dc2bbd7d4f7547cb6aea4e1b63c.jpg",
-     "url": "https://sports.yahoo.com/nba/articles/cavs-falling-behind-2027-star-191416673.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-30T19:14:16+00:00"
-    },
-    {
      "title": "NBA Rookie Rankings: Darius Acuff Jr. remains No. 1, Mikel Brown Jr. enters list for the first time",
      "summary": "Brown Jr. entered Brooklyn's starting lineup five weeks ago and has used the promotion to crack our list",
      "image": "https://sportshub.cbsistatic.com/i/2026/12/28/7f5ef77e-a533-4982-b649-7e30b63198b7/nba-rookie-rankings-12292026.png",
      "url": "https://www.cbssports.com/nba/news/nba-rookie-rankings-darius-acuff-jr-mikel-brown-jr/",
      "source": "CBS Sports NBA",
      "published": "2026-12-30T18:15:22+00:00"
-    },
-    {
-     "title": "Ruthless Anderson books spot in 11th quarter-final",
-     "summary": "Two-time champion Gary Anderson books his place in an 11th PDC World Darts Championship quarter-final with a comfortable win over Daryl Gurney.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c2dd/live/71907440-046f-11f2-bf77-69cfcc2b6d8b.jpg",
-     "url": "https://www.bbc.co.uk/sport/darts/articles/cmkggdg16922o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Sport",
-     "published": "2026-12-30T17:08:28+00:00"
     },
     {
      "title": "2026 NBA betting promos: Get almost $4,000 in bonuses for top online betting apps, sportsbooks on December 30",
@@ -351,22 +375,6 @@
      "published": "2026-12-30T17:03:06+00:00"
     },
     {
-     "title": "What's next for Warriors, Wizards after blockbuster Anthony Davis trade?",
-     "summary": "Thanks to an early execution, both teams now have more than a month to keep making moves before the trade deadline",
-     "image": "https://sportshub.cbsistatic.com/i/2026/12/30/e5df2d15-147e-4239-8f01-43cfc25ea557/wiz-getty.png",
-     "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-whats-next-warriors-wizards/",
-     "source": "CBS Sports NBA",
-     "published": "2026-12-30T16:30:13+00:00"
-    },
-    {
-     "title": "Use Caesars promo code CBSSPORTSBR250 to get $250 bonus bets on Wednesday NBA player props, picks, predictions",
-     "summary": "We go over the best player prop bets for Wednesday's NBA games using insights from the SportsLine model",
-     "image": "https://sportshub.cbsistatic.com/i/2026/12/30/efd5e4d7-a5aa-4927-8c20-4ed8725df614/dybantsa.jpg",
-     "url": "https://www.cbssports.com/betting/news/use-caesars-promo-code-cbssportsbr250-to-get-250-bonus-bets-wednesday-nba-player-props-picks-predictions/",
-     "source": "CBS Sports NBA",
-     "published": "2026-12-30T16:29:39+00:00"
-    },
-    {
      "title": "'We'll see if I come back' - Smith's uncertain future",
      "summary": "Former Australia captain Steve Smith says \"we'll see if I come back\" to the Melbourne Cricket Ground (MCG) after rain denied New Zealand a chance to seal a series victory.",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/132d/live/8ea42800-0434-11f2-867a-3f6d23f2a099.jpg",
@@ -375,28 +383,20 @@
      "published": "2026-12-30T15:16:28+00:00"
     },
     {
+     "title": "England to discuss moving Root and Brook up order",
+     "summary": "England will have a discussion about moving Joe Root and Harry Brook higher in the batting order, according to coach Stephen Fleming.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a87/live/6348c5e0-0438-11f2-867a-3f6d23f2a099.jpg",
+     "url": "https://www.bbc.co.uk/sport/cricket/articles/c9gkkmln345po?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Sport",
+     "published": "2026-12-30T12:00:07+00:00"
+    },
+    {
      "title": "Who is to blame for the Cowboys’ disastrous season? All roads lead to Jerry Jones",
      "summary": "The franchise known as America’s Team has just five wins and shows few signs of a turnaround. Dak Prescott isn’t the problem, but their chief decision-maker certainly is The Dallas Cowboys are endurin…",
      "image": "https://i.guim.co.uk/img/media/9d3c7d3b4bb92573e115c71351815364ee24ccfa/874_0_5665_4534/master/5665.jpg?width=140&quality=85&auto=format&fit=max&s=6753c41165f812767f7c2eaf7f7e5802",
      "url": "https://www.theguardian.com/sport/2026/dec/30/dallas-cowboys-disaster-season-blame-jerry-jones-dak-prescott",
      "source": "Guardian Sport",
      "published": "2026-12-30T09:00:17+00:00"
-    },
-    {
-     "title": "The 'next Van Dijk' thriving after Barca and Chelsea setbacks",
-     "summary": "Xavier Mbuyamba is rebuilding his career with LASK after overcoming adversity at Barcelona and Chelsea.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/da95/live/1a73daa0-e8de-11f1-a3b9-79c60ec9ab33.jpg",
-     "url": "https://www.bbc.co.uk/sport/football/articles/c5m2l0xj87yno?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Sport",
-     "published": "2026-12-30T07:43:30+00:00"
-    },
-    {
-     "title": "The alternative 2026 sports awards: quotes, gaffes and animal cameos",
-     "summary": "The best and worst of 2026 – featuring Manchester City’s budget, 53 red cards and a duck who met the president “Tuesday will be Power Plant Day, and Bridge Day … There will be nothing like it!!! Open…",
-     "image": "https://i.guim.co.uk/img/media/3c56f73f262d599678e97f272981964af23e066a/0_0_15000_12000/master/15000.jpg?width=140&quality=85&auto=format&fit=max&s=33d19db5a4248a6a5d67f3fec9e6c60b",
-     "url": "https://www.theguardian.com/sport/2026/dec/30/the-alternative-2026-sports-awards-quotes-gaffes-and-animal-cameos",
-     "source": "Guardian Sport",
-     "published": "2026-12-30T06:00:14+00:00"
     }
    ]
   }
