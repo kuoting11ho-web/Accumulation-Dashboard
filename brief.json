@@ -1,142 +1,254 @@
 {
- "generated": "2026-12-29T22:15:54.232414+00:00",
+ "generated": "2026-12-30T17:46:38.577727+00:00",
  "streams": {
   "world": {
    "label": "世界",
    "items": [
     {
-     "title": "Report says New Jersey organ transplant organization's practices put patients at risk",
-     "summary": "According to a new congressional report, an organ procurement organization in New Jersey and a hospital in New York have engaged in unethical actions.",
-     "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6095295",
-     "url": "https://www.npr.org/2026/12/29/nx-s1-6095295/report-says-new-jersey-organ-transplant-organizations-practices-put-patients-at-risk",
-     "source": "NPR News",
-     "published": "2026-12-29T22:08:49+00:00"
-    },
-    {
-     "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
-     "summary": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February.",
+     "title": "Restaurant bankruptcies hit record high in 2026",
+     "summary": "Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData.",
      "image": "",
-     "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+     "url": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
      "source": "CNBC Top News",
-     "published": "2026-12-29T21:53:43+00:00"
+     "published": "2026-12-30T17:39:28+00:00"
     },
     {
-     "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
-     "summary": "After US strikes on Havana, a doctrine that treats every citizen as a defender is back at the centre of Cuban policy.",
-     "image": "",
-     "url": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-29T21:44:57+00:00"
-    },
-    {
-     "title": "US isolated as UN security council members condemn attack on Cuba",
-     "summary": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law US attack on Cuba – latest updates The United States stood diplomatically isolated on Tuesday…",
-     "image": "https://i.guim.co.uk/img/media/00975ea721dd2abb05630c01148a683f76d5c8c3/237_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=eb557a00144c20ed8ec1886c79a8361b",
-     "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
-     "source": "Guardian World",
-     "published": "2026-12-29T21:44:29+00:00"
-    },
-    {
-     "title": "Life goes on in Havana the day after",
-     "summary": "Casablanca, the neighborhood where the naval shipyard is located in Cuba, is a working-class fishing community where people already struggle with shortages of food, electricity, water and other basic…",
-     "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7979x5517+0+0/resize/7979x5517!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe6%2F9e%2F8178fee74c82934d58e7a3847a20%2Fdsc8253-copy.jpg",
-     "url": "https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes",
-     "source": "NPR News",
-     "published": "2026-12-29T21:41:24+00:00"
-    },
-    {
-     "title": "Hezbollah supporters block Beirut roads over push to disarm group",
-     "summary": "Hezbollah supporters blocked Beirut roads with burning tyres as soldiers carrying riot shields deployed nearby.",
-     "image": "",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-29T21:39:58+00:00"
-    },
-    {
-     "title": "Cubans tell of anxiety and fears over what could follow US strikes",
-     "summary": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/47a5/live/194ac520-03d3-11f2-9789-d34d7df2383c.jpg",
-     "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+     "title": "Analysis: Rubio and Vance navigate 2028 tightrope after Cuba attack",
+     "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6da/live/06b49130-046d-11f2-bf77-69cfcc2b6d8b.jpg",
+     "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
-     "published": "2026-12-29T21:34:32+00:00"
+     "published": "2026-12-30T17:35:51+00:00"
     },
     {
-     "title": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
-     "summary": "Trump reportedly warned lawmakers over the holidays that a Chinese attack on Taiwan is \"inevitable\" now that an export controls bill has passed.",
+     "title": "Greetings from Iraq's central marshes, where water is returning after drought",
+     "summary": "After five years of drought, water is returning now, and families and their water buffalo have started to return as well. Migratory birds and local fish will take longer.",
+     "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1920x1080!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F53%2F91%2Fedaac1ea496d87946a5015b60c97%2Ffarflungpostcard-horz-recovered-iraq.jpg",
+     "url": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
+     "source": "NPR News",
+     "published": "2026-12-30T17:31:40+00:00"
+    },
+    {
+     "title": "Google says the Gemini hack was material. It hasn’t said why",
+     "summary": "In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route.",
      "image": "",
-     "url": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
+     "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
      "source": "CNBC Top News",
-     "published": "2026-12-29T21:31:47+00:00"
+     "published": "2026-12-30T17:20:35+00:00"
     },
     {
-     "title": "轟古巴還沒完 川普不排除「全力出擊」",
-     "summary": "放話可能與哈瓦那領導層談判 發展不如所願就「走著瞧」 〔編譯林家宇／綜合報導〕美國廿八日空襲古巴哈瓦那軍港，摧毀古巴無人機和飛彈計畫。美國總統川普表示，此次攻擊不代表對古巴的軍事行動落幕，甚至不排除「全力出擊」，但未說明接下來的行動，也未就古巴政權更迭一事設定期限。古巴則宣布與美國斷交，總統狄亞士…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/world/paper/1784171",
-     "source": "自由時報",
-     "published": "2026-12-29T21:30:00+00:00"
+     "title": "Cuba’s president vows defiance against Trump administration pressure and casts doubt on US reason for attack – live",
+     "summary": "Miguel Díaz-Canel claimed many of the drones in images presented by US showed commercial models Images of alleged Cuban drones leave experts skeptical over threat to US in Miami When Crystyan Hernande…",
+     "image": "https://i.guim.co.uk/img/media/e10b4fb3f333a8b7f0fe711e6f1740ce154de381/230_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=a20e8b6c8d522b82daf84adf895b1b29",
+     "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+     "source": "Guardian World",
+     "published": "2026-12-30T17:17:26+00:00"
     },
     {
-     "title": "餐飲業日廚餘量逾30公斤 買廚餘機補助5成／環境部也補貼再利用機構委託處理費每噸2千元 清運成本估從1萬降至近4千",
-     "summary": "〔記者楊媛婷、劉詠韻／台北報導〕為防堵非洲豬瘟，明年元旦起禁止廚餘養豬，餐飲業反映廚餘清運費大漲，廚餘處理雖為地方主責，為減輕餐飲業負擔、平穩物價，環境部將補助每天廚餘量逾卅公斤餐飲團膳旅宿業者五成廚餘機購買費用，也補貼再利用機構委託處理費每噸二千元，估每噸廚餘處理成本從一萬降至近四千，和過去可廚餘…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/life/paper/1784129",
-     "source": "自由時報",
-     "published": "2026-12-29T21:30:00+00:00"
+     "title": "Hacker steals Google's powerful AI code, feds search for attacker",
+     "summary": "Software that powers Gemini AI taken after Google employee credential were swiped in cyber attack",
+     "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7593x5062+0+0/resize/7593x5062!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F0d%2F26%2F8b36db0b4d6cb005c48292ceb165%2Fap26343571520430.jpg",
+     "url": "https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker",
+     "source": "NPR News",
+     "published": "2026-12-30T17:16:54+00:00"
     },
     {
-     "title": "自由日日shoot》「八草、港收訂金」露餡 鄭常嘉還赴偷渡現場督陣",
-     "summary": "〔記者鄭淑婷、吳昇儒／綜合報導〕桃園地檢署揪出協助詐團律師游光德棄保潛逃的偷渡集團首腦鄭常嘉，檢警專案小組追查發現，鄭常嘉長期以偷渡為業，行動電話內滿是「集合了、有上他們的車了」、「八草、港收訂金」等偷渡暗號及海上經緯度座標。該集團分工細密且專業，設有監看組及接駁組，偷渡路線多經澎湖外海轉搭中國籍漁…",
+     "title": "Aston Villa vs Liverpool LIVE: Premier League",
+     "summary": "Follow updates from the Premier League clash, including the build-up, analysis, and live text commentary of the game.",
      "image": "",
-     "url": "https://news.ltn.com.tw/news/society/paper/1784148",
-     "source": "自由時報",
-     "published": "2026-12-29T21:30:00+00:00"
-    },
-    {
-     "title": "職缺薪資揭露門檻 最快明年提高至5萬",
-     "summary": "〔記者李靚慧／台北報導〕二〇一八年修訂的「就業服務法」明定，雇主招募時若職缺經常性薪資未達四萬元，須公開揭示薪資範圍，不得標示「面議」，至今八年未調整。勞動部昨預告修正，將薪資揭露門檻改以主計總處公布本國籍全時受僱員工「全年總薪資中位數」月薪為基準，若明年完成修法，薪資揭露門檻將提高至月薪五萬元。 …",
-     "image": "",
-     "url": "https://ec.ltn.com.tw/article/paper/1784182",
-     "source": "自由時報",
-     "published": "2026-12-29T21:30:00+00:00"
-    },
-    {
-     "title": "S&P 500 books back-to-back losses as long-dated Treasury yields climb",
-     "summary": "U.S. stocks fell on Tuesday, while Treasury yields moved higher as investors readied to wrap up the final trading week of 2026.",
-     "image": "",
-     "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html",
-     "source": "CNBC Top News",
-     "published": "2026-12-29T21:23:49+00:00"
-    },
-    {
-     "title": "Driver rescued alive after four days buried under snow in Kashmir",
-     "summary": "A driver in Indian-administered Drass has been rescued alive after spending four days trapped beneath avalanche debris.",
-     "image": "",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/driver-rescued-alive-after-four-days-buried-under-snow-in-kashmir?traffic_source=rss",
+     "url": "https://www.aljazeera.com/sports/liveblog/2026/12/30/aston-villa-vs-liverpool-live-premier-league?traffic_source=rss",
      "source": "Al Jazeera",
-     "published": "2026-12-29T21:17:55+00:00"
+     "published": "2026-12-30T17:15:00+00:00"
     },
     {
-     "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-     "summary": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
+     "title": "古巴局勢成契機　美媒：共和黨金主勸進盧比歐問鼎白宮",
+     "summary": "美國共和黨3名金主告訴財經媒體CNBC，若美方在古巴取得突破性進展，可能有助國務卿盧比歐在2028年的選情，其中2名超級金主私下勸進他角逐總統大位。 美國總統川普（Donald Trump...…",
      "image": "",
-     "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
-     "source": "CNBC Top News",
-     "published": "2026-12-29T21:08:46+00:00"
+     "url": "https://news.ltn.com.tw/news/world/breakingnews/5688503",
+     "source": "自由時報",
+     "published": "2026-12-30T17:12:03+00:00"
     },
     {
-     "title": "Over 5,700 people died trying to reach Spain this year, aid group says",
-     "summary": "The Atlantic crossing has long stood as one of the world’s most lethal migration corridors.",
+     "title": "Record crises, eroding rules: Is the world becoming more unstable?",
+     "summary": "After a year of record-breaking humanitarian crises, experts talk peace, politics and the laws of war.",
      "image": "",
-     "url": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss",
+     "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/30/record-crises-eroding-rules-is-the-world-becoming-more-unstable?traffic_source=rss",
      "source": "Al Jazeera",
-     "published": "2026-12-29T21:06:31+00:00"
+     "published": "2026-12-30T17:00:00+00:00"
+    },
+    {
+     "title": "國民黨能分裂成兩個黨？賴士葆喊別鬧：藍白合都很難還「國國白合」",
+     "summary": "資深媒體人唐湘龍在「少康戰情室」節目上表示，國民黨現在有條件分裂成小的中國國民黨和大的台灣國民黨，勉強大家同床異夢幹嘛呢？不過，國民黨立委賴士葆直呼別鬧了！藍白合都很難，再加一...…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/politics/breakingnews/5688499",
+     "source": "自由時報",
+     "published": "2026-12-30T16:59:49+00:00"
+    },
+    {
+     "title": "Cuban president says US claims of drone threat ‘completely ridiculous’",
+     "summary": "Experts say images shared by Washington of drones it targeted do not have major offensive capabilities.",
+     "image": "",
+     "url": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-30T16:57:55+00:00"
+    },
+    {
+     "title": "Switzerland offers to negotiate US-Cuba crisis as European criticism grows",
+     "summary": "Switzerland has a long history of acting as a diplomatic intermediary between Washington ‌and Havana ​under a mandate.",
+     "image": "",
+     "url": "https://www.aljazeera.com/news/2026/12/30/switzerland-offers-to-negotiate-us-cuba-crisis-as-european-criticism-grows?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-30T16:51:37+00:00"
+    },
+    {
+     "title": "Trump signals ‘extremely good talks’ between Rubio and unnamed Cuban officials",
+     "summary": "However, US president said his patience with Cuba is ‘not unlimited’ as secretary of state refused to divulge details of discussions Donald Trump boasted that Marco Rubio , his secretary of state, is…",
+     "image": "https://i.guim.co.uk/img/media/b173c3f558147f7d7babcf9a84717a024e0ac3f4/142_0_3427_2742/master/3427.jpg?width=140&quality=85&auto=format&fit=max&s=07d3e6823f6b5c0bd2a7dbefe035f37d",
+     "url": "https://www.theguardian.com/us-news/2026/dec/30/trump-cuba-rubio-talks",
+     "source": "Guardian World",
+     "published": "2026-12-30T16:48:18+00:00"
+    },
+    {
+     "title": "元旦這樣穿更順又帶財！ 12星座2027幸運色出爐",
+     "summary": "〔娛樂頻道／綜合報導〕今晚跨年準備穿什麼？迎接2027年元旦，想一開局就迎來好運勢，不妨從幸運色著手！命理專家許睿光強調，今年整體能量以「金色」為主軸，因應整體環境火能量偏強的特性，他建議風、...…",
+     "image": "",
+     "url": "https://ent.ltn.com.tw/news/breakingnews/5688479",
+     "source": "自由時報",
+     "published": "2026-12-30T16:36:00+00:00"
+    },
+    {
+     "title": "How Trump is wielding Venezuela's oil to push for regime change in Cuba",
+     "summary": "Havana's crude imports this year have cratered with the exception of some Russian supplies entering the island nation in March, according to the Kpler data.",
+     "image": "",
+     "url": "https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html",
+     "source": "CNBC Top News",
+     "published": "2026-12-30T16:35:48+00:00"
+    },
+    {
+     "title": "川普稱普丁希望結束戰爭　俄烏互控發動新一波攻擊",
+     "summary": "美國總統川普今天表示，他相信俄羅斯總統普丁希望結束烏克蘭戰爭。值此之際，烏克蘭首都基輔一棟辦公大樓發生爆炸，俄烏雙方也互控對方發動新一波致命攻擊。 法新社報導，川普（Donald Trum...…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/world/breakingnews/5688498",
+     "source": "自由時報",
+     "published": "2026-12-30T16:30:04+00:00"
     }
    ]
   },
   "ai": {
    "label": "AI",
    "items": [
+    {
+     "title": "Ladybird is now available for Windows",
+     "summary": "Article URL: https://ladybird.org/posts/windows-alpha/ Comments URL: https://news.ycombinator.com/item?id=51120999 Points: 195 # Comments: 55",
+     "image": "",
+     "url": "https://ladybird.org/posts/windows-alpha/",
+     "source": "Hacker News Front Page",
+     "published": "2026-12-30T16:50:14+00:00"
+    },
+    {
+     "title": "'I'd like to speak to a human.' In California, that will soon be a right",
+     "summary": "Article URL: https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/ Comments URL: https://news.ycombinator.com/item?id=51119124 Points: 206 # Comments: 112",
+     "image": "",
+     "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
+     "source": "Hacker News Front Page",
+     "published": "2026-12-30T14:15:09+00:00"
+    },
+    {
+     "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
+     "summary": "Op-ed: A fridge should keep food cold, even without the latest software.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/08/PDP-AF105-Carousel-07-500x500.webp",
+     "url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
+     "source": "Ars Technica",
+     "published": "2026-12-30T13:00:27+00:00"
+    },
+    {
+     "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
+     "summary": "One court after another rejects claim that sports event contracts aren't gambling.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/kalshi-ad-500x500-1783536860.jpg",
+     "url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
+     "source": "Ars Technica",
+     "published": "2026-12-30T12:00:04+00:00"
+    },
+    {
+     "title": "Show HN: Websites that closed for the holidays for security reasons",
+     "summary": "Article URL: https://www.adriankrebs.ch/blog/holiday-shutdowns/ Comments URL: https://news.ycombinator.com/item?id=51117176 Points: 275 # Comments: 169",
+     "image": "",
+     "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+     "source": "Hacker News Front Page",
+     "published": "2026-12-30T10:37:45+00:00"
+    },
+    {
+     "title": "使用率過低，Google 將移除 Pixel 手機「相機教練」功能",
+     "summary": "Google 通知特定 Pixel 手機用戶表示，目前適用於 Pixel 10、Pixel 11 系列手機上的 […]",
+     "image": "",
+     "url": "https://technews.tw/2026/12/30/google-is-killing-camera-coach-on-pixel-phones/",
+     "source": "科技新報 TechNews",
+     "published": "2026-12-30T10:24:03+00:00"
+    },
+    {
+     "title": "MyData 資安事件，內政部：個資外洩民眾可變更身分證字號",
+     "summary": "個人化資料自主運用（MyData）系統的 45 萬 8,986 戶戶籍資料可能遭到不當下載或讀取，內政部今天表 […]",
+     "image": "",
+     "url": "https://infosecu.technews.tw/2026/12/30/mydata-security-incident-moe-id-change-leak/",
+     "source": "科技新報 TechNews",
+     "published": "2026-12-30T10:10:10+00:00"
+    },
+    {
+     "title": "金融時報揭露中國非法輝達晶片交易與科技業錯綜複雜關係",
+     "summary": "中國一家公司去年遭英國金融時報揭露在中國販售輝達受管制晶片。金融時報今天報導，這家公司正運用相關資金與運算資源 […]",
+     "image": "",
+     "url": "https://technews.tw/2026/12/30/ft-exposes-illegal-nvidia-chip-trade-china-tech-industry/",
+     "source": "科技新報 TechNews",
+     "published": "2026-12-30T10:00:04+00:00"
+    },
+    {
+     "title": "成大團隊開發再生工程新技術，營建廢料轉化為超高性能混凝土",
+     "summary": "混凝土是全球消耗量第二大物質，年用量約 140 億 m³，為減少廢棄物數量與砂石開採，業界會降級回收製成鋪路、 […]",
+     "image": "",
+     "url": "https://technews.tw/2026/12/30/ultra-high-performance-concrete-uhpc/",
+     "source": "科技新報 TechNews",
+     "published": "2026-12-30T09:59:00+00:00"
+    },
+    {
+     "title": "A fast, formally verified, and trustworthy Wasm compiler",
+     "summary": "Article URL: https://arxiv.org/abs/2612.42643 Comments URL: https://news.ycombinator.com/item?id=51115843 Points: 165 # Comments: 57",
+     "image": "",
+     "url": "https://arxiv.org/abs/2612.42643",
+     "source": "Hacker News Front Page",
+     "published": "2026-12-30T07:55:12+00:00"
+    },
+    {
+     "title": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network",
+     "summary": "arXiv:2612.45468v1 Announce Type: new Abstract: Elicitation procedures in multi-criteria decision aid infer the parameters of a method from the answers of a decision maker to a few questions. The meth…",
+     "image": "",
+     "url": "https://arxiv.org/abs/2612.45468",
+     "source": "arXiv cs.AI",
+     "published": "2026-12-30T05:00:00+00:00"
+    },
+    {
+     "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
+     "summary": "arXiv:2612.45484v1 Announce Type: new Abstract: With the rapid increase in sub-agents (tools, or skills), routing at scale becomes a critical bottleneck in building effective multi-agent systems. List…",
+     "image": "",
+     "url": "https://arxiv.org/abs/2612.45484",
+     "source": "arXiv cs.AI",
+     "published": "2026-12-30T05:00:00+00:00"
+    },
+    {
+     "title": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
+     "summary": "arXiv:2612.45506v1 Announce Type: new Abstract: Reliable LLM judges are potential building blocks for the audit and update-release layers of evolving enterprise agents. We study whether these judges c…",
+     "image": "",
+     "url": "https://arxiv.org/abs/2612.45506",
+     "source": "arXiv cs.AI",
+     "published": "2026-12-30T05:00:00+00:00"
+    },
+    {
+     "title": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
+     "summary": "arXiv:2612.45519v1 Announce Type: new Abstract: Pocket-conditioned diffusion models such as DiffSBDD generate atomic coordinates and atom types before covalent bonds are assigned. We introduce ScattSB…",
+     "image": "",
+     "url": "https://arxiv.org/abs/2612.45519",
+     "source": "arXiv cs.AI",
+     "published": "2026-12-30T05:00:00+00:00"
+    },
     {
      "title": "Politics overrules personal experience: partisanship and antidepressants",
      "summary": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
@@ -146,124 +258,12 @@
      "published": "2026-12-29T20:41:40+00:00"
     },
     {
-     "title": "A 26-year-old glibc bug that gives you root without a password",
-     "summary": "Article URL: https://wakefield.co/research/glibc-local-privilege-escalation Comments URL: https://news.ycombinator.com/item?id=51109070 Points: 344 # Comments: 89",
-     "image": "",
-     "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-     "source": "Hacker News Front Page",
-     "published": "2026-12-29T20:01:30+00:00"
-    },
-    {
-     "title": "Why Anthropic is a bad company",
-     "summary": "Article URL: https://osano.ai/words/anthropic-is-evil Comments URL: https://news.ycombinator.com/item?id=51107845 Points: 545 # Comments: 218",
-     "image": "",
-     "url": "https://osano.ai/words/anthropic-is-evil",
-     "source": "Hacker News Front Page",
-     "published": "2026-12-29T18:35:08+00:00"
-    },
-    {
      "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
      "summary": "Five out of six times, the egg (including the yolk) was still intact after impact.",
      "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/05/eggdrop1-500x500-1748090947.jpg",
      "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
      "source": "Ars Technica",
      "published": "2026-12-29T18:10:01+00:00"
-    },
-    {
-     "title": "Europe's Electricity, Live",
-     "summary": "Article URL: https://380kv.eu/ Comments URL: https://news.ycombinator.com/item?id=51106419 Points: 465 # Comments: 197",
-     "image": "",
-     "url": "https://380kv.eu/",
-     "source": "Hacker News Front Page",
-     "published": "2026-12-29T16:56:17+00:00"
-    },
-    {
-     "title": "Small, quirky, needy: building language models from scratch [video]",
-     "summary": "Article URL: https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch Comments URL: https://news.ycombinator.com/item?id=51106023 Points: 209 # Comments: 21",
-     "image": "",
-     "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
-     "source": "Hacker News Front Page",
-     "published": "2026-12-29T16:30:26+00:00"
-    },
-    {
-     "title": "世界最小聖誕樹只有一個分子，39 個碳原子拼出「聖誕烯」",
-     "summary": "世界上最小的聖誕樹究竟能有多小？答案是只有一個分子那麼大，高約一奈米，足足比客廳裡常見的聖誕樹矮了 15 億倍 […]",
-     "image": "",
-     "url": "https://technews.tw/2026/12/29/christmascene/",
-     "source": "科技新報 TechNews",
-     "published": "2026-12-29T14:10:41+00:00"
-    },
-    {
-     "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
-     "summary": "There's plenty to look forward to, despite RFK Jr.'s anti-vaccine agenda.",
-     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305778434-500x500.jpg",
-     "url": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
-     "source": "Ars Technica",
-     "published": "2026-12-29T13:00:18+00:00"
-    },
-    {
-     "title": "MyData 爆資安事件   數發部：45 萬戶籍資料恐被不當下載",
-     "summary": "數發部今天表示，駭客利用人工智慧（AI）工具，繞過個人化資料自主運用（MyData）身分驗證程式，透過內政部戶 […]",
-     "image": "",
-     "url": "https://infosecu.technews.tw/2026/12/29/mydata-data-breach-security-incident-ministry-of-information-and-communications-450000-household-registration-data-may-be-improperly-downloaded/",
-     "source": "科技新報 TechNews",
-     "published": "2026-12-29T12:12:08+00:00"
-    },
-    {
-     "title": "Film Technica: Our top picks for the best films of 2026",
-     "summary": "Comedy, drama, romcom, biopic, documentary, sci-fi, horror... 2026 gave us a little bit of everything.",
-     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-movies-2026-500x500.jpg",
-     "url": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
-     "source": "Ars Technica",
-     "published": "2026-12-29T12:00:15+00:00"
-    },
-    {
-     "title": "Instagram 負責人承認 2026 年 AI 預測兩項落空，OpenAI 未上市、模型龍頭頻換手",
-     "summary": "Instagram 負責人 Adam Mosseri 坦言，原以為 OpenAI 會在 2026 年底前上市， […]",
-     "image": "",
-     "url": "https://technews.tw/2026/12/29/instagram-boss-reveals-what-he-got-wrong-about-ai-in-2026/",
-     "source": "科技新報 TechNews",
-     "published": "2026-12-29T10:50:28+00:00"
-    },
-    {
-     "title": "白宮指北京利用古巴為據點，監控美國敏感軍事通信和活動",
-     "summary": "白宮在發動對古巴的軍事打擊行動後發表事實清單，指古巴將自己變成了中國、俄羅斯、伊朗等美國的外國對手的戰略據點。 […]",
-     "image": "",
-     "url": "https://technews.tw/2026/12/29/white-house-beijing-cuba-base-monitor-us-military-communications/",
-     "source": "科技新報 TechNews",
-     "published": "2026-12-29T10:40:13+00:00"
-    },
-    {
-     "title": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
-     "summary": "arXiv:2612.41482v1 Announce Type: new Abstract: Mamba language models make autoregressive decoding efficient, but prefill still processes every prompt token through every layer. We propose ReBound, a…",
-     "image": "",
-     "url": "https://arxiv.org/abs/2612.41482",
-     "source": "arXiv cs.AI",
-     "published": "2026-12-29T05:00:00+00:00"
-    },
-    {
-     "title": "Penelope Chess: Two Paths to Victory",
-     "summary": "arXiv:2612.41516v1 Announce Type: new Abstract: Penelope Chess, originally introduced as Kiss Chess on 14 February 2013, is a chess variant in which the initial positions of the queens are exchanged,…",
-     "image": "",
-     "url": "https://arxiv.org/abs/2612.41516",
-     "source": "arXiv cs.AI",
-     "published": "2026-12-29T05:00:00+00:00"
-    },
-    {
-     "title": "An Exact Positivstellensatz Certificate, Equality Characterization, and Lean 4 Formal Proof of a Cyclic Inequality: A Case Study of Capability-Driven Upgrades to the DMVK Verification Kernel",
-     "summary": "arXiv:2612.41536v1 Announce Type: new Abstract: We present a rigorous proof of the cyclic inequality (x+y)/(4+yz) + (y+z)/(4+xz) + (x+z)/(4+xy) >= 3/2 for nonnegative reals x, y, z satisfying x^2+y^2+…",
-     "image": "",
-     "url": "https://arxiv.org/abs/2612.41536",
-     "source": "arXiv cs.AI",
-     "published": "2026-12-29T05:00:00+00:00"
-    },
-    {
-     "title": "AI Assisted Personalized Yoga - Challenges and Opportunities for Improving Holistic Individual and Public Health",
-     "summary": "arXiv:2612.41541v1 Announce Type: new Abstract: In this blue sky paper, we identify challenges and opportunities for AI researchers to make a significant impact in healthcare with Yoga - a globally re…",
-     "image": "",
-     "url": "https://arxiv.org/abs/2612.41541",
-     "source": "arXiv cs.AI",
-     "published": "2026-12-29T05:00:00+00:00"
     }
    ]
   },
@@ -271,132 +271,132 @@
    "label": "運動",
    "items": [
     {
-     "title": "Everton v Manchester City: Premier League – live",
-     "summary": "⚽️ Premier League updates from 8.15pm GMT kick-off ⚽️ Goals of the year | Table | Top scorers | Email Scott There are two other games already being played in the Premier League tonight. Leeds are winn…",
-     "image": "https://i.guim.co.uk/img/media/ce0b6fae5245429331025656ab9a0296e3dc3b80/2_17_1663_1330/master/1663.jpg?width=140&quality=85&auto=format&fit=max&s=54ff3fe8a94a6def9df09e9fe8d386f5",
-     "url": "https://www.theguardian.com/football/live/2026/dec/29/everton-v-manchester-city-premier-league-live",
-     "source": "Guardian Sport",
-     "published": "2026-12-29T22:10:50+00:00"
+     "title": "Fantasy Basketball 9-Cat Risers and Fallers: Collin Murray-Boyles' hot streak fuels jump in value",
+     "summary": "Dan Titus reveals his updated 9-category rankings, including which players are trending up or down.",
+     "image": "",
+     "url": "https://sports.yahoo.com/fantasy/article/fantasy-basketball-9-cat-risers-and-fallers-collin-murray-boyles-hot-streak-fuels-jump-in-value-173549941.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-30T17:35:49+00:00"
     },
     {
-     "title": "Use FanDuel promo code to get $150 in bonus bets for Oregon-Houston, college football, Spurs-Grizzlies, NBA",
-     "summary": "Sign up to wager on Tuesday's top games with the latest FanDuel promo code to get your bonus bets",
-     "image": "https://sportshub.cbsistatic.com/i/2026/12/19/4c8adda4-8362-4e8f-aed3-0890d0db3758/fanduel-promo-code.jpg",
-     "url": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-bonus-bets-oregon-houston-college-football-spurs-grizzlies-nba/",
+     "title": "Ruthless Anderson books spot in 11th quarter-final",
+     "summary": "Two-time champion Gary Anderson books his place in an 11th PDC World Darts Championship quarter-final with a comfortable win over Daryl Gurney.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c2dd/live/71907440-046f-11f2-bf77-69cfcc2b6d8b.jpg",
+     "url": "https://www.bbc.co.uk/sport/darts/articles/cmkggdg16922o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Sport",
+     "published": "2026-12-30T17:08:28+00:00"
+    },
+    {
+     "title": "The Pelicans' 5 worst moves of the Joe Dumars era — and what might be their greatest sin",
+     "summary": "Dumars says New Orleans just needs to learn to win close games. The real issues run much deeper.",
+     "image": "https://d29szjachogqwa.cloudfront.net/images/2026-12/6e545fb8-d8b2-460d-92f6-25d7b84f2155",
+     "url": "https://sports.yahoo.com/nba/article/the-pelicans-5-worst-moves-of-the-joe-dumars-era--and-what-might-be-their-greatest-sin-170627129.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-30T17:05:45+00:00"
+    },
+    {
+     "title": "2026 NBA betting promos: Get almost $4,000 in bonuses for top online betting apps, sportsbooks on December 30",
+     "summary": "Top NBA betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
+     "image": "https://sportshub.cbsistatic.com/i/2026/11/10/4101569b-7afc-4653-9384-ca2264a9e433/jayson-tatum-celtics.jpg",
+     "url": "https://www.cbssports.com/betting/news/2026-nba-betting-promos-get-almost-4000-in-bonuses-for-top-online-betting-apps-sportsbooks-on-december-30/",
      "source": "CBS Sports NBA",
-     "published": "2026-12-29T22:00:17+00:00"
+     "published": "2026-12-30T17:03:06+00:00"
+    },
+    {
+     "title": "Bristol City appoint Oxford's Ramsey as head coach",
+     "summary": "Bristol City appoint Oxford United boss Aaron Ramsey as their new manager.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5d03/live/7fb9f990-02b4-11f2-8f7a-674c63c71558.jpg",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cmx203le9gzqo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Sport",
+     "published": "2026-12-30T17:00:58+00:00"
+    },
+    {
+     "title": "Will Steph Curry play vs Rockets tonight? Latest injury news",
+     "summary": "Steph Curry will miss game against the Houston Rockets as he continues to recover from a right knee bone bruise.",
+     "image": "",
+     "url": "https://sports.yahoo.com/nba/articles/steph-curry-play-vs-rockets-163659302.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-30T16:36:59+00:00"
+    },
+    {
+     "title": "What's next for Warriors, Wizards after blockbuster Anthony Davis trade?",
+     "summary": "Thanks to an early execution, both teams now have more than a month to keep making moves before the trade deadline",
+     "image": "https://sportshub.cbsistatic.com/i/2026/12/30/e5df2d15-147e-4239-8f01-43cfc25ea557/wiz-getty.png",
+     "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-whats-next-warriors-wizards/",
+     "source": "CBS Sports NBA",
+     "published": "2026-12-30T16:30:13+00:00"
+    },
+    {
+     "title": "Use Caesars promo code CBSSPORTSBR250 to get $250 bonus bets on Wednesday NBA player props, picks, predictions",
+     "summary": "We go over the best player prop bets for Wednesday's NBA games using insights from the SportsLine model",
+     "image": "https://sportshub.cbsistatic.com/i/2026/12/30/efd5e4d7-a5aa-4927-8c20-4ed8725df614/dybantsa.jpg",
+     "url": "https://www.cbssports.com/betting/news/use-caesars-promo-code-cbssportsbr250-to-get-250-bonus-bets-wednesday-nba-player-props-picks-predictions/",
+     "source": "CBS Sports NBA",
+     "published": "2026-12-30T16:29:39+00:00"
+    },
+    {
+     "title": "Luka Doncic opens up about ‘very sad’ Christmas after missing 76ers showdown",
+     "summary": "Luka Doncic returned Tuesday in the Lakers’ 131-113 win over the Rockets after missing the team’s last two games because of a right quad contusion. Doncic was disappointed he had...",
+     "image": "https://media.zenfs.com/en/ny_post_sports_articles_389/41960c643ef213fccd0c7c2475e33ab7.jpg",
+     "url": "https://sports.yahoo.com/nba/articles/luka-doncic-opens-very-sad-161508363.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-30T16:15:08+00:00"
+    },
+    {
+     "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Miami vs. Utah, College Football Playoff",
+     "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Wednesday's games",
+     "image": "https://sportshub.cbsistatic.com/i/2026/09/29/a90f0e22-5b54-4b88-8257-901a4e7cd93f/kalshi-promo-code-cbssports55.jpg",
+     "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-miami-vs-utah-college-football-playoff/",
+     "source": "CBS Sports NBA",
+     "published": "2026-12-30T15:54:14+00:00"
+    },
+    {
+     "title": "'We'll see if I come back' - Smith's uncertain future",
+     "summary": "Former Australia captain Steve Smith says \"we'll see if I come back\" to the Melbourne Cricket Ground (MCG) after rain denied New Zealand a chance to seal a series victory.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/132d/live/8ea42800-0434-11f2-867a-3f6d23f2a099.jpg",
+     "url": "https://www.bbc.co.uk/sport/cricket/articles/cmdxxq322637o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Sport",
+     "published": "2026-12-30T15:16:28+00:00"
+    },
+    {
+     "title": "‘It still shocks me to think about’: Kathryn Nesbitt on making World Cup history with all-female referee crew",
+     "summary": "The chemist turned soccer official had an eventful year, headlined by her work at the men’s World Cup in North America. Now on a break as she expects her first child, she reflects on a career spent br…",
+     "image": "https://i.guim.co.uk/img/media/edbbea511137608c2da32a7f9fdbfdf89a85cdf7/420_0_4295_3438/master/4295.jpg?width=140&quality=85&auto=format&fit=max&s=d50e8572ae1cf2d274a0ff0ef303a308",
+     "url": "https://www.theguardian.com/football/2026/dec/30/kathryn-nesbitt-world-cup-female-referees",
+     "source": "Guardian Sport",
+     "published": "2026-12-30T10:00:18+00:00"
+    },
+    {
+     "title": "Who is to blame for the Cowboys’ disastrous season? All roads lead to Jerry Jones",
+     "summary": "The franchise known as America’s Team has just five wins and shows few signs of a turnaround. Dak Prescott isn’t the problem, but their chief decision-maker certainly is The Dallas Cowboys are endurin…",
+     "image": "https://i.guim.co.uk/img/media/9d3c7d3b4bb92573e115c71351815364ee24ccfa/874_0_5665_4534/master/5665.jpg?width=140&quality=85&auto=format&fit=max&s=6753c41165f812767f7c2eaf7f7e5802",
+     "url": "https://www.theguardian.com/sport/2026/dec/30/dallas-cowboys-disaster-season-blame-jerry-jones-dak-prescott",
+     "source": "Guardian Sport",
+     "published": "2026-12-30T09:00:17+00:00"
+    },
+    {
+     "title": "The 'next Van Dijk' thriving after Barca and Chelsea setbacks",
+     "summary": "Xavier Mbuyamba is rebuilding his career with LASK after overcoming adversity at Barcelona and Chelsea.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/da95/live/1a73daa0-e8de-11f1-a3b9-79c60ec9ab33.jpg",
+     "url": "https://www.bbc.co.uk/sport/football/articles/c5m2l0xj87yno?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Sport",
+     "published": "2026-12-30T07:43:30+00:00"
+    },
+    {
+     "title": "The alternative 2026 sports awards: quotes, gaffes and animal cameos",
+     "summary": "The best and worst of 2026 – featuring Manchester City’s budget, 53 red cards and a duck who met the president “Tuesday will be Power Plant Day, and Bridge Day … There will be nothing like it!!! Open…",
+     "image": "https://i.guim.co.uk/img/media/3c56f73f262d599678e97f272981964af23e066a/0_0_15000_12000/master/15000.jpg?width=140&quality=85&auto=format&fit=max&s=33d19db5a4248a6a5d67f3fec9e6c60b",
+     "url": "https://www.theguardian.com/sport/2026/dec/30/the-alternative-2026-sports-awards-quotes-gaffes-and-animal-cameos",
+     "source": "Guardian Sport",
+     "published": "2026-12-30T06:00:14+00:00"
     },
     {
      "title": "Can Anthony Davis give Steph Curry and the Warriors one last shot at an NBA title?",
-     "summary": "Trading away Draymond Green is the clearest sign yet that Golden State intend to make the most of what remains of Steph Curry’s extraordinary prime What a career Anthony Davis has had. Only a few doze…",
+     "summary": "Trading away Draymond Green is the clearest sign yet that Golden State intend to make the most of what remains of Curry’s extraordinary prime What a career Anthony Davis has had. Only a few dozen play…",
      "image": "https://i.guim.co.uk/img/media/d1a9f2e634ec77cb8713f7b346ecfdadb1d07cbd/161_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=3dbe3a883554299ca1bf0c1db65808a5",
      "url": "https://www.theguardian.com/sport/2026/dec/29/anthony-davis-trade-golden-state-warriors-steph-curry-draymond-green-nba-analysis",
      "source": "Guardian Sport",
      "published": "2026-12-29T21:59:32+00:00"
-    },
-    {
-     "title": "Victor Wembanyama leads NBA All-Star fan voting for first time",
-     "summary": "Victor Wembanyama leads NBA All-Star fan voting for the first time in the league's initial returns, surging past Giannis Antetokounmpo and Luka Doncic.",
-     "image": "",
-     "url": "https://sports.yahoo.com/nba/articles/victor-wembanyama-leads-nba-star-215159444.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-29T21:51:59+00:00"
-    },
-    {
-     "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Houston-Oregon, Heat-Mavericks, college football",
-     "summary": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for college football, NBA, NFL betting on Tuesday",
-     "image": "https://sportshub.cbsistatic.com/i/2026/09/08/8c9b2f2a-2dd9-45bb-932a-45e8faf837ef/betmgm-promo-code-september-2026.jpg",
-     "url": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-houston-oregon-heat-mavericks-college-football/",
-     "source": "CBS Sports NBA",
-     "published": "2026-12-29T21:50:14+00:00"
-    },
-    {
-     "title": "Draymond Green’s wife shares heartfelt family throwback hours before Warriors trade",
-     "summary": "Draymond Green might not be leaving the Golden State Warriors alone. The 36-year-old will have to decide whether he wants to uproot his family, which includes his wife Hazel Renee...",
-     "image": "https://media.zenfs.com/en/ny_post_sports_articles_389/ad95695f6542bd35d1c03423579b61da.jpg",
-     "url": "https://sports.yahoo.com/nba/articles/draymond-green-wife-shares-heartfelt-214324090.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-29T21:43:24+00:00"
-    },
-    {
-     "title": "In trading Draymond Green,  Warriors lost their soul",
-     "summary": "For the last 15 years Steph Curry has been the face of the Warriors, but Draymond Green has been the team’s soul. He was their defensive specialist. Their igniter. Their...",
-     "image": "https://media.zenfs.com/en/ny_post_sports_articles_389/a7756500cb3a6d0441eee2c6dbaec6c6.jpg",
-     "url": "https://sports.yahoo.com/nba/articles/trading-draymond-green-warriors-lost-213224248.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-29T21:32:24+00:00"
-    },
-    {
-     "title": "Is Victor Wembanyama playing tonight? Latest on Spurs star's ankle injury",
-     "summary": "Victor Wembanyama rolled both ankles on Christmas and sat out the next game. Here is where he stands for Spurs vs. Grizzlies.",
-     "image": "https://media.zenfs.com/en/usa_today_sports_articles_558/e745af6ffffcfe67d5466464b7b59034.jpg",
-     "url": "https://sports.yahoo.com/nba/articles/victor-wembanyama-playing-tonight-latest-212651236.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-29T21:26:51+00:00"
-    },
-    {
-     "title": "Van Gerwen suffers shock early exit against Joyce",
-     "summary": "Michael van Gerwen suffers a shock early exit at the World Darts Championship against Ryan Joyce, while Stephen Bunting beats Raymond van Barneveld.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b5c4/live/31135600-03c8-11f2-9789-d34d7df2383c.jpg",
-     "url": "https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Sport",
-     "published": "2026-12-29T21:04:49+00:00"
-    },
-    {
-     "title": "Today's top games to watch, best bets, odds: Heat vs. Mavericks, Alamo Bowl and more",
-     "summary": "Find best bets and props for the biggest games in sports on Tuesday from the SportsLine Projection Model and top CBS Sports experts",
-     "image": "https://sportshub.cbsistatic.com/i/2026/12/22/d302e6d5-5ab9-4d5a-a576-6564a6cd9108/cooper-flagg.jpg",
-     "url": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-heat-vs-mavericks-alamo-bowl-and-more/",
-     "source": "CBS Sports NBA",
-     "published": "2026-12-29T20:30:16+00:00"
-    },
-    {
-     "title": "Anthony Davis trade grades: Warriors give Stephen Curry one last shot; Wizards back to focusing on the future",
-     "summary": "Draymond Green, Kristaps Porziņģis, Moses Moody and an unprotected 2032 first-round pick are headed back to the Wizards in the blockbuster deal",
-     "image": "https://sportshub.cbsistatic.com/i/2026/12/29/06593e31-35df-4c15-a11b-fc87e91f1c6c/ad-getty-2.png",
-     "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-grades-warriors-wizards-draymond-green-kristaps-porzingis-moses-moody/",
-     "source": "CBS Sports NBA",
-     "published": "2026-12-29T20:21:09+00:00"
-    },
-    {
-     "title": "Fleming is a coach, not a magician - he needs time to fix England's top seven",
-     "summary": "There is an inescapable feeling that England’s Test batting is Root, Harry Brook, five other guys and the tail - and Stephen Fleming will need time to rectify it.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d97/live/a575a060-03b5-11f2-94e4-85c06d6c7043.jpg",
-     "url": "https://www.bbc.co.uk/sport/cricket/articles/cmy44l71k8ezo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Sport",
-     "published": "2026-12-29T19:13:29+00:00"
-    },
-    {
-     "title": "JJ McCarthy to miss time for broken thumb with Giants locked in tight playoff race",
-     "summary": "Quarterback will miss Dallas game, could need surgery Winston to take over for potential NFC East clincher New York Giants quarterback JJ McCarthy has a broken right thumb that will sideline him for a…",
-     "image": "https://i.guim.co.uk/img/media/72c59b932e3b53e7e7c9ae95476a5aab8ed77b05/368_0_3683_2947/master/3683.jpg?width=140&quality=85&auto=format&fit=max&s=9755b3e23b851048f9ee6f40875b9572",
-     "url": "https://www.theguardian.com/sport/2026/dec/29/jj-mccarthy-thumb-injury-status-new-york-giants",
-     "source": "Guardian Sport",
-     "published": "2026-12-29T17:15:56+00:00"
-    },
-    {
-     "title": "Fleming 'learning a lot' from 'different' Brook",
-     "summary": "England head coach Stephen Fleming reflects on Harry Brook's batting approach after the 191-run thrashing in the second Test at Centurion.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0f90/live/8c2313f0-039b-11f2-b297-174bb711ea3b.jpg",
-     "url": "https://www.bbc.co.uk/sport/cricket/articles/cvgll0125xnxo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Sport",
-     "published": "2026-12-29T14:35:57+00:00"
-    },
-    {
-     "title": "Mikaela Shiffrin leads US one-two in Austrian slalom for 111th World Cup victory",
-     "summary": "American extends record with 74th slalom victory Paula Moltzan finishes 0.66sec behind compatriot Austria’s Raphael Haaser wins Bormio men’s super-G Mikaela Shiffrin clinched a record-extending 111th…",
-     "image": "https://i.guim.co.uk/img/media/1a1f714155ccfbdafe31e6821d85d7a65b63dede/619_84_4587_3671/master/4587.jpg?width=140&quality=85&auto=format&fit=max&s=2588da91988df5d7501bba1e170811b2",
-     "url": "https://www.theguardian.com/sport/2026/dec/29/mikaela-shiffrin-111th-world-cup-win-slalom-paula-moltzan-austria",
-     "source": "Guardian Sport",
-     "published": "2026-12-29T13:59:07+00:00"
-    },
-    {
-     "title": "Well-known English cricket figure linked to spiking and sexual assault allegations",
-     "summary": "Police investigating a well-known figure in English cricket over allegations of spiking and sexual assault have submitted a file of evidence to the CPS.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/edc0/live/8d1ce5a0-038d-11f2-961e-b970dd85c568.jpg",
-     "url": "https://www.bbc.co.uk/sport/cricket/articles/cwvgge0d2jvpo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Sport",
-     "published": "2026-12-29T13:57:24+00:00"
     }
    ]
   }
