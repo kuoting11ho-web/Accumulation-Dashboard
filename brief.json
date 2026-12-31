@@ -1,96 +1,120 @@
 {
- "generated": "2026-12-31T20:35:53.121209+00:00",
+ "generated": "2026-12-31T21:57:35.751348+00:00",
  "streams": {
   "world": {
    "label": "世界",
    "items": [
     {
-     "title": "Dow tumbles nearly 500 points during final session, S&P 500's 2026 gain cut to less than 7%: Live updates",
+     "title": "Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%",
      "summary": "Wall Street set to wrap up a winning 2026 despite heading for a four-day losing streak in the final week of the year.",
      "image": "",
      "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
      "source": "CNBC Top News",
-     "published": "2026-12-31T20:35:29+00:00"
+     "published": "2026-12-31T21:43:00+00:00"
     },
     {
-     "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-     "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
+     "title": "台股封關 全年漲9871點創新高",
+     "summary": "〔記者陳永吉、張慧雯／台北報導〕台股亮麗封關，在護國神山台積電助攻下，二〇二六年加權指數飆漲九八七一點，創史上新高；雖然封關日下跌二四〇點、以三萬八八三五點作收，但平均每位股民資產約增加一二二．五萬元，首度單年獲利破七位數，同創歷年新高。 股民平均資產增122.5萬元 台股二〇二六年寫下…",
+     "image": "",
+     "url": "https://ec.ltn.com.tw/article/paper/1784396",
+     "source": "自由時報",
+     "published": "2026-12-31T21:30:00+00:00"
+    },
+    {
+     "title": "打破僵局 川普擬再對伊動武",
+     "summary": "〔國際新聞中心／綜合報導〕美國總統川普正考慮在未來幾天重啟對伊朗的大規模軍事攻擊。紐約時報、Axios及路透等媒體報導，川普去年十二月卅日晚間在佛羅里達州海湖莊園召集國安團隊，討論對伊朗的下一步行動，但尚未做決定。 中央司令部也遊說攻擊 Axios報導，副總統范斯、國務卿魯比歐、戰爭部長赫格塞斯…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/world/paper/1784444",
+     "source": "自由時報",
+     "published": "2026-12-31T21:30:00+00:00"
+    },
+    {
+     "title": "徐名駒私營律所免付租 黑化檢座賭博業者供養",
+     "summary": "金鐘無敵團隊 妻、前女友在列 〔記者劉詠韻／台北報導〕檢警去年偵辦員警涉嫌包庇賭場案，搜索北市西門町賭場旁的金鐘法律事務所，除查扣大批賭場財報及檢方偵結書類，還赫見一名長輩在辦公室內接聽電話，經查竟是台北地檢署檢察官徐名駒的父親。檢方追查更發現，徐不僅在幕後經營事務所，還找來前女友、妻子共組「金鐘…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/society/paper/1784450",
+     "source": "自由時報",
+     "published": "2026-12-31T21:30:00+00:00"
+    },
+    {
+     "title": "兒少成長津貼 4日起線上登記",
+     "summary": "成年至少領取108萬元 全國306萬名兒少受惠 〔記者鍾麗華、林志怡／台北報導〕「〇至十八歲兒少成長津貼」今年起實施，每人每月五千元，從〇至十八歲成年至少領取一〇八萬元，全國三〇六萬兒少均可受惠。 預算通過後即撥款 追溯至一月起算 行政院院會昨拍板，一月四日起提供民眾線上登記。衛福…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/life/paper/1784486",
+     "source": "自由時報",
+     "published": "2026-12-31T21:30:00+00:00"
+    },
+    {
+     "title": "Trump taps EPA boss Lee Zeldin for acting UN ambassador",
+     "summary": "Zeldin, a former New York congressman who served on the House Foreign Affairs Committee, has served as EPA administrator since January 2025.",
+     "image": "",
+     "url": "https://www.cnbc.com/2026/12/31/trump-lee-zeldin-un-ambassador.html",
+     "source": "CNBC Top News",
+     "published": "2026-12-31T21:18:51+00:00"
+    },
+    {
+     "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+     "summary": "The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure.",
+     "image": "",
+     "url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+     "source": "CNBC Top News",
+     "published": "2026-12-31T21:18:13+00:00"
+    },
+    {
+     "title": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
+     "summary": "UN spokesperson Stephane Dujarric condemned a drone strike on a hotel in Sudan that killed Al Jazeera cameraman",
+     "image": "",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-31T21:17:56+00:00"
+    },
+    {
+     "title": "'The toughest year for Cubans' - BBC reports from Havana",
+     "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a102/live/a490ff10-055d-11f2-83aa-1be806eb3ef7.jpg",
+     "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": "2026-12-31T21:09:02+00:00"
+    },
+    {
+     "title": "Lula excludes former environment minister from new cabinet",
+     "summary": "The Brazilian president said environmentalist Marina Silva was 'tired', an assessment she disputes.",
+     "image": "",
+     "url": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-31T20:56:00+00:00"
+    },
+    {
+     "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
+     "summary": "Eighteen soldiers died in a drone attack on a security post in Balochistan near the Afghan border, military says.",
+     "image": "",
+     "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-31T20:46:16+00:00"
+    },
+    {
+     "title": "Colombian president warns of ‘intensified offensive’ after new drone attack",
+     "summary": "President Abelardo de la Espriella said two soldiers were killed by an armed faction linked to FARC splinter group.",
+     "image": "",
+     "url": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2026-12-31T20:34:16+00:00"
+    },
+    {
+     "title": "Trump says US working to get stranded Americans out of Cuba",
+     "summary": "Commercial flights disrupted after US attack as state department says ‘no higher priority’ than Americans’ safety Donald Trump has said his administration is working to get Americans stranded in Cuba…",
+     "image": "https://i.guim.co.uk/img/media/9a06316a7fd1bd59aa65824463ca8cbda7302eae/315_0_3136_2510/master/3136.jpg?width=140&quality=85&auto=format&fit=max&s=b2cf4b4dc37e0d00386c4ebda6038fdc",
+     "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
+     "source": "Guardian World",
+     "published": "2026-12-31T20:27:00+00:00"
+    },
+    {
+     "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+     "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
      "published": "2026-12-31T20:15:31+00:00"
-    },
-    {
-     "title": "Cities across the world are welcoming 2027",
-     "summary": "From fireworks over Sydney Harbour to ringing bells in Japan, people are celebrating the arrival of 2027.",
-     "image": "",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/cities-across-the-world-are-welcoming-2027?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-31T20:14:31+00:00"
-    },
-    {
-     "title": "Thai devotees embrace symbolic rebirth inside coffins for 2027",
-     "summary": "Devotees in Thailand gathered at Wat Takien temple to take part in a Buddhist New Year ritual, lying in coffins",
-     "image": "",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/thai-devotees-embrace-symbolic-rebirth-inside-coffins-for-2027?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-31T19:53:38+00:00"
-    },
-    {
-     "title": "Cuba opposition leader released after 57-hour detention, NGO says",
-     "summary": "Cuban authorities have moved dissident Cuesta Morua from detention to indefinite house arrest, according to NGO.",
-     "image": "",
-     "url": "https://www.aljazeera.com/news/2026/12/31/cuba-opposition-leader-released-after-57-hour-detention-ngo-says?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-31T19:42:42+00:00"
-    },
-    {
-     "title": "高雄跨年32萬人 凌晨01:15完成散場疏運 賴瑞隆謝「雄讚」工作人員",
-     "summary": "高雄跨年晚會湧入32萬人，今日（1）凌晨1點15分前完成散場疏運；市長賴瑞隆發文感謝堅守崗位的每位無名英雄，強調「雄嗨」的跨年、有「雄讚」的工作人員。 賴瑞隆指出，跨年過...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/politics/breakingnews/5689456",
-     "source": "自由時報",
-     "published": "2026-12-31T19:36:45+00:00"
-    },
-    {
-     "title": "‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN",
-     "summary": "Rights office says killings, displacement and annexation of Palestinian land persisted through December with impunity.",
-     "image": "",
-     "url": "https://www.aljazeera.com/news/2026/12/31/nothing-changed-in-israeli-violations-of-palestinian-rights-in-2026-un?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2026-12-31T19:25:01+00:00"
-    },
-    {
-     "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
-     "summary": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
-     "image": "",
-     "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
-     "source": "CNBC Top News",
-     "published": "2026-12-31T19:21:31+00:00"
-    },
-    {
-     "title": "《TAIPEI TIMES》Taiwan to experience colder weather for seven days",
-     "summary": "HOTTER 2026:Although the nation did not record extremely high temperatures last summer, figures were...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/focus/breakingnews/5689393",
-     "source": "自由時報",
-     "published": "2026-12-31T19:00:00+00:00"
-    },
-    {
-     "title": "《TAIPEI TIMES》Taiwan-made ROV reaches 1,059m depth for first time",
-     "summary": "Staff writer, with CNA A Taiwan-made remotely operated underwater vehicle （ROV） dove to a depth o...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/focus/breakingnews/5689394",
-     "source": "自由時報",
-     "published": "2026-12-31T19:00:00+00:00"
-    },
-    {
-     "title": "《TAIPEI TIMES》Groups urge Trump to reaffirm policy",
-     "summary": "NO PAWN: The groups voiced concerns over delays in arms deliveries and Trump’s suggestions that Taiw...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/focus/breakingnews/5689387",
-     "source": "自由時報",
-     "published": "2026-12-31T19:00:00+00:00"
     },
     {
      "title": "Cuba releases dissident arrested shortly after US attack on Havana base",
@@ -101,36 +125,12 @@
      "published": "2026-12-31T18:24:38+00:00"
     },
     {
-     "title": "Stocks making the biggest moves Thursday: Moderna, Freeport-McMoRan, Anthropic, United Airlines & more",
-     "summary": "Follow along as CNBC highlights the biggest moves of the day.",
-     "image": "",
-     "url": "https://www.cnbc.com/2026/12/31/stocks-moving-the-most-today-live-updates.html",
-     "source": "CNBC Top News",
-     "published": "2026-12-31T18:23:08+00:00"
-    },
-    {
      "title": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes",
      "summary": "Telecoms group pledges to upgrade and preserve its remaining kiosks as part of efforts to keep communities connected BT has announced that it will make UK mobile and landline calls free from all of it…",
      "image": "https://i.guim.co.uk/img/media/cdb043105dca7a58d2798dd2d6c24afd49278d39/417_0_4168_3334/master/4168.jpg?width=140&quality=85&auto=format&fit=max&s=9f641e247f46868162dff62752d578e6",
      "url": "https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes",
      "source": "Guardian Business",
      "published": "2026-12-31T18:09:38+00:00"
-    },
-    {
-     "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-     "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c169/live/6f723c30-0540-11f2-857b-116d6e26972c.jpg",
-     "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "published": "2026-12-31T17:53:40+00:00"
-    },
-    {
-     "title": "2026 was the year that AI became impossible to ignore",
-     "summary": "From AI agents going \"rogue\" to record-breaking mega-listings of AI companies on the stock market, AI demanded our attention and triggered concern.",
-     "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6307x4205+0+0/resize/6307x4205!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F48%2Fdb%2F804368ac4591b22c04a1bb13fdc0%2Fap26361049086126.jpg",
-     "url": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
-     "source": "NPR News",
-     "published": "2026-12-31T17:31:03+00:00"
     }
    ]
   },
@@ -138,16 +138,24 @@
    "label": "AI",
    "items": [
     {
-     "title": "Every new Democrat in the House has campaign money from people at Anthropic",
-     "summary": "Article URL: https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic Comments URL: https://news.ycombinator.com/item?id=51137223 Po…",
+     "title": "Grok 5",
+     "summary": "Article URL: https://spacexsi.com/news/grok-5 Comments URL: https://news.ycombinator.com/item?id=51138528 Points: 237 # Comments: 185",
      "image": "",
-     "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+     "url": "https://spacexsi.com/news/grok-5",
      "source": "Hacker News Front Page",
-     "published": "2026-12-31T19:00:34+00:00"
+     "published": "2026-12-31T20:43:39+00:00"
+    },
+    {
+     "title": "River-1-Base: 2.66T-parameter open-weight model",
+     "summary": "Article URL: https://river.ai/river-1-base Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 272 # Comments: 60",
+     "image": "",
+     "url": "https://river.ai/river-1-base",
+     "source": "Hacker News Front Page",
+     "published": "2026-12-31T18:35:42+00:00"
     },
     {
      "title": "Most frontier labs are tracking you, and you cannot stop them",
-     "summary": "Article URL: https://awfulaitools.com/blog Comments URL: https://news.ycombinator.com/item?id=51135759 Points: 362 # Comments: 170",
+     "summary": "Article URL: https://awfulaitools.com/blog Comments URL: https://news.ycombinator.com/item?id=51135759 Points: 391 # Comments: 189",
      "image": "",
      "url": "https://awfulaitools.com/blog",
      "source": "Hacker News Front Page",
@@ -168,14 +176,6 @@
      "url": "https://technews.tw/2027/01/01/early-universe-time-machine/",
      "source": "科技新報 TechNews",
      "published": "2026-12-31T16:00:58+00:00"
-    },
-    {
-     "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
-     "summary": "Article URL: https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/ Comments URL: https://news.ycombina…",
-     "image": "",
-     "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
-     "source": "Hacker News Front Page",
-     "published": "2026-12-31T15:09:24+00:00"
     },
     {
      "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
@@ -271,12 +271,44 @@
    "label": "運動",
    "items": [
     {
+     "title": "Warriors G Brandin Podziemski will reportedly miss at least two weeks due to oblique strain",
+     "summary": "Podziemski is currently averaging career highs in points, assists, and minutes per game this season.",
+     "image": "",
+     "url": "https://sports.yahoo.com/nba/breaking-news/article/warriors-g-brandin-podziemski-will-reportedly-miss-at-least-two-weeks-due-to-oblique-strain-215209399.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-31T21:52:09+00:00"
+    },
+    {
+     "title": "Kenny Atkinson has two simple New Year’s resolutions for Cavs",
+     "summary": "“Keep playing better defense and rebounding.”",
+     "image": "https://media.zenfs.com/en/sb_nation_articles_115/dd9e349a6c7dc557860c01cba4d969ee.jpg",
+     "url": "https://sports.yahoo.com/nba/articles/kenny-atkinson-two-simple-resolutions-210000205.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-31T21:00:00+00:00"
+    },
+    {
+     "title": "Lakers' $12.5 billion sale takes major step toward completion",
+     "summary": "Josh Kushner and Bob Iger have signed agreements to buy the Lakers for $12.5 billion. Here's what's next for the franchise and Jeanie Buss.",
+     "image": "https://media.zenfs.com/en/usa_today_sports_articles_558/d731d03233b7995ea2965ff695ca6640.jpg",
+     "url": "https://sports.yahoo.com/sports-business/articles/lakers-12-5-billion-sale-204032606.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-31T20:40:32+00:00"
+    },
+    {
      "title": "Today's top games to watch, best bets, odds: Bengals vs Ravens TNF, Texas Bowl, Winter Classic and more",
      "summary": "Find best bets and props for the biggest games in sports on New Year's Eve from the SportsLine Projection Model and top CBS Sports experts",
      "image": "https://sportshub.cbsistatic.com/i/2026/12/29/a5728ea7-32d2-442a-98af-b9a4b5302982/joe-burrow.jpg",
      "url": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-bengals-vs-ravens-tnf-texas-bowl-winter-classic-and-more/",
      "source": "CBS Sports NBA",
-     "published": "2026-12-31T20:30:18+00:00"
+     "published": "2026-12-31T20:36:17+00:00"
+    },
+    {
+     "title": "Victor Wembanyama breaks Spurs franchise record in dominant win vs. Hornets",
+     "summary": "Victor Wembanyama continues to cement himself among the greats.",
+     "image": "",
+     "url": "https://sports.yahoo.com/nba/breaking-news/article/victor-wembanyama-breaks-spurs-franchise-record-in-dominant-win-vs-hornets-203542022.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2026-12-31T20:35:42+00:00"
     },
     {
      "title": "Use Caesars promo code CBSSPORTSBR250 to get $250 bonus bets on NBA player props, New Year's Eve picks",
@@ -295,36 +327,12 @@
      "published": "2026-12-31T20:11:54+00:00"
     },
     {
-     "title": "Cavs vs. Clippers game thread",
-     "summary": "The Cavs close the year against one of the worst teams in the league.",
-     "image": "https://media.zenfs.com/en/sb_nation_articles_115/7b24e7b0e224d9b9934019b9d5b58fc1.jpg",
-     "url": "https://sports.yahoo.com/nba/articles/cavs-vs-clippers-game-thread-200000663.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-31T20:00:00+00:00"
-    },
-    {
-     "title": "Kushner, Iger sign agreement to purchase Lakers for $12.5 billion",
-     "summary": "Jeanie Buss also will dismiss her lawsuit against her siblings to the sale can be finalized with the NBA's approval in early 2027.",
-     "image": "https://media.zenfs.com/en/la_times_articles_853/b05ff128b92fffa4e043c75a71504079.jpg",
-     "url": "https://sports.yahoo.com/nba/articles/kushner-iger-sign-agreement-purchase-195837551.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-31T19:58:37+00:00"
-    },
-    {
-     "title": "Anthony Davis expected to make his Warriors debut Saturday vs. Brooklyn",
-     "summary": "The trade of Davis for Draymond Green is expected to become official within the next 24-48 hours.",
-     "image": "",
-     "url": "https://sports.yahoo.com/nba/articles/anthony-davis-expected-warriors-debut-195739221.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-31T19:57:39+00:00"
-    },
-    {
-     "title": "James Harden’s current and former head coaches attribute his longevity to one thing",
-     "summary": "“I think what stands out is watching his work ethic every day.”",
-     "image": "https://media.zenfs.com/en/sb_nation_articles_115/83fa19ea8e819eaee7f5c14b1180d36e.jpg",
-     "url": "https://sports.yahoo.com/nba/articles/james-harden-current-former-head-195339642.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2026-12-31T19:53:39+00:00"
+     "title": "Everton to open talks with Espanyol striker Fernandez",
+     "summary": "Espanyol have granted Everton permission to speak with striker Roberto Fernandez about a transfer in January.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b8b/live/77556910-0552-11f2-83aa-1be806eb3ef7.jpg",
+     "url": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Sport",
+     "published": "2026-12-31T20:03:49+00:00"
     },
     {
      "title": "The men's footballers who could be on the move in January",
@@ -341,14 +349,6 @@
      "url": "https://www.theguardian.com/sport/2026/dec/31/falcons-release-james-pearce-jr-zadarius-smith",
      "source": "Guardian Sport",
      "published": "2026-12-31T18:38:36+00:00"
-    },
-    {
-     "title": "Everton aiming to have new owners by summer 2027",
-     "summary": "Everton are optimistic they will have new owners by summer 2027 as talks over a sale progress.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d34f/live/e6d10740-0539-11f2-857b-116d6e26972c.jpg",
-     "url": "https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Sport",
-     "published": "2026-12-31T17:01:59+00:00"
     },
     {
      "title": "Real Madrid agree to sign Gabriel, 16, on three-year deal",
