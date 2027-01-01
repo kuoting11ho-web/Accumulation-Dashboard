@@ -1,16 +1,88 @@
 {
- "generated": "2027-01-01T18:19:03.505184+00:00",
+ "generated": "2027-01-01T20:54:47.867786+00:00",
  "streams": {
   "world": {
    "label": "世界",
    "items": [
     {
-     "title": "Cuba relying on China to develop drones, US intel assessment claims",
-     "summary": "The new report reveals Havana's growing military ties with Beijing amid growing questions over the US attack.",
+     "title": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
+     "summary": "Since 1978, UNIFIL peacekeepers have acted as a buffer between Israel and Lebanon.",
      "image": "",
-     "url": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
+     "url": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
      "source": "Al Jazeera",
-     "published": "2027-01-01T17:42:13+00:00"
+     "published": "2027-01-01T20:18:34+00:00"
+    },
+    {
+     "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+     "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
+     "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": "2027-01-01T20:09:27+00:00"
+    },
+    {
+     "title": "Thousands take part in Dutch new year dive into sea",
+     "summary": "More than 10,000 people have welcomed the new year by diving into the North Sea as part of an annual tradition.",
+     "image": "",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/thousands-take-part-in-dutch-new-year-dive-into-sea?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2027-01-01T20:00:43+00:00"
+    },
+    {
+     "title": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
+     "summary": "Khartoum has accused Ethiopia of attacking Sudan through the paramilitary RSF - an accusation Addis Ababa rejects.",
+     "image": "",
+     "url": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2027-01-01T19:59:05+00:00"
+    },
+    {
+     "title": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
+     "summary": "",
+     "image": "",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2027-01-01T19:23:44+00:00"
+    },
+    {
+     "title": "《TAIPEI TIMES》Lai pledges six priorities for New Year",
+     "summary": "‘PEACE THROUGH STRENGTH’:The government would this year allocate NT1.34 trillion to measures aimed a...…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/focus/breakingnews/5690009",
+     "source": "自由時報",
+     "published": "2027-01-01T19:00:00+00:00"
+    },
+    {
+     "title": "《TAIPEI TIMES》Lai outlines plans to build on Japan trade pact",
+     "summary": "By Chen Yun and Jake Chung / Staff reporter, with staff writer Gradual supplementary agreements w...…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/focus/breakingnews/5690011",
+     "source": "自由時報",
+     "published": "2027-01-01T19:00:00+00:00"
+    },
+    {
+     "title": "《TAIPEI TIMES》No more reservoir solar plants to be built: agency",
+     "summary": "RESERVOIR FACILITIES: The government would likely need to compensate the private enterprises that bu...…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/focus/breakingnews/5690010",
+     "source": "自由時報",
+     "published": "2027-01-01T19:00:00+00:00"
+    },
+    {
+     "title": "《TAIPEI TIMES》Taiwan freedom not provocation: Lai",
+     "summary": "DEVIATION: Xi Jinping’s New Year’s address appeared to strike a softer tone than prior addresses, a ...…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/focus/breakingnews/5690004",
+     "source": "自由時報",
+     "published": "2027-01-01T19:00:00+00:00"
+    },
+    {
+     "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+     "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8be/live/24093e70-0607-11f2-9482-1fe8b740ebf2.jpg",
+     "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": "2027-01-01T18:18:02+00:00"
     },
     {
      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
@@ -19,14 +91,6 @@
      "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
      "published": "2027-01-01T17:37:50+00:00"
-    },
-    {
-     "title": "Rescues continue as 72 die in two avalanches in Indian-administered Kashmir",
-     "summary": "Many people remain missing after avalanches left Gund Gul Sheikh and Abdulahan villages cut off.",
-     "image": "",
-     "url": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2027-01-01T17:33:51+00:00"
     },
     {
      "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
@@ -45,60 +109,12 @@
      "published": "2027-01-01T17:22:10+00:00"
     },
     {
-     "title": "New Year floods and landslides hit Indonesia",
-     "summary": "Floods and landslides have affected at least six provinces in Indonesia, with at least five people killed",
-     "image": "",
-     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2027-01-01T17:11:11+00:00"
-    },
-    {
-     "title": "Two Palestinian children injured during Israeli settler attack in West Bank",
-     "summary": "Palestine Red Crescent Society says small children sustained injuries after being pepper-sprayed by Israeli settlers.",
-     "image": "",
-     "url": "https://www.aljazeera.com/news/2027/1/1/two-palestinian-children-injured-during-israeli-settler-attack-in-west-bank?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2027-01-01T17:06:40+00:00"
-    },
-    {
-     "title": "以色列大過年照樣空襲加薩！至少19死 救護車司機一家七口罹難",
-     "summary": "全球迎接2027新年，以色列對加薩發動攻擊，至少19人喪生，其中包括一家七口。這是新總理艾森科特（Gadi Eisenkot）上任以來單日死亡人數最多的一次。 《CNN》報...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/world/breakingnews/5690027",
-     "source": "自由時報",
-     "published": "2027-01-01T16:46:10+00:00"
-    },
-    {
-     "title": "2027開門見財！雨揚點名4生肖旺到笑 2生肖捂緊小錢包",
-     "summary": "〔娛樂頻道／綜合報導〕剛送走2026，你的錢包君準備好迎接2027了嗎？命理專家雨揚公布元旦過後首週（1月3日至9日）12生肖運勢，點名4個生肖開年就搶得財運頭香，不只先前付出的努力有機會轉為實...…",
-     "image": "",
-     "url": "https://ent.ltn.com.tw/news/breakingnews/5690020",
-     "source": "自由時報",
-     "published": "2027-01-01T16:36:00+00:00"
-    },
-    {
-     "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-     "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
-     "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+     "title": "Inside Havana shipyard targeted by US strikes",
+     "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f30/live/4a883720-0609-11f2-83aa-1be806eb3ef7.png",
+     "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
-     "published": "2027-01-01T16:22:45+00:00"
-    },
-    {
-     "title": "比想像中脆弱？習近平若露衰退跡象 BBC：所建體制將迅速崩潰",
-     "summary": "中共二十一大今年下半年舉行，總書記習近平將尋求第四任期，《英國廣播公司》（BBC）世界事務編輯辛普森（John Simpson）去年12月27日發表評論指出，習近平預計仍不會安...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/world/breakingnews/5690023",
-     "source": "自由時報",
-     "published": "2027-01-01T16:00:41+00:00"
-    },
-    {
-     "title": "給林本堅100個讚！許美華：清大真的是會逼瘋人的地方",
-     "summary": "清大半導體學院院長林本堅跨年夜發長文引述清大校友針對校長高為元續任又海外覓職遴選爭議事件的意見內容，今天元旦再度引發各界關注及議論，就連反紫光的許美華也發文提到要給林本堅100...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/life/breakingnews/5690019",
-     "source": "自由時報",
-     "published": "2027-01-01T15:55:02+00:00"
+     "published": "2027-01-01T17:12:38+00:00"
     },
     {
      "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
@@ -109,34 +125,58 @@
      "published": "2027-01-01T15:49:49+00:00"
     },
     {
-     "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
-     "summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1fd/live/ceec2ad0-05ff-11f2-9482-1fe8b740ebf2.jpg",
-     "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "published": "2027-01-01T15:21:46+00:00"
-    },
-    {
      "title": "‘Sunshine Saturday’: Britons’ holiday plans clouded by Iran war, AI and climate crisis",
      "summary": "Dubai bookings plummet and prices cut for Turkey, Egypt and the Middle East – but almost a quarter of people plan no holiday this year, study finds British holidaymakers will find world events increas…",
      "image": "https://i.guim.co.uk/img/media/42a3fc6531aed13cc35a5e63894c369d8ecde5d3/27_0_6422_5138/master/6422.jpg?width=140&quality=85&auto=format&fit=max&s=13a474705d7314453ebdd8939c446c08",
      "url": "https://www.theguardian.com/business/2027/jan/01/sunshine-saturday-britons-holiday-plans-iran-war-ai-prices",
      "source": "Guardian Business",
      "published": "2027-01-01T15:00:22+00:00"
-    },
-    {
-     "title": "London offers ‘message of togetherness’ as world welcomes in new year",
-     "summary": "Sadiq Khan offers apparent riposte to city’s critics in display that included ‘critical warning’ from David Attenborough London’s annual new year fireworks display were intended to be a “powerful mess…",
-     "image": "https://i.guim.co.uk/img/media/8dd726bb2bdd8b4d5a36d3d618396637a17d4bd5/1008_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=c448df430cdc9ff9bad77ceae9be55cc",
-     "url": "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks",
-     "source": "Guardian World",
-     "published": "2027-01-01T14:59:02+00:00"
     }
    ]
   },
   "ai": {
    "label": "AI",
    "items": [
+    {
+     "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+     "summary": "Math describing a soap solution flowing past an obstacle matches quantum behavior.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1287697251-500x500.jpg",
+     "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+     "source": "Ars Technica",
+     "published": "2027-01-01T19:01:50+00:00"
+    },
+    {
+     "title": "Tell HN: Travis CI shutting down by July 2027",
+     "summary": "I've been using Travis CI for a while now. Yesterday I got this notification: Dear Customer, First, thank you for your continued support over the years. The Travis CI team has cherished the opportunit…",
+     "image": "",
+     "url": "https://news.ycombinator.com/item?id=51150413",
+     "source": "Hacker News Front Page",
+     "published": "2027-01-01T18:48:35+00:00"
+    },
+    {
+     "title": "OoOpsie: A new project from Matt Godbolt",
+     "summary": "Article URL: https://ooopsie.dev/#program=sum-array Comments URL: https://news.ycombinator.com/item?id=51150192 Points: 228 # Comments: 52",
+     "image": "",
+     "url": "https://ooopsie.dev/#program=sum-array",
+     "source": "Hacker News Front Page",
+     "published": "2027-01-01T18:32:25+00:00"
+    },
+    {
+     "title": "SpaceX takes ownership of all inputs to Grok",
+     "summary": "Article URL: https://twitter.com/Senerman/status/2138786177440219534 Comments URL: https://news.ycombinator.com/item?id=51149357 Points: 167 # Comments: 38",
+     "image": "",
+     "url": "https://twitter.com/Senerman/status/2138786177440219534",
+     "source": "Hacker News Front Page",
+     "published": "2027-01-01T17:37:41+00:00"
+    },
+    {
+     "title": "TRELLIS.3",
+     "summary": "Article URL: https://microsoft.github.io/TRELLIS.3/ Comments URL: https://news.ycombinator.com/item?id=51148915 Points: 402 # Comments: 129",
+     "image": "",
+     "url": "https://microsoft.github.io/TRELLIS.3/",
+     "source": "Hacker News Front Page",
+     "published": "2027-01-01T17:06:58+00:00"
+    },
     {
      "title": "Bacterial debris can reset cells' internal clocks",
      "summary": "Different cells respond differently, and we don't know what mediates the effect.",
@@ -162,44 +202,12 @@
      "published": "2027-01-01T16:00:59+00:00"
     },
     {
-     "title": "The frustrations of Show HN in the AI age",
-     "summary": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 151 # Comments: 108",
-     "image": "",
-     "url": "https://timjansen.id/p/feed/post/21",
-     "source": "Hacker News Front Page",
-     "published": "2027-01-01T15:42:20+00:00"
-    },
-    {
-     "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
-     "summary": "Article URL: https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/ Comments URL: https://news.ycombinator.com/item?id=51147543 Points: 296 # Comments: 217",
-     "image": "",
-     "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
-     "source": "Hacker News Front Page",
-     "published": "2027-01-01T15:04:49+00:00"
-    },
-    {
      "title": "Disney rings in the new year with full trailer for Ahsoka S2",
      "summary": "\"I had a vision. I saw gods, wars, and the dark side.\"",
      "image": "https://cdn.arstechnica.net/wp-content/uploads/2027/01/ahsoka-500x500.jpg",
      "url": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
      "source": "Ars Technica",
      "published": "2027-01-01T14:11:07+00:00"
-    },
-    {
-     "title": "Strange prehistoric squid was the chunkiest of its kind",
-     "summary": "A \"relict branch\" of the squid family tree bulked up in a new environment.",
-     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-523669038-500x500.jpg",
-     "url": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
-     "source": "Ars Technica",
-     "published": "2027-01-01T13:00:00+00:00"
-    },
-    {
-     "title": "localhost has automatic subdomains",
-     "summary": "Article URL: https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/ Comments URL: https://news.ycombinator.com/item?id=51146184 Points: 583 # Comments: 127",
-     "image": "",
-     "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
-     "source": "Hacker News Front Page",
-     "published": "2027-01-01T12:46:10+00:00"
     },
     {
      "title": "全球主權基金縮減對美投資，轉向中國及其他亞洲市場",
@@ -224,14 +232,6 @@
      "url": "https://technews.tw/2027/01/01/a-simple-blood-test-catches-3-out-of-4-alzheimers-diagnostic-errors/",
      "source": "科技新報 TechNews",
      "published": "2027-01-01T08:30:56+00:00"
-    },
-    {
-     "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
-     "summary": "Article URL: https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home Comments URL: https://news.ycombinator.com/item?id=51144190 Points: 266 # Comments: 92",
-     "image": "",
-     "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
-     "source": "Hacker News Front Page",
-     "published": "2027-01-01T08:13:18+00:00"
     },
     {
      "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
@@ -271,12 +271,44 @@
    "label": "運動",
    "items": [
     {
-     "title": "Bristol City 1-2 West Ham, Middlesbrough 7-1 Preston, Gabriel ‘fulfilling dream’: football news – live",
-     "summary": "Aaron Ramsey’s Bristol City reign began with defeat while table-topping Boro thrashed rock-bottom Preston January is an expensive time to buy , unless you’re shopping at Debenhams, and these 10 player…",
-     "image": "https://i.guim.co.uk/img/media/51a703d95765a228519d5bc9adf2a17876838491/191_0_3006_2405/master/3006.jpg?width=140&quality=85&auto=format&fit=max&s=58eef580230cfaa710c42db75eaee9fc",
-     "url": "https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live",
+     "title": "Leeds United v Everton: Premier League – live",
+     "summary": "⚽ Premier League updates from the 8pm GMT kick-off ⚽ Live scores | Latest table | Top scorers | Email Barry Championship news: The full-time whistle has just blown at Turf Moor, where Burnley have com…",
+     "image": "https://i.guim.co.uk/img/media/dde8d734c9067b7bf5d2d8f0abc2190d5058419a/306_0_3618_2895/master/3618.jpg?width=140&quality=85&auto=format&fit=max&s=370684ab88c39bd55e9f90934852e769",
+     "url": "https://www.theguardian.com/football/live/2027/jan/01/leeds-united-v-everton-premier-league-live-score-updates",
      "source": "Guardian Sport",
-     "published": "2027-01-01T17:54:12+00:00"
+     "published": "2027-01-01T20:38:01+00:00"
+    },
+    {
+     "title": "Man Utd's Quansah interest dismissed - Saturday's gossip",
+     "summary": "England defender Jarell Quansah is on Manchester United's radar, Rayan Ait-Nouri is set to leave Manchester City and Harvey Elliott could move to Hull.",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/608c/live/5814fcf0-061f-11f2-857b-116d6e26972c.png",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cmy88dpn8g7po?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Sport",
+     "published": "2027-01-01T20:17:58+00:00"
+    },
+    {
+     "title": "Fanatics Sportsbook Promo Code YAHOO26. Bet BYU vs Georgia And Get Up $1,000 In Bonuses",
+     "summary": "Fanatics Sportsbook promo code offer YAHOO26 matches your qualifying cash wager in FanCash, up to $100 a day for 10 straight days.",
+     "image": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/fanatics-banner-cta-121026_1575.jpg",
+     "url": "https://sports.yahoo.com/betting/article/fanatics-sportsbook-promo-code-yahoo26-bet-byu-vs-georgia-and-get-up-1000-in-bonuses-200000446.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2027-01-01T20:00:00+00:00"
+    },
+    {
+     "title": "Steph Curry’s wife Ayesha has emotional reaction to his Draymond Green farewell",
+     "summary": "Steph Curry waited several days to address the Golden State Warriors trading his longtime teammate, Draymond Green. But the message he eventually sent was worth the wait. On Thursday night,...",
+     "image": "https://media.zenfs.com/en/ny_post_sports_articles_389/cf46a50435877d724e92e5fc856c30ff.jpg",
+     "url": "https://sports.yahoo.com/nba/articles/steph-curry-wife-ayesha-emotional-195750330.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2027-01-01T19:57:50+00:00"
+    },
+    {
+     "title": "Fantasy Basketball Weekend Streamers: Dennis Schröder shining with Coby White out",
+     "summary": "Dennis Schröder has had success as the starting point guard for the Hornets and is worth streaming in this weekend.",
+     "image": "",
+     "url": "https://sports.yahoo.com/fantasy/articles/fantasy-basketball-weekend-streamers-dennis-195219769.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2027-01-01T19:52:19+00:00"
     },
     {
      "title": "Brazilian striker Sales, 24, dies after suffering head injury in training",
@@ -284,23 +316,23 @@
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/938f/live/3449ed90-0605-11f2-9482-1fe8b740ebf2.jpg",
      "url": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss",
      "source": "BBC Sport",
-     "published": "2027-01-01T17:25:08+00:00"
+     "published": "2027-01-01T19:08:26+00:00"
     },
     {
-     "title": "Superb Smith dismantles Anderson to book Joyce semi-final",
-     "summary": "Ross Smith produces a superb display to beat Gary Anderson and make his first World Darts Championship semi-final, where he will face Ryan Joyce.",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/72e4/live/d33d39a0-05f8-11f2-9482-1fe8b740ebf2.jpg",
-     "url": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Sport",
-     "published": "2027-01-01T16:12:40+00:00"
+     "title": "Rose Bowl postponed for first time as flooding and tornado threat batter southern California",
+     "summary": "Wake Forest and Texas to meet on Saturday at 4pm ET Roads around Pasadena stadium submerged by flooding Rose Parade postponed for first time in 138 years The Rose Bowl has been postponed until Saturda…",
+     "image": "https://i.guim.co.uk/img/media/b6aab16fd24a487caf25ada82e550246284c8a40/0_0_4890_3915/master/4890.jpg?width=140&quality=85&auto=format&fit=max&s=8b1ebf6c491a0ba45ff7499f2337344e",
+     "url": "https://www.theguardian.com/sport/2027/jan/01/rose-bowl-postponed-wake-forest-texas-california-flooding",
+     "source": "Guardian Sport",
+     "published": "2027-01-01T19:07:23+00:00"
     },
     {
-     "title": "Highlights: Castle and Wemby combine for 59 points in win over Hornets",
-     "summary": "Victor Wembanyama passes George Gervin and becomes 1st in Spurs history with his 19th straight game with 25+ points.",
-     "image": "https://media.zenfs.com/en/sb_nation_articles_115/7ae5bb2b62da74c7ed4dc1957fe39757.jpg",
-     "url": "https://sports.yahoo.com/nba/articles/highlights-castle-wemby-combine-59-154645413.html",
+     "title": "Utah Jazz vs Boston Celtics: Preview, start time, how to watch",
+     "summary": "Can the Jazz start 2027 with a win?",
+     "image": "https://media.zenfs.com/en/sb_nation_articles_115/56b3d6695defbb8d8b0bed7ac8a694a5.jpg",
+     "url": "https://sports.yahoo.com/nba/articles/utah-jazz-vs-boston-celtics-182345470.html",
      "source": "Yahoo Sports NBA",
-     "published": "2027-01-01T15:46:45+00:00"
+     "published": "2027-01-01T18:23:45+00:00"
     },
     {
      "title": "Now not the time for Shaw and Maguire contract talks - Pochettino",
@@ -311,36 +343,12 @@
      "published": "2027-01-01T15:44:39+00:00"
     },
     {
-     "title": "Three New Year’s Resolutions for the Celtics in 2027",
-     "summary": "My hopes for the remainder of the 2026-27 season",
-     "image": "https://media.zenfs.com/en/sb_nation_articles_115/43ffac9d5043dafaaa21831223935d91.jpg",
-     "url": "https://sports.yahoo.com/nba/articles/three-resolutions-celtics-2027-154158694.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2027-01-01T15:41:58+00:00"
-    },
-    {
      "title": "NBA bold predictions for 2027: A busy trade deadline, Cooper Flagg's liftoff, a surprising champ and more",
      "summary": "2027 is officially here, which means everyone gets a fresh start (kind of)",
      "image": "https://sportshub.cbsistatic.com/i/2026/12/30/74023887-f38d-42ec-94fd-ddab8f64ebc9/flagg-getty-2.png",
      "url": "https://www.cbssports.com/nba/news/nba-bold-predictions-2027/",
      "source": "CBS Sports NBA",
      "published": "2027-01-01T15:12:33+00:00"
-    },
-    {
-     "title": "Is a Draymond Green buyout imminent? What to know following the Anthony Davis trade",
-     "summary": "The trade is complete. Anthony Davis is a Golden State Warrior. Draymond Green, Kristaps Porzingis and Moses Moody are Washington Wizards. So is a 2032 unprotected first-round pick. But Washington isn…",
-     "image": "https://media.zenfs.com/en/sb_nation_articles_115/dbb978cada43358268a26b2e5484eb82.jpg",
-     "url": "https://sports.yahoo.com/nba/articles/draymond-green-buyout-imminent-know-150637624.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2027-01-01T15:06:37+00:00"
-    },
-    {
-     "title": "Milwaukee Bucks vs. Philadelphia 76ers Preview & Game Thread: New Year, new team",
-     "summary": "Time to start some new habits.",
-     "image": "https://media.zenfs.com/en/sb_nation_articles_115/003368a402fa8a910ac5ca72a3159ebf.jpg",
-     "url": "https://sports.yahoo.com/nba/articles/milwaukee-bucks-vs-philadelphia-76ers-150000447.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2027-01-01T15:00:00+00:00"
     },
     {
      "title": "2026 NBA betting promos: Get almost $4,000 in bonuses for top online betting apps, sportsbooks on January 1",
@@ -357,14 +365,6 @@
      "url": "https://www.bbc.co.uk/sport/cricket/articles/cqz00drllv9ro?at_medium=RSS&at_campaign=rss",
      "source": "BBC Sport",
      "published": "2027-01-01T12:36:19+00:00"
-    },
-    {
-     "title": "NFL playoff race: Bears and Lions set for winner-take-all NFC North clash",
-     "summary": "The best division in football arrives at its climax on Sunday with Chicago looking to secure the season sweep and Detroit out for revenge The best division in football reaches its climax on Sunday. It…",
-     "image": "https://i.guim.co.uk/img/media/e76cbc7044a2676dd7e46008e66a2a51e5e8c1a6/309_0_3094_2476/master/3094.jpg?width=140&quality=85&auto=format&fit=max&s=09ec23066cd7fd663d550a16d2facc27",
-     "url": "https://www.theguardian.com/sport/2027/jan/01/nfl-playoff-race-bears-lions-nfc-north",
-     "source": "Guardian Sport",
-     "published": "2027-01-01T09:00:17+00:00"
     },
     {
      "title": "Biles comes back, Stephen A checks out and Taylor buys in: our bold sports predictions for 2027",
