@@ -1,9 +1,73 @@
 {
- "generated": "2027-01-01T20:54:47.867786+00:00",
+ "generated": "2027-01-01T22:20:08.632233+00:00",
  "streams": {
   "world": {
    "label": "世界",
    "items": [
+    {
+     "title": "今天注意國道北向車流飆1.2倍！16路段易塞車「國5高乘載管制」",
+     "summary": "今天（2日）是元旦連續假期第二天，交通部高速公路局預估今天北上車流較多，是平日年平均的1.2倍，並且有16處路段易塞車，國道5號還有高乘載管制等措施，用路人需特別注意。 ...…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/life/breakingnews/5690038",
+     "source": "自由時報",
+     "published": "2027-01-01T22:14:06+00:00"
+    },
+    {
+     "title": "台積電用305種製程技術滿足客戶  美媒：股價跌3成後更具吸引力",
+     "summary": "人工智慧（AI）市場的競爭正變得越來越激烈，時序進入2027年後，要投資哪家AI概念股才能繼續在這股AI熱潮中獲利？美國投資媒體《The Motley Fool》指出，全球最大...…",
+     "image": "",
+     "url": "https://ec.ltn.com.tw/article/breakingnews/5690028",
+     "source": "自由時報",
+     "published": "2027-01-01T22:12:08+00:00"
+    },
+    {
+     "title": "台灣東部海域04:49發生規模4.9地震 花蓮、雲林最大震度2級",
+     "summary": "台灣東部海域今天04時49分發生芮氏規模4.9有感地震，最大震度花蓮縣鹽寮、雲林縣斗六市2級。 根據中央氣象署資料顯示，今天04時49分在台灣東部海域發生芮氏規模4.9地震...…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/life/breakingnews/5690036",
+     "source": "自由時報",
+     "published": "2027-01-01T22:08:51+00:00"
+    },
+    {
+     "title": "強烈大陸冷氣團今、明兩天持續發威！ 北、宜低溫剩11度",
+     "summary": "中央氣象署在昨天（1日）升格這波冷空氣為強烈大陸冷氣團，今、明（2、3日）兩天持續發威，各地相當寒冷，特別是北部和宜蘭低溫剩下11度到14度，要到下週一（4日）白天起才會緩慢回...…",
+     "image": "",
+     "url": "https://news.ltn.com.tw/news/life/breakingnews/5690037",
+     "source": "自由時報",
+     "published": "2027-01-01T22:01:40+00:00"
+    },
+    {
+     "title": "New year storm hits California",
+     "summary": "Flood alerts remain in place across southern California due to a winter storm that has lasted several days",
+     "image": "",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2027-01-01T21:46:06+00:00"
+    },
+    {
+     "title": "French police investigate new year explosion that injured dozens",
+     "summary": "French police are examining the wreckage after a New Year’s Eve explosion in northern France left 36 people injured",
+     "image": "",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2027-01-01T21:27:54+00:00"
+    },
+    {
+     "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+     "summary": "President Donald Trump is expected to meet with his national security team Friday to discuss Iran, a U.S. official told Axios.",
+     "image": "",
+     "url": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+     "source": "CNBC Top News",
+     "published": "2027-01-01T21:01:48+00:00"
+    },
+    {
+     "title": "Goma residents cling to hope for 2027 amid persistent insecurity",
+     "summary": "Goma residents welcomed 2027 with hope for peace despite ongoing conflict and a deepening humanitarian crisis.",
+     "image": "",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/goma-residents-cling-to-hope-for-2027-amid-persistent-insecurity?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2027-01-01T20:41:10+00:00"
+    },
     {
      "title": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
      "summary": "Since 1978, UNIFIL peacekeepers have acted as a buffer between Israel and Lebanon.",
@@ -19,62 +83,6 @@
      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
      "published": "2027-01-01T20:09:27+00:00"
-    },
-    {
-     "title": "Thousands take part in Dutch new year dive into sea",
-     "summary": "More than 10,000 people have welcomed the new year by diving into the North Sea as part of an annual tradition.",
-     "image": "",
-     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/thousands-take-part-in-dutch-new-year-dive-into-sea?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2027-01-01T20:00:43+00:00"
-    },
-    {
-     "title": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
-     "summary": "Khartoum has accused Ethiopia of attacking Sudan through the paramilitary RSF - an accusation Addis Ababa rejects.",
-     "image": "",
-     "url": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2027-01-01T19:59:05+00:00"
-    },
-    {
-     "title": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
-     "summary": "",
-     "image": "",
-     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss",
-     "source": "Al Jazeera",
-     "published": "2027-01-01T19:23:44+00:00"
-    },
-    {
-     "title": "《TAIPEI TIMES》Lai pledges six priorities for New Year",
-     "summary": "‘PEACE THROUGH STRENGTH’:The government would this year allocate NT1.34 trillion to measures aimed a...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/focus/breakingnews/5690009",
-     "source": "自由時報",
-     "published": "2027-01-01T19:00:00+00:00"
-    },
-    {
-     "title": "《TAIPEI TIMES》Lai outlines plans to build on Japan trade pact",
-     "summary": "By Chen Yun and Jake Chung / Staff reporter, with staff writer Gradual supplementary agreements w...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/focus/breakingnews/5690011",
-     "source": "自由時報",
-     "published": "2027-01-01T19:00:00+00:00"
-    },
-    {
-     "title": "《TAIPEI TIMES》No more reservoir solar plants to be built: agency",
-     "summary": "RESERVOIR FACILITIES: The government would likely need to compensate the private enterprises that bu...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/focus/breakingnews/5690010",
-     "source": "自由時報",
-     "published": "2027-01-01T19:00:00+00:00"
-    },
-    {
-     "title": "《TAIPEI TIMES》Taiwan freedom not provocation: Lai",
-     "summary": "DEVIATION: Xi Jinping’s New Year’s address appeared to strike a softer tone than prior addresses, a ...…",
-     "image": "",
-     "url": "https://news.ltn.com.tw/news/focus/breakingnews/5690004",
-     "source": "自由時報",
-     "published": "2027-01-01T19:00:00+00:00"
     },
     {
      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
@@ -123,14 +131,6 @@
      "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
      "source": "Guardian World",
      "published": "2027-01-01T15:49:49+00:00"
-    },
-    {
-     "title": "‘Sunshine Saturday’: Britons’ holiday plans clouded by Iran war, AI and climate crisis",
-     "summary": "Dubai bookings plummet and prices cut for Turkey, Egypt and the Middle East – but almost a quarter of people plan no holiday this year, study finds British holidaymakers will find world events increas…",
-     "image": "https://i.guim.co.uk/img/media/42a3fc6531aed13cc35a5e63894c369d8ecde5d3/27_0_6422_5138/master/6422.jpg?width=140&quality=85&auto=format&fit=max&s=13a474705d7314453ebdd8939c446c08",
-     "url": "https://www.theguardian.com/business/2027/jan/01/sunshine-saturday-britons-holiday-plans-iran-war-ai-prices",
-     "source": "Guardian Business",
-     "published": "2027-01-01T15:00:22+00:00"
     }
    ]
   },
@@ -154,24 +154,8 @@
      "published": "2027-01-01T18:48:35+00:00"
     },
     {
-     "title": "OoOpsie: A new project from Matt Godbolt",
-     "summary": "Article URL: https://ooopsie.dev/#program=sum-array Comments URL: https://news.ycombinator.com/item?id=51150192 Points: 228 # Comments: 52",
-     "image": "",
-     "url": "https://ooopsie.dev/#program=sum-array",
-     "source": "Hacker News Front Page",
-     "published": "2027-01-01T18:32:25+00:00"
-    },
-    {
-     "title": "SpaceX takes ownership of all inputs to Grok",
-     "summary": "Article URL: https://twitter.com/Senerman/status/2138786177440219534 Comments URL: https://news.ycombinator.com/item?id=51149357 Points: 167 # Comments: 38",
-     "image": "",
-     "url": "https://twitter.com/Senerman/status/2138786177440219534",
-     "source": "Hacker News Front Page",
-     "published": "2027-01-01T17:37:41+00:00"
-    },
-    {
      "title": "TRELLIS.3",
-     "summary": "Article URL: https://microsoft.github.io/TRELLIS.3/ Comments URL: https://news.ycombinator.com/item?id=51148915 Points: 402 # Comments: 129",
+     "summary": "Article URL: https://microsoft.github.io/TRELLIS.3/ Comments URL: https://news.ycombinator.com/item?id=51148915 Points: 522 # Comments: 166",
      "image": "",
      "url": "https://microsoft.github.io/TRELLIS.3/",
      "source": "Hacker News Front Page",
@@ -184,6 +168,22 @@
      "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
      "source": "Ars Technica",
      "published": "2027-01-01T17:01:02+00:00"
+    },
+    {
+     "title": "Newer Claude seems more willing to implement user tracking",
+     "summary": "Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking Comments URL: https://news.ycombinator.com/item?id=51148557 Points: 212 # Comm…",
+     "image": "",
+     "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+     "source": "Hacker News Front Page",
+     "published": "2027-01-01T16:38:30+00:00"
+    },
+    {
+     "title": "Chongqing on Cyberpunk 35mm",
+     "summary": "Article URL: https://shellzine.net/chongqing-on-cyberpunk-35mm/ Comments URL: https://news.ycombinator.com/item?id=51148479 Points: 173 # Comments: 44",
+     "image": "",
+     "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+     "source": "Hacker News Front Page",
+     "published": "2027-01-01T16:32:13+00:00"
     },
     {
      "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
@@ -271,12 +271,36 @@
    "label": "運動",
    "items": [
     {
-     "title": "Leeds United v Everton: Premier League – live",
-     "summary": "⚽ Premier League updates from the 8pm GMT kick-off ⚽ Live scores | Latest table | Top scorers | Email Barry Championship news: The full-time whistle has just blown at Turf Moor, where Burnley have com…",
-     "image": "https://i.guim.co.uk/img/media/dde8d734c9067b7bf5d2d8f0abc2190d5058419a/306_0_3618_2895/master/3618.jpg?width=140&quality=85&auto=format&fit=max&s=370684ab88c39bd55e9f90934852e769",
+     "title": "Warriors GM throws $40M signing under the bus over Anthony Davis trade: ‘Left us high and dry’",
+     "summary": "Mike Dunleavy Jr. left it on no uncertain terms that Kristaps Porzingis’ decision to duck out after agreeing to a $20 million deal this summer played a large part in the Warriors' urgency to trade for…",
+     "image": "https://media.zenfs.com/en/ny_post_sports_articles_389/fb935e7fe21fe46967e6855c5b3f7545.jpg",
+     "url": "https://sports.yahoo.com/nba/articles/warriors-gm-throws-40m-signing-220209832.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2027-01-01T22:02:09+00:00"
+    },
+    {
+     "title": "Leeds United 3-1 Everton: Premier League – live",
+     "summary": "Everton offered little in the way of resistance as Noah Okafor, Sean Longstaff and Dominic Calvert-Lewin scored the goals that moved Leeds into fourth place Championship news: The full-time whistle ha…",
+     "image": "https://i.guim.co.uk/img/media/6a0d0ed36809fb8f697ee12eaf93d1b1b2949ebb/463_0_3281_2626/master/3281.jpg?width=140&quality=85&auto=format&fit=max&s=f799a57db65b8651bf6af9d1246c0e2f",
      "url": "https://www.theguardian.com/football/live/2027/jan/01/leeds-united-v-everton-premier-league-live-score-updates",
      "source": "Guardian Sport",
-     "published": "2027-01-01T20:38:01+00:00"
+     "published": "2027-01-01T22:00:43+00:00"
+    },
+    {
+     "title": "Warriors GM reveals stunning secrecy behind Draymond Green’s exit",
+     "summary": "Arguably the most important piece of the Warriors’ dynasty besides Steph Curry found out that it was all coming to an end over the phone.",
+     "image": "https://media.zenfs.com/en/ny_post_sports_articles_389/b95766c17b308e672637ac32d19393c8.jpg",
+     "url": "https://sports.yahoo.com/nba/articles/warriors-gm-reveals-stunning-secrecy-215006793.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2027-01-01T21:50:06+00:00"
+    },
+    {
+     "title": "Luka Doncic left the NBA in the dust in one staggering scoring category",
+     "summary": "Luka Doncic scored a lot of points in 2026.",
+     "image": "https://media.zenfs.com/en/ny_post_sports_articles_389/4d61a269095091a048bb81dc36dd47eb.jpg",
+     "url": "https://sports.yahoo.com/nba/articles/luka-doncic-left-nba-dust-212244820.html",
+     "source": "Yahoo Sports NBA",
+     "published": "2027-01-01T21:22:44+00:00"
     },
     {
      "title": "Man Utd's Quansah interest dismissed - Saturday's gossip",
@@ -295,22 +319,6 @@
      "published": "2027-01-01T20:00:00+00:00"
     },
     {
-     "title": "Steph Curry’s wife Ayesha has emotional reaction to his Draymond Green farewell",
-     "summary": "Steph Curry waited several days to address the Golden State Warriors trading his longtime teammate, Draymond Green. But the message he eventually sent was worth the wait. On Thursday night,...",
-     "image": "https://media.zenfs.com/en/ny_post_sports_articles_389/cf46a50435877d724e92e5fc856c30ff.jpg",
-     "url": "https://sports.yahoo.com/nba/articles/steph-curry-wife-ayesha-emotional-195750330.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2027-01-01T19:57:50+00:00"
-    },
-    {
-     "title": "Fantasy Basketball Weekend Streamers: Dennis Schröder shining with Coby White out",
-     "summary": "Dennis Schröder has had success as the starting point guard for the Hornets and is worth streaming in this weekend.",
-     "image": "",
-     "url": "https://sports.yahoo.com/fantasy/articles/fantasy-basketball-weekend-streamers-dennis-195219769.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2027-01-01T19:52:19+00:00"
-    },
-    {
      "title": "Brazilian striker Sales, 24, dies after suffering head injury in training",
      "summary": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/938f/live/3449ed90-0605-11f2-9482-1fe8b740ebf2.jpg",
@@ -325,14 +333,6 @@
      "url": "https://www.theguardian.com/sport/2027/jan/01/rose-bowl-postponed-wake-forest-texas-california-flooding",
      "source": "Guardian Sport",
      "published": "2027-01-01T19:07:23+00:00"
-    },
-    {
-     "title": "Utah Jazz vs Boston Celtics: Preview, start time, how to watch",
-     "summary": "Can the Jazz start 2027 with a win?",
-     "image": "https://media.zenfs.com/en/sb_nation_articles_115/56b3d6695defbb8d8b0bed7ac8a694a5.jpg",
-     "url": "https://sports.yahoo.com/nba/articles/utah-jazz-vs-boston-celtics-182345470.html",
-     "source": "Yahoo Sports NBA",
-     "published": "2027-01-01T18:23:45+00:00"
     },
     {
      "title": "Now not the time for Shaw and Maguire contract talks - Pochettino",
